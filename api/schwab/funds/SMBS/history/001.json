@@ -2,7 +2,7 @@
   "ticker": "SMBS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 508,
+  "totalRows": 509,
   "headers": [
     "Date",
     "Close",
@@ -3057,6 +3057,12 @@
       "Close": "24.549999237060547",
       "Adj Close": "24.55",
       "Volume": "562600"
+    },
+    {
+      "Date": "Dec 01 2026",
+      "Close": "24.270000457763672",
+      "Adj Close": "24.27",
+      "Volume": "524900"
     }
   ]
 }
