@@ -2,7 +2,7 @@
   "ticker": "SCIN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 30,
+  "totalRows": 31,
   "headers": [
     "Date",
     "Close",
@@ -186,9 +186,15 @@
     },
     {
       "Date": "Dec 02 2026",
-      "Close": "25.405000686645508",
+      "Close": "25.40999984741211",
       "Adj Close": "25.41",
-      "Volume": "2756"
+      "Volume": "2800"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "25.374799728393555",
+      "Adj Close": "25.37",
+      "Volume": "1056"
     }
   ]
 }

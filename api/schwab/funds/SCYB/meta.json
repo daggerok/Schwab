@@ -7,13 +7,13 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/scyb",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/scyb",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 01 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCYB/SCYB_FundHoldings_2026-12-01.CSV",
+    "productPageAsOf": "Dec 02 2026",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCYB/SCYB_FundHoldings_2026-12-02.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCYB/SCYB_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCYB/SCYB_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCYB",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCYB_FundHoldings_2026-12-01.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCYB_FundHoldings_2026-12-02.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
@@ -35,31 +35,31 @@
   "nav": {
     "display": "$24.85",
     "value": 24.85,
-    "asOfDate": "Dec 01 2026"
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
     "display": "$24.84",
-    "value": 24.84,
-    "asOfDate": "Dec 02 2026",
+    "value": 24.835,
+    "asOfDate": "Dec 03 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "-0.07%",
-    "value": -0.07,
-    "asOfDate": "Dec 01 2026",
+    "display": "-0.06%",
+    "value": -0.06,
+    "asOfDate": "Dec 02 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$2.73 B",
-    "value": 2728140509.17,
-    "asOfDate": "Dec 01 2026",
+    "display": "$2.75 B",
+    "value": 2753842105.38,
+    "asOfDate": "Dec 02 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 109800000,
+    "sharesOutstanding": 110800000,
     "portfolioTurnover": 23.14,
     "publishedTotalHoldings": 1842,
-    "bidAskMidpoint": 24.82
+    "bidAskMidpoint": 24.84
   },
   "yields": {
     "dividendYield": 7.15,
@@ -67,9 +67,9 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "Distribution Yield (TTM) published on the official product page as of Oct 31 2026",
     "distributionRate": 7.15,
-    "secYield": 8.03,
-    "secYieldText": "8.03%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
+    "secYield": 8.09,
+    "secYieldText": "8.09%",
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 01 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -80,8 +80,8 @@
       "mo1Text": "0.37%",
       "mo3": -1.18,
       "mo3Text": "-1.18%",
-      "qtd": -0.32,
-      "qtdText": "-0.32%",
+      "qtd": -0.34,
+      "qtdText": "-0.34%",
       "ytd": 0.4,
       "ytdText": "0.40%",
       "yr1": 1.65,
@@ -330,9 +330,9 @@
     ],
     "pageSize": 250,
     "totalRows": 1842,
-    "asOfDate": "2026-12-01",
-    "asOf": "Dec 01 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (SCYB_FundHoldings_2026-12-01.CSV, via read-only rendering proxy)",
+    "asOfDate": "2026-12-02",
+    "asOf": "Dec 02 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (SCYB_FundHoldings_2026-12-02.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
     "publishedTotalHoldings": 1842
   },
@@ -341,8 +341,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 854,
-    "asOf": "Dec 02 2026",
+    "totalRows": 855,
+    "asOf": "Dec 03 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
