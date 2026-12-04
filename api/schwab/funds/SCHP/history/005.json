@@ -2,7 +2,7 @@
   "ticker": "SCHP",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4107,
+  "totalRows": 4109,
   "headers": [
     "Date",
     "Close",
@@ -651,6 +651,18 @@
       "Close": "25.1200008392334",
       "Adj Close": "25.12",
       "Volume": "9809900"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "25.079999923706055",
+      "Adj Close": "25.08",
+      "Volume": "9055400"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "25.149999618530273",
+      "Adj Close": "25.15",
+      "Volume": "5354867"
     }
   ]
 }

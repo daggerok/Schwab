@@ -7,13 +7,13 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/stce",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/stce",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 02 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/STCE/STCE_FundHoldings_2026-12-02.CSV",
+    "productPageAsOf": "Dec 03 2026",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/STCE/STCE_FundHoldings_2026-12-03.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/STCE/STCE_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/STCE/STCE_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/STCE",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (STCE_FundHoldings_2026-12-02.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (STCE_FundHoldings_2026-12-03.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
@@ -33,33 +33,33 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$40.93",
-    "value": 40.93,
-    "asOfDate": "Dec 02 2026"
+    "display": "$38.91",
+    "value": 38.91,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$38.78",
-    "value": 38.78,
-    "asOfDate": "Dec 03 2026",
+    "display": "$36.02",
+    "value": 36.02,
+    "asOfDate": "Dec 04 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "0.07%",
-    "value": 0.07,
-    "asOfDate": "Dec 02 2026",
+    "display": "-0.34%",
+    "value": -0.34,
+    "asOfDate": "Dec 03 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$135.06 M",
-    "value": 135063523.89,
-    "asOfDate": "Dec 02 2026",
+    "display": "$128.41 M",
+    "value": 128411167.52,
+    "asOfDate": "Dec 03 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 3300000,
     "portfolioTurnover": 57.07,
-    "publishedTotalHoldings": 42,
-    "bidAskMidpoint": 40.91
+    "publishedTotalHoldings": 41,
+    "bidAskMidpoint": 38.79
   },
   "yields": {
     "dividendYield": 2.39,
@@ -80,8 +80,8 @@
       "mo1Text": "-28.24%",
       "mo3": -24.16,
       "mo3Text": "-24.16%",
-      "qtd": -37.96,
-      "qtdText": "-37.96%",
+      "qtd": -45.44,
+      "qtdText": "-45.44%",
       "ytd": -21.15,
       "ytdText": "-21.15%",
       "yr1": -48.08,
@@ -190,12 +190,12 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 42,
-    "asOfDate": "2026-12-02",
-    "asOf": "Dec 02 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (STCE_FundHoldings_2026-12-02.CSV, via read-only rendering proxy)",
+    "totalRows": 41,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (STCE_FundHoldings_2026-12-03.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 42
+    "publishedTotalHoldings": 41
   },
   "history": {
     "pages": [
@@ -203,8 +203,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1087,
-    "asOf": "Dec 02 2026",
+    "totalRows": 1089,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

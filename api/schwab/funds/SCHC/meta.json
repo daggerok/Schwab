@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schc",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schc",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 02 2026",
+    "productPageAsOf": "Dec 03 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_FundHoldings_2026-12-02.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_NAV_History.CSV",
@@ -33,33 +33,33 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$46.84",
-    "value": 46.84,
-    "asOfDate": "Dec 02 2026"
+    "display": "$47.26",
+    "value": 47.26,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$47.29",
-    "value": 47.29,
-    "asOfDate": "Dec 03 2026",
+    "display": "$47.00",
+    "value": 47,
+    "asOfDate": "Dec 04 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "0.42%",
-    "value": 0.42,
-    "asOfDate": "Dec 02 2026",
+    "display": "0.07%",
+    "value": 0.07,
+    "asOfDate": "Dec 03 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$5.36 B",
-    "value": 5363393060.4,
-    "asOfDate": "Dec 02 2026",
+    "display": "$5.41 B",
+    "value": 5410900024.46,
+    "asOfDate": "Dec 03 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 114500000,
     "portfolioTurnover": 23.94,
-    "publishedTotalHoldings": 2338,
-    "bidAskMidpoint": 47
+    "publishedTotalHoldings": 2331,
+    "bidAskMidpoint": 47.3
   },
   "yields": {
     "dividendYield": 3.5,
@@ -80,8 +80,8 @@
       "mo1Text": "-3.90%",
       "mo3": -0.72,
       "mo3Text": "-0.72%",
-      "qtd": -5.43,
-      "qtdText": "-5.43%",
+      "qtd": -5.51,
+      "qtdText": "-5.51%",
       "ytd": 5.38,
       "ytdText": "5.38%",
       "yr1": 9.71,
@@ -244,7 +244,7 @@
     "asOf": "Dec 02 2026",
     "source": "schwabassetmanagement.com full holdings CSV export (SCHC_FundHoldings_2026-12-02.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 2338
+    "publishedTotalHoldings": 2331
   },
   "history": {
     "pages": [
@@ -255,8 +255,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4247,
-    "asOf": "Dec 02 2026",
+    "totalRows": 4249,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

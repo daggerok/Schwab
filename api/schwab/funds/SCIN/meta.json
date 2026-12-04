@@ -7,13 +7,13 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/scin",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/scin",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 02 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCIN/SCIN_FundHoldings_2026-12-02.CSV",
+    "productPageAsOf": "Dec 03 2026",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCIN/SCIN_FundHoldings_2026-12-03.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCIN/SCIN_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCIN/SCIN_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCIN",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCIN_FundHoldings_2026-12-02.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCIN_FundHoldings_2026-12-03.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
@@ -35,31 +35,31 @@
   "nav": {
     "display": "$25.33",
     "value": 25.33,
-    "asOfDate": "Dec 02 2026"
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$25.40",
-    "value": 25.4,
-    "asOfDate": "Dec 03 2026",
+    "display": "$25.50",
+    "value": 25.499,
+    "asOfDate": "Dec 04 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "0.30%",
-    "value": 0.3,
-    "asOfDate": "Dec 02 2026",
+    "display": "0.29%",
+    "value": 0.29,
+    "asOfDate": "Dec 03 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
     "display": "$25.33 M",
-    "value": 25328585.97,
-    "asOfDate": "Dec 02 2026",
+    "value": 25326976.16,
+    "asOfDate": "Dec 03 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 1000000,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 541,
-    "bidAskMidpoint": 25.4
+    "publishedTotalHoldings": 540,
+    "bidAskMidpoint": 25.39
   },
   "yields": {
     "dividendYield": null,
@@ -76,8 +76,8 @@
     "performanceAsOf": "2026-10-31",
     "monthEnd": {
       "asOfDate": "Oct 31 2026",
-      "mo1": 0.79,
-      "mo1Text": "0.79%",
+      "mo1": 0.63,
+      "mo1Text": "0.63%",
       "mo3": null,
       "mo3Text": "—",
       "qtd": null,
@@ -168,20 +168,20 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 541,
-    "asOfDate": "2026-12-02",
-    "asOf": "Dec 02 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (SCIN_FundHoldings_2026-12-02.CSV, via read-only rendering proxy)",
+    "totalRows": 540,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (SCIN_FundHoldings_2026-12-03.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 541
+    "publishedTotalHoldings": 540
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 31,
-    "asOf": "Dec 03 2026",
+    "totalRows": 32,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
