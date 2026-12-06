@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schk",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schk",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHK/SCHK_FundHoldings_2026-12-03.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHK/SCHK_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHK/SCHK_NAV_History.CSV",
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$35.60",
-    "value": 35.6,
-    "asOfDate": "Dec 03 2026"
+    "display": "$35.10",
+    "value": 35.1,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
     "display": "$35.10",
@@ -46,13 +46,13 @@
   "premiumDiscount": {
     "display": "0.02%",
     "value": 0.02,
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$5.65 B",
-    "value": 5648432238.34,
-    "asOfDate": "Dec 03 2026",
+    "display": "$5.57 B",
+    "value": 5569322893.64,
+    "asOfDate": "Dec 04 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
@@ -69,7 +69,7 @@
     "distributionRate": 1.05,
     "secYield": 1.05,
     "secYieldText": "1.05%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 02 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 03 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",

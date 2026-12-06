@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/sccr",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/sccr",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCCR/SCCR_FundHoldings_2026-12-03.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCCR/SCCR_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCCR/SCCR_NAV_History.CSV",
@@ -15,7 +15,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCCR",
     "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCCR_FundHoldings_2026-12-03.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$24.42",
-    "value": 24.42,
-    "asOfDate": "Dec 03 2026"
+    "display": "$24.51",
+    "value": 24.51,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
     "display": "$24.54",
@@ -46,17 +46,17 @@
   "premiumDiscount": {
     "display": "0.07%",
     "value": 0.07,
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$1.93 B",
-    "value": 1934266138.72,
-    "asOfDate": "Dec 03 2026",
+    "display": "$1.94 B",
+    "value": 1943963102.71,
+    "asOfDate": "Dec 04 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 79200000,
+    "sharesOutstanding": 79300000,
     "portfolioTurnover": 112.79,
     "publishedTotalHoldings": 622,
     "bidAskMidpoint": 24.44
@@ -69,7 +69,7 @@
     "distributionRate": 4.61,
     "secYield": 5.14,
     "secYieldText": "5.14%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 02 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 03 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -149,7 +149,7 @@
     "frequency": "Monthly",
     "frequencyCode": "01 - Monthly",
     "paymentsPerYear": 12,
-    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "headers": [
       "Ex-Date",
       "Amount"
@@ -157,35 +157,35 @@
     "rows": [
       [
         "04/01/2025",
-        "0.103"
+        "0.1028"
       ],
       [
         "05/01/2025",
-        "0.104"
+        "0.1041"
       ],
       [
         "06/02/2025",
-        "0.099"
+        "0.0987"
       ],
       [
         "07/01/2025",
-        "0.09"
+        "0.0903"
       ],
       [
         "08/01/2025",
-        "0.106"
+        "0.1056"
       ],
       [
         "09/02/2025",
-        "0.088"
+        "0.0881"
       ],
       [
         "10/01/2025",
-        "0.09"
+        "0.0902"
       ],
       [
         "11/03/2025",
-        "0.101"
+        "0.1012"
       ],
       [
         "12/01/2025",
@@ -193,23 +193,23 @@
       ],
       [
         "12/19/2025",
-        "0.098"
+        "0.0984"
       ],
       [
         "02/02/2026",
-        "0.102"
+        "0.1021"
       ],
       [
         "03/02/2026",
-        "0.093"
+        "0.0927"
       ],
       [
         "04/01/2026",
-        "0.09"
+        "0.0904"
       ],
       [
         "05/01/2026",
-        "0.094"
+        "0.0942"
       ],
       [
         "06/01/2026",
@@ -217,7 +217,7 @@
       ],
       [
         "07/01/2026",
-        "0.096"
+        "0.0962"
       ],
       [
         "08/03/2026",
@@ -225,15 +225,19 @@
       ],
       [
         "09/01/2026",
-        "0.09"
+        "0.0895"
       ],
       [
         "10/01/2026",
-        "0.099"
+        "0.0986"
       ],
       [
         "11/02/2026",
-        "0.104"
+        "0.1036"
+      ],
+      [
+        "12/01/2026",
+        "0.0989"
       ]
     ]
   },

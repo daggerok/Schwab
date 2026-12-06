@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schd",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schd",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHD/SCHD_FundHoldings_2026-12-03.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHD/SCHD_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHD/SCHD_NAV_History.CSV",
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$35.57",
-    "value": 35.57,
-    "asOfDate": "Dec 03 2026"
+    "display": "$35.71",
+    "value": 35.71,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
     "display": "$35.71",
@@ -46,17 +46,17 @@
   "premiumDiscount": {
     "display": "0.05%",
     "value": 0.05,
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$124.56 B",
-    "value": 124564779571.5,
-    "asOfDate": "Dec 03 2026",
+    "display": "$125.22 B",
+    "value": 125224949759.36,
+    "asOfDate": "Dec 04 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 3501650000,
+    "sharesOutstanding": 3506750000,
     "portfolioTurnover": 38.91,
     "publishedTotalHoldings": 102,
     "bidAskMidpoint": 35.57
@@ -69,7 +69,7 @@
     "distributionRate": 2.95,
     "secYield": 3.11,
     "secYieldText": "3.11%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 02 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 03 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",

@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/scyb",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/scyb",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCYB/SCYB_FundHoldings_2026-12-03.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCYB/SCYB_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCYB/SCYB_NAV_History.CSV",
@@ -15,7 +15,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCYB",
     "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCYB_FundHoldings_2026-12-03.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$24.85",
-    "value": 24.85,
-    "asOfDate": "Dec 03 2026"
+    "display": "$24.86",
+    "value": 24.86,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
     "display": "$24.84",
@@ -46,13 +46,13 @@
   "premiumDiscount": {
     "display": "0.01%",
     "value": 0.01,
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
     "display": "$2.77 B",
-    "value": 2767893424.57,
-    "asOfDate": "Dec 03 2026",
+    "value": 2769550856.41,
+    "asOfDate": "Dec 04 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
@@ -69,7 +69,7 @@
     "distributionRate": 7.15,
     "secYield": 8.09,
     "secYieldText": "8.09%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 02 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 03 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -149,7 +149,7 @@
     "frequency": "Monthly",
     "frequencyCode": "01 - Monthly",
     "paymentsPerYear": 12,
-    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "headers": [
       "Ex-Date",
       "Amount"
@@ -157,159 +157,163 @@
     "rows": [
       [
         "09/01/2023",
-        "0.175"
+        "0.35"
       ],
       [
         "10/02/2023",
-        "0.168"
+        "0.3364"
       ],
       [
         "11/01/2023",
-        "0.152"
+        "0.304"
       ],
       [
         "12/01/2023",
-        "0.183"
+        "0.3659"
       ],
       [
         "12/15/2023",
-        "0.1935"
+        "0.3866"
       ],
       [
         "02/01/2024",
-        "0.133"
+        "0.2655"
       ],
       [
         "03/01/2024",
-        "0.159"
+        "0.3177"
       ],
       [
         "04/01/2024",
-        "0.16"
+        "0.3201"
       ],
       [
         "05/01/2024",
-        "0.161"
+        "0.322"
       ],
       [
         "06/03/2024",
-        "0.17"
+        "0.3404"
       ],
       [
         "07/01/2024",
-        "0.1435"
+        "0.2866"
       ],
       [
         "08/01/2024",
-        "0.16"
+        "0.3195"
       ],
       [
         "09/03/2024",
-        "0.154"
+        "0.3075"
       ],
       [
         "10/01/2024",
-        "0.147"
+        "0.294"
       ],
       [
         "11/01/2024",
-        "0.167"
+        "0.1667"
       ],
       [
         "12/02/2024",
-        "0.149"
+        "0.1489"
       ],
       [
         "12/20/2024",
-        "0.145"
+        "0.1451"
       ],
       [
         "02/03/2025",
-        "0.173"
+        "0.1726"
       ],
       [
         "03/03/2025",
-        "0.152"
+        "0.1522"
       ],
       [
         "04/01/2025",
-        "0.145"
+        "0.1445"
       ],
       [
         "05/01/2025",
-        "0.159"
+        "0.1586"
       ],
       [
         "06/02/2025",
-        "0.16"
+        "0.1598"
       ],
       [
         "07/01/2025",
-        "0.153"
+        "0.1527"
       ],
       [
         "08/01/2025",
-        "0.163"
+        "0.1634"
       ],
       [
         "09/02/2025",
-        "0.146"
+        "0.1463"
       ],
       [
         "10/01/2025",
-        "0.15"
+        "0.1498"
       ],
       [
         "11/03/2025",
-        "0.156"
+        "0.1558"
       ],
       [
         "12/01/2025",
-        "0.144"
+        "0.1437"
       ],
       [
         "12/19/2025",
-        "0.148"
+        "0.1481"
       ],
       [
         "02/02/2026",
-        "0.156"
+        "0.1558"
       ],
       [
         "03/02/2026",
-        "0.145"
+        "0.1449"
       ],
       [
         "04/01/2026",
-        "0.154"
+        "0.1537"
       ],
       [
         "05/01/2026",
-        "0.145"
+        "0.1449"
       ],
       [
         "06/01/2026",
-        "0.15"
+        "0.1496"
       ],
       [
         "07/01/2026",
-        "0.149"
+        "0.1487"
       ],
       [
         "08/03/2026",
-        "0.155"
+        "0.1547"
       ],
       [
         "09/01/2026",
-        "0.14"
+        "0.1396"
       ],
       [
         "10/01/2026",
-        "0.163"
+        "0.1625"
       ],
       [
         "11/02/2026",
-        "0.159"
+        "0.1593"
+      ],
+      [
+        "12/01/2026",
+        "0.1468"
       ]
     ]
   },
