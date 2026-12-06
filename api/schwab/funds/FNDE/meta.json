@@ -15,7 +15,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FNDE",
     "holdingsSource": "schwabassetmanagement.com full holdings CSV export (FNDE_FundHoldings_2026-12-03.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -149,39 +149,55 @@
     "frequency": "Semi-Annual",
     "frequencyCode": "06 - Semi-annually",
     "paymentsPerYear": 2,
-    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "headers": [
       "Ex-Date",
       "Amount"
     ],
     "rows": [
       [
+        "12/23/2013",
+        "0.138"
+      ],
+      [
+        "12/22/2014",
+        "0.318"
+      ],
+      [
+        "12/21/2015",
+        "0.364"
+      ],
+      [
+        "12/29/2015",
+        "0.007"
+      ],
+      [
         "12/19/2016",
-        "0.3938"
+        "0.394"
       ],
       [
         "12/18/2017",
-        "0.5968"
+        "0.597"
       ],
       [
         "12/27/2017",
-        "0.0107"
+        "0.011"
       ],
       [
         "12/12/2018",
-        "0.7685"
+        "0.769"
       ],
       [
         "12/28/2018",
-        "0.0175"
+        "0.018"
       ],
       [
         "06/26/2019",
-        "0.1856"
+        "0.186"
       ],
       [
         "12/12/2019",
-        "0.8489"
+        "0.849"
       ],
       [
         "06/24/2020",
@@ -189,55 +205,55 @@
       ],
       [
         "12/10/2020",
-        "0.5603"
+        "0.56"
       ],
       [
         "06/23/2021",
-        "0.1893"
+        "0.189"
       ],
       [
         "12/08/2021",
-        "1.1302"
+        "1.13"
       ],
       [
         "12/30/2021",
-        "0.0183"
+        "0.018"
       ],
       [
         "06/22/2022",
-        "0.2623"
+        "0.262"
       ],
       [
         "12/07/2022",
-        "1.1233"
+        "1.123"
       ],
       [
         "06/21/2023",
-        "0.2676"
+        "0.268"
       ],
       [
         "12/06/2023",
-        "1.0175"
+        "1.018"
       ],
       [
         "06/26/2024",
-        "0.2319"
+        "0.232"
       ],
       [
         "12/13/2024",
-        "1.1683"
+        "1.168"
       ],
       [
         "06/25/2025",
-        "0.2107"
+        "0.211"
       ],
       [
         "12/11/2025",
-        "1.2986"
+        "1.299"
       ],
       [
         "06/24/2026",
-        "0.1869"
+        "0.187"
       ]
     ]
   },

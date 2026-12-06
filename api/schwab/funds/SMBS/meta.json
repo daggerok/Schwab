@@ -15,7 +15,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SMBS",
     "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SMBS_FundHoldings_2026-12-03.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -149,7 +149,7 @@
     "frequency": "Monthly",
     "frequencyCode": "01 - Monthly",
     "paymentsPerYear": 12,
-    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "headers": [
       "Ex-Date",
       "Amount"
@@ -157,7 +157,7 @@
     "rows": [
       [
         "12/20/2024",
-        "0.1247"
+        "0.125"
       ],
       [
         "02/03/2025",
@@ -169,51 +169,51 @@
       ],
       [
         "04/01/2025",
-        "0.1015"
+        "0.102"
       ],
       [
         "05/01/2025",
-        "0.0274"
+        "0.027"
       ],
       [
         "06/02/2025",
-        "0.1122"
+        "0.112"
       ],
       [
         "07/01/2025",
-        "0.1084"
+        "0.108"
       ],
       [
         "08/01/2025",
-        "0.1167"
+        "0.117"
       ],
       [
         "09/02/2025",
-        "0.1088"
+        "0.109"
       ],
       [
         "10/01/2025",
-        "0.1082"
+        "0.108"
       ],
       [
         "11/03/2025",
-        "0.1153"
+        "0.115"
       ],
       [
         "12/01/2025",
-        "0.1043"
+        "0.104"
       ],
       [
         "12/19/2025",
-        "0.1048"
+        "0.105"
       ],
       [
         "02/02/2026",
-        "0.1132"
+        "0.113"
       ],
       [
         "03/02/2026",
-        "0.1066"
+        "0.107"
       ],
       [
         "04/01/2026",
@@ -221,7 +221,7 @@
       ],
       [
         "05/01/2026",
-        "0.1085"
+        "0.109"
       ],
       [
         "06/01/2026",
@@ -233,23 +233,19 @@
       ],
       [
         "08/03/2026",
-        "0.1163"
+        "0.116"
       ],
       [
         "09/01/2026",
-        "0.1045"
+        "0.105"
       ],
       [
         "10/01/2026",
-        "0.1134"
+        "0.113"
       ],
       [
         "11/02/2026",
-        "0.1091"
-      ],
-      [
-        "12/01/2026",
-        "0.105"
+        "0.109"
       ]
     ]
   },
