@@ -933,6 +933,11 @@ describe('pipeline', () => {
         expect(row.metrics.returnsBasis.length).toBeGreaterThan(0);
         expect(row.metrics.performanceAsOf).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       }
+      // ranges.json (shared price-ranges block) from the same Yahoo daily chart: the mock's 1000 rising closes from 2024-01-02
+      // to 2026-09-27 cover 1W to 2Y, 3Y to 10Y are null; the highest close of every covered window is the last one
+      const ranges = JSON.parse(readFileSync(join(api, 'ranges.json'), 'utf8'));
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['FNDE', 'SCHR', 'SCHX']]);
+      expect(ranges.ranges.SCHX).toEqual({ asOf: '2026-09-27', close: 29.99, since: '2024-01-02', low: [29.92, 29.68, 29.07, 28.15, 26.34, 22.69, null, null, null], high: [29.99, 29.99, 29.99, 29.99, 29.99, 29.99, null, null, null] });
       const first = snapshot(api);
       await main();
       expect(snapshot(api)).toEqual(first);
