@@ -8,14 +8,14 @@
     "officialProductPage": "https://www.schwabassetmanagement.com/products/smbs",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
     "productPageAsOf": "Dec 04 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SMBS/SMBS_FundHoldings_2026-12-03.CSV",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SMBS/SMBS_FundHoldings_2026-12-04.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SMBS/SMBS_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SMBS/SMBS_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SMBS",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SMBS_FundHoldings_2026-12-03.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SMBS_FundHoldings_2026-12-04.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -38,14 +38,14 @@
     "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$24.44",
-    "value": 24.44,
-    "asOfDate": "Dec 04 2026",
+    "display": "$24.43",
+    "value": 24.435,
+    "asOfDate": "Dec 07 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "0.17%",
-    "value": 0.17,
+    "display": "0.15%",
+    "value": 0.15,
     "asOfDate": "Dec 04 2026",
     "source": "official product page Quote Details"
   },
@@ -58,8 +58,8 @@
   "fundFacts": {
     "sharesOutstanding": 265800000,
     "portfolioTurnover": 26.49,
-    "publishedTotalHoldings": 4378,
-    "bidAskMidpoint": 24.31
+    "publishedTotalHoldings": 4379,
+    "bidAskMidpoint": 24.43
   },
   "yields": {
     "dividendYield": 5.31,
@@ -73,27 +73,27 @@
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
-    "performanceAsOf": "2026-10-31",
+    "performanceAsOf": "2026-11-30",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 3.02,
-      "mo1Text": "3.02%",
-      "mo3": 0.11,
-      "mo3Text": "0.11%",
-      "qtd": 2.77,
-      "qtdText": "2.77%",
-      "ytd": -0.07,
-      "ytdText": "-0.07%",
-      "yr1": 0.73,
-      "yr1Text": "0.73%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": 0.16,
+      "mo1Text": "0.16%",
+      "mo3": -0.24,
+      "mo3Text": "-0.24%",
+      "qtd": 2.75,
+      "qtdText": "2.75%",
+      "ytd": 0.09,
+      "ytdText": "0.09%",
+      "yr1": 0.24,
+      "yr1Text": "0.24%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 4.16,
-      "sinceInceptionText": "4.16%"
+      "sinceInception": 4.07,
+      "sinceInceptionText": "4.07%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -107,23 +107,23 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 2.98,
-      "mo1Text": "2.98%",
-      "mo3": -0.34,
-      "mo3Text": "-0.34%",
-      "ytd": -0.4,
-      "ytdText": "-0.40%",
-      "yr1": 0.32,
-      "yr1Text": "0.32%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": 0.24,
+      "mo1Text": "0.24%",
+      "mo3": -0.32,
+      "mo3Text": "-0.32%",
+      "ytd": -0.16,
+      "ytdText": "-0.16%",
+      "yr1": -0.04,
+      "yr1Text": "-0.04%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 4,
-      "sinceInceptionText": "4.00%"
+      "sinceInception": 3.96,
+      "sinceInceptionText": "3.96%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -149,7 +149,7 @@
     "frequency": "Monthly",
     "frequencyCode": "01 - Monthly",
     "paymentsPerYear": 12,
-    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "headers": [
       "Ex-Date",
       "Amount"
@@ -157,7 +157,7 @@
     "rows": [
       [
         "12/20/2024",
-        "0.125"
+        "0.1247"
       ],
       [
         "02/03/2025",
@@ -169,51 +169,51 @@
       ],
       [
         "04/01/2025",
-        "0.102"
+        "0.1015"
       ],
       [
         "05/01/2025",
-        "0.027"
+        "0.0274"
       ],
       [
         "06/02/2025",
-        "0.112"
+        "0.1122"
       ],
       [
         "07/01/2025",
-        "0.108"
+        "0.1084"
       ],
       [
         "08/01/2025",
-        "0.117"
+        "0.1167"
       ],
       [
         "09/02/2025",
-        "0.109"
+        "0.1088"
       ],
       [
         "10/01/2025",
-        "0.108"
+        "0.1082"
       ],
       [
         "11/03/2025",
-        "0.115"
+        "0.1153"
       ],
       [
         "12/01/2025",
-        "0.104"
+        "0.1043"
       ],
       [
         "12/19/2025",
-        "0.105"
+        "0.1048"
       ],
       [
         "02/02/2026",
-        "0.113"
+        "0.1132"
       ],
       [
         "03/02/2026",
-        "0.107"
+        "0.1066"
       ],
       [
         "04/01/2026",
@@ -221,7 +221,7 @@
       ],
       [
         "05/01/2026",
-        "0.109"
+        "0.1085"
       ],
       [
         "06/01/2026",
@@ -233,19 +233,23 @@
       ],
       [
         "08/03/2026",
-        "0.116"
+        "0.1163"
       ],
       [
         "09/01/2026",
-        "0.105"
+        "0.1045"
       ],
       [
         "10/01/2026",
-        "0.113"
+        "0.1134"
       ],
       [
         "11/02/2026",
-        "0.109"
+        "0.1091"
+      ],
+      [
+        "12/01/2026",
+        "0.105"
       ]
     ]
   },
@@ -271,20 +275,20 @@
       "holdings/018.json"
     ],
     "pageSize": 250,
-    "totalRows": 4378,
-    "asOfDate": "2026-12-03",
-    "asOf": "Dec 03 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (SMBS_FundHoldings_2026-12-03.CSV, via read-only rendering proxy)",
+    "totalRows": 4379,
+    "asOfDate": "2026-12-04",
+    "asOf": "Dec 04 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (SMBS_FundHoldings_2026-12-04.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 4378
+    "publishedTotalHoldings": 4379
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 512,
-    "asOf": "Dec 04 2026",
+    "totalRows": 513,
+    "asOf": "Dec 07 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
