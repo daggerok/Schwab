@@ -558,5 +558,6 @@ textarea.ui-input{height:auto;padding:.5rem .75rem;line-height:1.4}
 .ui-btn.ui-group:has(.ui-switch:checked){background:var(--ui-accent-soft);border-color:var(--ui-accent-line);color:var(--ui-accent-text)}
 .ui-btn.ui-group:has(.ui-switch:checked) .dd-label{color:var(--ui-accent-ring)}
 .ui-group .ui-switch:focus-visible{box-shadow:none}
+.ui-chip:has(>.ui-switch:first-child){padding-left:.4375rem}
 @media (prefers-reduced-motion:reduce){.ui-switch,.ui-switch::before{transition:none}}
 /* ui-std switch: end */
