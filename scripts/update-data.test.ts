@@ -938,6 +938,11 @@ describe('pipeline', () => {
       const ranges = JSON.parse(readFileSync(join(api, 'ranges.json'), 'utf8'));
       expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['FNDE', 'SCHR', 'SCHX']]);
       expect(ranges.ranges.SCHX).toEqual({ asOf: '2026-09-27', close: 29.99, since: '2024-01-02', low: [29.92, 29.68, 29.07, 28.15, 26.34, 22.69, null, null, null], high: [29.99, 29.99, 29.99, 29.99, 29.99, 29.99, null, null, null] });
+      // candles.json (shared candles block) from the same chart: the mock rises 0.01 a calendar day from 20 on 2024-01-02 to 29.99 on Sunday 2026-09-27, so
+      // every candle low is its first bar, every high and close its last, the weeks start on Mondays and ath is the close of 07-31 and 08-31
+      const candles = JSON.parse(readFileSync(join(api, 'candles.json'), 'utf8'));
+      expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['FNDE', 'SCHR', 'SCHX']]);
+      expect(candles.candles.SCHX).toEqual({ asOf: '2026-09-27', close: 29.99, since: '2024-01-02', D: [['2026-09-25', 29.97, 29.97, 29.97], ['2026-09-26', 29.98, 29.98, 29.98], ['2026-09-27', 29.99, 29.99, 29.99]], W: [['2026-09-07', 29.79, 29.85, 29.85], ['2026-09-14', 29.86, 29.92, 29.92], ['2026-09-21', 29.93, 29.99, 29.99]], M: [['2026-07-01', 29.11, 29.41, 29.41], ['2026-08-01', 29.42, 29.72, 29.72], ['2026-09-01', 29.73, 29.99, 29.99]], Q: [['2026-01-01', 27.3, 28.19, 28.19], ['2026-04-01', 28.2, 29.1, 29.1], ['2026-07-01', 29.11, 29.99, 29.99]], Y: [['2024-01-01', 20, 23.64, 23.64], ['2025-01-01', 23.65, 27.29, 27.29], ['2026-01-01', 27.3, 29.99, 29.99]], ath: [[29.41, '2026-07-31'], [29.72, '2026-08-31']] });
       const first = snapshot(api);
       await main();
       expect(snapshot(api)).toEqual(first);
