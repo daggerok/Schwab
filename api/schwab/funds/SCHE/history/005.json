@@ -2,7 +2,7 @@
   "ticker": "SCHE",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4250,
+  "totalRows": 4251,
   "headers": [
     "Date",
     "Close",
@@ -1509,6 +1509,12 @@
       "Close": "32.869998931884766",
       "Adj Close": "32.87",
       "Volume": "5178200"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "32.97999954223633",
+      "Adj Close": "32.98",
+      "Volume": "160927"
     }
   ]
 }

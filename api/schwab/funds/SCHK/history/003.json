@@ -2,7 +2,7 @@
   "ticker": "SCHK",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2300,
+  "totalRows": 2301,
   "headers": [
     "Date",
     "Close",
@@ -1809,6 +1809,12 @@
       "Close": "34.72999954223633",
       "Adj Close": "34.73",
       "Volume": "1085600"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "34.84000015258789",
+      "Adj Close": "34.84",
+      "Volume": "46035"
     }
   ]
 }

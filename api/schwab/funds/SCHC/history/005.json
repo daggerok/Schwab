@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4250,
+  "totalRows": 4251,
   "headers": [
     "Date",
     "Close",
@@ -1509,6 +1509,12 @@
       "Close": "47.060001373291016",
       "Adj Close": "47.06",
       "Volume": "603600"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "46.975399017333984",
+      "Adj Close": "46.98",
+      "Volume": "24034"
     }
   ]
 }
