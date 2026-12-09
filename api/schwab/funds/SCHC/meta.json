@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schc",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schc",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 07 2026",
+    "productPageAsOf": "Dec 08 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_FundHoldings_2026-12-07.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_NAV_History.CSV",
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$47.00",
-    "value": 47,
-    "asOfDate": "Dec 07 2026"
+    "display": "$46.99",
+    "value": 46.99,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
     "display": "$47.10",
@@ -51,8 +51,8 @@
   },
   "aum": {
     "display": "$5.38 B",
-    "value": 5381463192.26,
-    "asOfDate": "Dec 07 2026",
+    "value": 5380287245.92,
+    "asOfDate": "Dec 08 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
@@ -67,9 +67,9 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "Distribution Yield (TTM) published on the official product page as of Oct 31 2026",
     "distributionRate": 3.5,
-    "secYield": 2.5,
-    "secYieldText": "2.50%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 04 2026"
+    "secYield": 2.52,
+    "secYieldText": "2.52%",
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 07 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",

@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/sccr",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/sccr",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 07 2026",
+    "productPageAsOf": "Dec 08 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCCR/SCCR_FundHoldings_2026-12-07.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCCR/SCCR_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCCR/SCCR_NAV_History.CSV",
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$24.52",
-    "value": 24.52,
-    "asOfDate": "Dec 07 2026"
+    "display": "$24.50",
+    "value": 24.5,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
     "display": "$24.52",
@@ -51,12 +51,12 @@
   },
   "aum": {
     "display": "$1.99 B",
-    "value": 1988965706.43,
-    "asOfDate": "Dec 07 2026",
+    "value": 1991649494.47,
+    "asOfDate": "Dec 08 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 81100000,
+    "sharesOutstanding": 81300000,
     "portfolioTurnover": 112.79,
     "publishedTotalHoldings": 623,
     "bidAskMidpoint": 24.52
@@ -69,7 +69,7 @@
     "distributionRate": 4.61,
     "secYield": 5.13,
     "secYieldText": "5.13%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 04 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 07 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
