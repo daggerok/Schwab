@@ -1290,6 +1290,40 @@ describe('pipeline 4', () => {
       await expect(main()).rejects.toThrow('TICKERS: NOPE not in');
     });
   });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    await feed({ env: { TICKERS: 'SCHX' }, fetch: world() }, async (api, calls) => {
+      await main();
+      const historyPath = join(api, 'funds/SCHX/history/001.json');
+      const published = readFileSync(historyPath, 'utf8');
+      const meta = readFileSync(join(api, 'funds/SCHX/meta.json'), 'utf8');
+      // Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice; the issuer NAV changes
+      const last = yahooPayload().chart.result[0].timestamp[999];
+      const lone = (async (input: any, init?: any) => {
+        if (!urlOf(input).includes('/v8/finance/chart/')) return world(null, PRODUCT_PAGE_HTML.replace('$33.66', '$33.70'))(input, init);
+        const payload = yahooPayload();
+        const result = payload.chart.result[0];
+        result.timestamp = [last + 13 * 86_400];
+        result.indicators.quote[0].close = [31];
+        result.indicators.quote[0].volume = [1000];
+        result.indicators.adjclose[0].adjclose = [31];
+        return Response.json(payload);
+      }) as unknown as typeof fetch;
+      const warned: string[] = [];
+      console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+      calls.length = 0;
+      globalThis.fetch = (async (input: any, init?: any) => { calls.push(urlOf(input)); return lone(input, init); }) as typeof fetch;
+      process.exitCode = 0;
+      await main();
+      expect(process.exitCode ?? 0).toBe(0);
+      expect(readFileSync(historyPath, 'utf8')).toBe(published);
+      expect(readFileSync(join(api, 'funds/SCHX/meta.json'), 'utf8')).not.toBe(meta);
+      expect(calls.some((url) => url.includes('/v8/finance/chart/SCHX?') && url.includes(`period1=${last - 10 * 86_400}&`))).toBe(true);
+      const lines = warned.filter((line) => line.startsWith('[ chart    ] SCHX:'));
+      expect(lines).toHaveLength(1);
+      expect(lines[0]).toContain('kept the published history');
+    });
+  });
 });
 
 // ---------------------------------------------------------------------------
