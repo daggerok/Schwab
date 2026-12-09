@@ -485,8 +485,8 @@ describe('controls 2', () => {
     expect([c.historyRange, c.edgarFallback, c.skipSchwab, c.skipYahoo, c.storeRawDownloads]).toEqual(['max', true, false, false, false]);
     expect([c.tickers, c.aum, c.ter, c.dividendYield, c.secYield]).toEqual([null, undefined, undefined, undefined, undefined]);
     expect([c.performance, c.totalReturn]).toEqual([{}, {}]);
-    expect(c.secUa).toBe('daggerok ETF feed daggerok@gmail.com');
-    expect(readConfig(resolveControls(configFile(), { SEC_UA: 'My Feed me@example.org' })).secUa).toBe('My Feed me@example.org');
+    expect(c.secUa).toBe('');
+    expect(readConfig(resolveControls(configFile(), { SEC_UA: 'My Feed test@invalid.test' })).secUa).toBe('My Feed test@invalid.test');
     expect((await runtimeControls({})).REQUEST_SLEEP).toBe('2');
     expect((await runtimeControls({ REQUEST_SLEEP: '0', TICKERS: 'SCHD SCHB' })).TICKERS).toBe('SCHD SCHB');
     expect(() => readConfig({ TICKERS: 'SCHB $$$' })).toThrow('TICKERS');
