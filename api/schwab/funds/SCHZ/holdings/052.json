@@ -1,0 +1,85 @@
+{
+  "ticker": "SCHZ",
+  "page": 52,
+  "pageSize": 250,
+  "totalRows": 12756,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "Coupon",
+    "Maturity"
+  ],
+  "rows": [
+    {
+      "Name": "FNMA 15YR",
+      "Ticker": "-",
+      "Identifier": "BBG002DHKB60",
+      "Weight": "0.000003",
+      "Market Value": "347.62",
+      "Shares Held": "348.18",
+      "Asset Category": "Financials",
+      "Coupon": "3",
+      "Maturity": "01/01/2027"
+    },
+    {
+      "Name": "FGOLD 15YR",
+      "Ticker": "-",
+      "Identifier": "BBG002QNDX27",
+      "Weight": "0.000003",
+      "Market Value": "312.5",
+      "Shares Held": "313.98",
+      "Asset Category": "Financials",
+      "Coupon": "3",
+      "Maturity": "03/01/2027"
+    },
+    {
+      "Name": "GNMA 15YR",
+      "Ticker": "-",
+      "Identifier": "BBG002W08509",
+      "Weight": "0.000003",
+      "Market Value": "283.39",
+      "Shares Held": "284.91",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "04/15/2027"
+    },
+    {
+      "Name": "FNMA 15YR",
+      "Ticker": "-",
+      "Identifier": "BBG00342LT25",
+      "Weight": "0.000003",
+      "Market Value": "271.55",
+      "Shares Held": "273.2",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "07/01/2027"
+    },
+    {
+      "Name": "FGOLD 15YR GIANT",
+      "Ticker": "-",
+      "Identifier": "BBG002BH9NH7",
+      "Weight": "0",
+      "Market Value": "52.38",
+      "Shares Held": "52.46",
+      "Asset Category": "Financials",
+      "Coupon": "3",
+      "Maturity": "01/01/2027"
+    },
+    {
+      "Name": "FGOLD 15YR GIANT",
+      "Ticker": "-",
+      "Identifier": "BBG006NWS777",
+      "Weight": "0",
+      "Market Value": "22.85",
+      "Shares Held": "22.93",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "07/01/2027"
+    }
+  ]
+}

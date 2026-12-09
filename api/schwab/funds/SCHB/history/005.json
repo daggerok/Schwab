@@ -2,7 +2,7 @@
   "ticker": "SCHB",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4300,
+  "totalRows": 4301,
   "headers": [
     "Date",
     "Close",
@@ -1809,6 +1809,12 @@
       "Close": "27.950000762939453",
       "Adj Close": "27.95",
       "Volume": "9084300"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "27.829700469970703",
+      "Adj Close": "27.83",
+      "Volume": "3978371"
     }
   ]
 }

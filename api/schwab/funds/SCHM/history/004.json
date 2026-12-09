@@ -2,7 +2,7 @@
   "ticker": "SCHM",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3999,
+  "totalRows": 4000,
   "headers": [
     "Date",
     "Close",
@@ -6003,6 +6003,12 @@
       "Close": "34.66999816894531",
       "Adj Close": "34.67",
       "Volume": "1231700"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "34.584999084472656",
+      "Adj Close": "34.58",
+      "Volume": "326064"
     }
   ]
 }
