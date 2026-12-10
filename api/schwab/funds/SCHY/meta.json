@@ -15,7 +15,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCHY",
     "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHY_FundHoldings_2026-12-08.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -38,8 +38,8 @@
     "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$33.13",
-    "value": 33.125,
+    "display": "$33.16",
+    "value": 33.16,
     "asOfDate": "Dec 09 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
@@ -50,13 +50,13 @@
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$2.79 B",
-    "value": 2794466423.01,
-    "asOfDate": "Dec 08 2026",
+    "display": "$2.81 B",
+    "value": 2807422206.34,
+    "asOfDate": "Dec 09 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 84600000,
+    "sharesOutstanding": 84800000,
     "portfolioTurnover": 28.87,
     "publishedTotalHoldings": 134,
     "bidAskMidpoint": 33.16
@@ -69,7 +69,7 @@
     "distributionRate": 3.55,
     "secYield": 3.56,
     "secYieldText": "3.56%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 07 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 08 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -80,8 +80,8 @@
       "mo1Text": "-1.42%",
       "mo3": -0.87,
       "mo3Text": "-0.87%",
-      "qtd": 5.49,
-      "qtdText": "5.49%",
+      "qtd": 5.61,
+      "qtdText": "5.61%",
       "ytd": 12.28,
       "ytdText": "12.28%",
       "yr1": 15.19,
@@ -149,7 +149,7 @@
     "frequency": "Quarterly",
     "frequencyCode": "04 - Quarterly",
     "paymentsPerYear": 4,
-    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "headers": [
       "Ex-Date",
       "Amount"
@@ -157,23 +157,23 @@
     "rows": [
       [
         "06/23/2021",
-        "0.0501"
+        "0.05"
       ],
       [
         "12/08/2021",
-        "0.3846"
+        "0.385"
       ],
       [
         "12/30/2021",
-        "0.0097"
+        "0.01"
       ],
       [
         "06/22/2022",
-        "0.2375"
+        "0.238"
       ],
       [
         "12/07/2022",
-        "0.5855"
+        "0.586"
       ],
       [
         "06/21/2023",
@@ -181,47 +181,47 @@
       ],
       [
         "12/06/2023",
-        "0.6874"
+        "0.687"
       ],
       [
         "03/20/2024",
-        "0.1598"
+        "0.16"
       ],
       [
         "06/26/2024",
-        "0.3466"
+        "0.347"
       ],
       [
         "09/25/2024",
-        "0.2749"
+        "0.275"
       ],
       [
         "12/13/2024",
-        "0.2907"
+        "0.291"
       ],
       [
         "03/26/2025",
-        "0.1402"
+        "0.14"
       ],
       [
         "06/25/2025",
-        "0.3486"
+        "0.349"
       ],
       [
         "09/24/2025",
-        "0.2495"
+        "0.25"
       ],
       [
         "12/11/2025",
-        "0.3199"
+        "0.32"
       ],
       [
         "03/25/2026",
-        "0.1818"
+        "0.182"
       ],
       [
         "06/24/2026",
-        "0.3571"
+        "0.357"
       ],
       [
         "09/23/2026",

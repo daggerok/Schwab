@@ -38,8 +38,8 @@
     "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$38.41",
-    "value": 38.415,
+    "display": "$38.49",
+    "value": 38.49,
     "asOfDate": "Dec 09 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
@@ -50,9 +50,9 @@
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$9.50 B",
-    "value": 9503096702.24,
-    "asOfDate": "Dec 08 2026",
+    "display": "$9.51 B",
+    "value": 9508807364.51,
+    "asOfDate": "Dec 09 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
@@ -67,9 +67,9 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "Distribution Yield (TTM) published on the official product page as of Oct 31 2026",
     "distributionRate": 3.66,
-    "secYield": 3.13,
-    "secYieldText": "3.13%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 07 2026"
+    "secYield": 3.12,
+    "secYieldText": "3.12%",
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 08 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -80,8 +80,8 @@
       "mo1Text": "-3.42%",
       "mo3": -7.02,
       "mo3Text": "-7.02%",
-      "qtd": -8.25,
-      "qtdText": "-8.25%",
+      "qtd": -8.07,
+      "qtdText": "-8.07%",
       "ytd": 9.1,
       "ytdText": "9.10%",
       "yr1": 11.11,
@@ -238,6 +238,10 @@
       [
         "06/24/2026",
         "0.1869"
+      ],
+      [
+        "12/10/2026",
+        "1.0639"
       ]
     ]
   },
