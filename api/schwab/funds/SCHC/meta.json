@@ -7,13 +7,13 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schc",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schc",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 08 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_FundHoldings_2026-12-08.CSV",
+    "productPageAsOf": "Dec 09 2026",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_FundHoldings_2026-12-09.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCHC",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHC_FundHoldings_2026-12-08.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHC_FundHoldings_2026-12-09.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
@@ -33,20 +33,20 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$46.99",
-    "value": 46.99,
-    "asOfDate": "Dec 08 2026"
+    "display": "$47.18",
+    "value": 47.18,
+    "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$47.40",
-    "value": 47.4,
-    "asOfDate": "Dec 09 2026",
+    "display": "$44.96",
+    "value": 44.96,
+    "asOfDate": "Dec 10 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "0.24%",
-    "value": 0.24,
-    "asOfDate": "Dec 08 2026",
+    "display": "-2.06%",
+    "value": -2.06,
+    "asOfDate": "Dec 09 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
@@ -58,8 +58,8 @@
   "fundFacts": {
     "sharesOutstanding": 114500000,
     "portfolioTurnover": 23.94,
-    "publishedTotalHoldings": 2335,
-    "bidAskMidpoint": 47.12
+    "publishedTotalHoldings": 2327,
+    "bidAskMidpoint": 47.44
   },
   "yields": {
     "dividendYield": 3.5,
@@ -80,8 +80,8 @@
       "mo1Text": "-3.42%",
       "mo3": -9.82,
       "mo3Text": "-9.82%",
-      "qtd": -4.7,
-      "qtdText": "-4.70%",
+      "qtd": -9.61,
+      "qtdText": "-9.61%",
       "ytd": 1.78,
       "ytdText": "1.78%",
       "yr1": 4.24,
@@ -243,12 +243,12 @@
       "holdings/010.json"
     ],
     "pageSize": 250,
-    "totalRows": 2335,
-    "asOfDate": "2026-12-08",
-    "asOf": "Dec 08 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (SCHC_FundHoldings_2026-12-08.CSV, via read-only rendering proxy)",
+    "totalRows": 2327,
+    "asOfDate": "2026-12-09",
+    "asOf": "Dec 09 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (SCHC_FundHoldings_2026-12-09.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 2335
+    "publishedTotalHoldings": 2327
   },
   "history": {
     "pages": [
@@ -259,8 +259,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4252,
-    "asOf": "Dec 09 2026",
+    "totalRows": 4253,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

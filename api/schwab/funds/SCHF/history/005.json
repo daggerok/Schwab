@@ -2,7 +2,7 @@
   "ticker": "SCHF",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4301,
+  "totalRows": 4302,
   "headers": [
     "Date",
     "Close",
@@ -1815,6 +1815,12 @@
       "Close": "26.469999313354492",
       "Adj Close": "26.47",
       "Volume": "10866400"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "25.190000534057617",
+      "Adj Close": "25.19",
+      "Volume": "16302558"
     }
   ]
 }
