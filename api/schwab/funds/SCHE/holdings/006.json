@@ -2,7 +2,7 @@
   "ticker": "SCHE",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 2238,
+  "totalRows": 2240,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "MLP SAGLIK HIZMETLERI",
+      "Ticker": "-",
+      "Identifier": "BBG00JDHCTT8",
+      "Weight": "0.006919",
+      "Market Value": "798694.93",
+      "Shares Held": "95648",
+      "Asset Category": "Health Care"
+    },
     {
       "Name": "UNITED NOVA TECHNOLOGY LTD A",
       "Ticker": "-",
@@ -2252,15 +2261,6 @@
       "Weight": "0.004259",
       "Market Value": "491702.56",
       "Shares Held": "179400",
-      "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "SHENZHEN KEDALI INDUSTRY A",
-      "Ticker": "-",
-      "Identifier": "BBG00JMZYGF7",
-      "Weight": "0.004245",
-      "Market Value": "489986.57",
-      "Shares Held": "23100",
       "Asset Category": "Consumer Discretionary"
     }
   ]

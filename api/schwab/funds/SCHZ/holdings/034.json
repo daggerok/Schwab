@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 34,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CONSOLIDATED EDISON CO OF NEW YORK",
+      "Ticker": "-",
+      "Identifier": "BBG00461KHJ2",
+      "Weight": "0.001781",
+      "Market Value": "194240.96",
+      "Shares Held": "250000",
+      "Asset Category": "Utilities",
+      "Coupon": "3.95",
+      "Maturity": "03/01/2043"
+    },
+    {
+      "Name": "EOG RESOURCES INC",
+      "Ticker": "-",
+      "Identifier": "BBG00T2NJ495",
+      "Weight": "0.001781",
+      "Market Value": "194226.48",
+      "Shares Held": "230000",
+      "Asset Category": "Energy",
+      "Coupon": "4.95",
+      "Maturity": "04/15/2050"
+    },
+    {
+      "Name": "INTEL CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG00RPK2N96",
+      "Weight": "0.001781",
+      "Market Value": "194224.63",
+      "Shares Held": "395000",
+      "Asset Category": "Information Technology",
+      "Coupon": "3.1",
+      "Maturity": "02/15/2060"
+    },
+    {
+      "Name": "THERMO FISHER SCIENTIFIC INC",
+      "Ticker": "-",
+      "Identifier": "BBG00HFCMK73",
+      "Weight": "0.001781",
+      "Market Value": "194196.02",
+      "Shares Held": "250000",
+      "Asset Category": "Health Care",
+      "Coupon": "4.1",
+      "Maturity": "08/15/2047"
+    },
     {
       "Name": "JACKSON FINANCIAL INC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Materials",
       "Coupon": "5",
       "Maturity": "09/01/2034"
-    },
-    {
-      "Name": "NORTHERN STATES POWER COMPANY (MIN",
-      "Ticker": "-",
-      "Identifier": "BBG00VC8NN95",
-      "Weight": "0.001728",
-      "Market Value": "188486.4",
-      "Shares Held": "330000",
-      "Asset Category": "Utilities",
-      "Coupon": "2.6",
-      "Maturity": "06/01/2051"
-    },
-    {
-      "Name": "GE HEALTHCARE TECHNOLOGIES INC",
-      "Ticker": "-",
-      "Identifier": "BBG01YV6QBX7",
-      "Weight": "0.001728",
-      "Market Value": "188448.26",
-      "Shares Held": "200000",
-      "Asset Category": "Health Care",
-      "Coupon": "4.95",
-      "Maturity": "12/15/2035"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG008MMB195",
-      "Weight": "0.001728",
-      "Market Value": "188400.66",
-      "Shares Held": "209171.82",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.5",
-      "Maturity": "05/20/2045"
-    },
-    {
-      "Name": "UNUM GROUP",
-      "Ticker": "-",
-      "Identifier": "BBG00PDLXT30",
-      "Weight": "0.001727",
-      "Market Value": "188362.07",
-      "Shares Held": "195000",
-      "Asset Category": "Financials",
-      "Coupon": "4",
-      "Maturity": "06/15/2029"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 2326,
+  "totalRows": 2327,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "NIHON M&A CENTER HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "BBG000H68CY5",
+      "Weight": "0.043584",
+      "Market Value": "2262596.61",
+      "Shares Held": "594573",
+      "Asset Category": "Financials"
+    },
     {
       "Name": "ALTUS GROUP",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "1668240.71",
       "Shares Held": "535210",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "ESR REAL ESTATE INVESTMENT TRUST U",
-      "Ticker": "-",
-      "Identifier": "BBG000JZDDS8",
-      "Weight": "0.032051",
-      "Market Value": "1663902.24",
-      "Shares Held": "1168326",
-      "Asset Category": "Real Estate"
     }
   ]
 }

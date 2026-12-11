@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 12,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ORANGE CNTY FLA TOURIST DEV TA",
+      "Ticker": "-",
+      "Identifier": "BBG022QMVG15",
+      "Weight": "0.01217",
+      "Market Value": "503407.12",
+      "Shares Held": "485000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2043"
+    },
+    {
+      "Name": "HAMPTON RDS VA TRANSN ACCOUNTA",
+      "Ticker": "-",
+      "Identifier": "BBG016X9QXK6",
+      "Weight": "0.012164",
+      "Market Value": "503165.94",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2048"
+    },
+    {
+      "Name": "ST LUCIE CNTY FLA SCH BRD CTFS",
+      "Ticker": "-",
+      "Identifier": "BBG01HGS61J3",
+      "Weight": "0.012159",
+      "Market Value": "502977.53",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.25",
+      "Maturity": "07/01/2053"
+    },
+    {
+      "Name": "RICHMOND VA PUB UTIL REV",
+      "Ticker": "-",
+      "Identifier": "BBG00F941KJ2",
+      "Weight": "0.012156",
+      "Market Value": "502830.63",
+      "Shares Held": "540000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "01/15/2040"
+    },
     {
       "Name": "TRIBOROUGH BRDG & TUNL AUTH N",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "02/01/2031"
-    },
-    {
-      "Name": "OKLAHOMA ST WTR RES BRD REVOLV",
-      "Ticker": "-",
-      "Identifier": "BBG01G9TH243",
-      "Weight": "0.011301",
-      "Market Value": "467492.54",
-      "Shares Held": "550000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.125",
-      "Maturity": "04/01/2053"
-    },
-    {
-      "Name": "MASSACHUSETTS ST TRANSN FD REV",
-      "Ticker": "-",
-      "Identifier": "BBG01XS96C58",
-      "Weight": "0.011297",
-      "Market Value": "467309.68",
-      "Shares Held": "450000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/01/2045"
-    },
-    {
-      "Name": "MASSACHUSETTS BAY TRANSPORTATION A",
-      "Ticker": "-",
-      "Identifier": "BBG0236Q61F2",
-      "Weight": "0.011295",
-      "Market Value": "467237.14",
-      "Shares Held": "420000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2038"
-    },
-    {
-      "Name": "ALABAMA ST PUB SCH & COLLEGE A",
-      "Ticker": "-",
-      "Identifier": "BBG00XV3CTZ1",
-      "Weight": "0.011281",
-      "Market Value": "466650.45",
-      "Shares Held": "440000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2034"
     }
   ]
 }

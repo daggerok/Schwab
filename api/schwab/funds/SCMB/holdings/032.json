@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 32,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "LOWER COLO RIV AUTH TEX TRANSM",
+      "Ticker": "-",
+      "Identifier": "BBG01GJTJ384",
+      "Weight": "0.001573",
+      "Market Value": "65057.3",
+      "Shares Held": "60000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/15/2033"
+    },
+    {
+      "Name": "AMERICAN MUN PWR OHIO INC REV",
+      "Ticker": "-",
+      "Identifier": "BBG0133T56V2",
+      "Weight": "0.001571",
+      "Market Value": "64969.31",
+      "Shares Held": "65000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "02/15/2034"
+    },
+    {
+      "Name": "NEW YORK ST DORM AUTH SALES TA",
+      "Ticker": "-",
+      "Identifier": "BBG00K8H7X45",
+      "Weight": "0.001566",
+      "Market Value": "64777.55",
+      "Shares Held": "75000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "03/15/2047"
+    },
+    {
+      "Name": "SALEM-KEIZER ORE SCH DIST NO 24J",
+      "Ticker": "-",
+      "Identifier": "BBG000V18XC8",
+      "Weight": "0.001562",
+      "Market Value": "64605.28",
+      "Shares Held": "70000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "0",
+      "Maturity": "06/15/2029"
+    },
     {
       "Name": "CONNECTICUT ST SPL TAX OBLIG R",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "08/01/2042"
-    },
-    {
-      "Name": "COLORADO SCH MINES INSTL ENTER",
-      "Ticker": "-",
-      "Identifier": "BBG01M2W4PD3",
-      "Weight": "0.000995",
-      "Market Value": "41148.76",
-      "Shares Held": "50000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "12/01/2049"
-    },
-    {
-      "Name": "NORTH TEX TWY AUTH REV",
-      "Ticker": "-",
-      "Identifier": "BBG0266P9WN7",
-      "Weight": "0.000994",
-      "Market Value": "41106.01",
-      "Shares Held": "40000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "01/01/2043"
-    },
-    {
-      "Name": "NEW YORK ST URBAN DEV CORP ST",
-      "Ticker": "-",
-      "Identifier": "BBG00QN8R973",
-      "Weight": "0.000993",
-      "Market Value": "41090.26",
-      "Shares Held": "40000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2041"
-    },
-    {
-      "Name": "UNIVERSITY CALIF REVS",
-      "Ticker": "-",
-      "Identifier": "BBG00L02QVF5",
-      "Weight": "0.000992",
-      "Market Value": "41051.98",
-      "Shares Held": "40000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/15/2037"
     }
   ]
 }

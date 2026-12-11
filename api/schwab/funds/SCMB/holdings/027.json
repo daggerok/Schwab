@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 27,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CHARLOTTE N C STORM WTR FEE RE",
+      "Ticker": "-",
+      "Identifier": "BBG01PFTGSV0",
+      "Weight": "0.003419",
+      "Market Value": "141446.19",
+      "Shares Held": "170000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "12/01/2054"
+    },
+    {
+      "Name": "LOWER COLO RIV AUTH TEX TRANSM",
+      "Ticker": "-",
+      "Identifier": "BBG00XML0T39",
+      "Weight": "0.003418",
+      "Market Value": "141400.93",
+      "Shares Held": "140000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/15/2045"
+    },
+    {
+      "Name": "HOMEWOOD ALA EDL BLDG AUTH REV",
+      "Ticker": "-",
+      "Identifier": "BBG01MZCZF21",
+      "Weight": "0.003417",
+      "Market Value": "141364.6",
+      "Shares Held": "150000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.5",
+      "Maturity": "10/01/2054"
+    },
+    {
+      "Name": "GREGORY PORTLAND TEX INDPT SCH",
+      "Ticker": "-",
+      "Identifier": "BBG01HP78YZ7",
+      "Weight": "0.003417",
+      "Market Value": "141331.21",
+      "Shares Held": "155000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "02/15/2043"
+    },
     {
       "Name": "MICHIGAN ST UNIV REVS",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "01/01/2047"
-    },
-    {
-      "Name": "NEVADA ST HWY IMPT REV",
-      "Ticker": "-",
-      "Identifier": "BBG00FWRV676",
-      "Weight": "0.003066",
-      "Market Value": "126848.06",
-      "Shares Held": "125000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2031"
-    },
-    {
-      "Name": "BEXAR CNTY TEX",
-      "Ticker": "-",
-      "Identifier": "BBG01KDWFHK3",
-      "Weight": "0.003066",
-      "Market Value": "126823.51",
-      "Shares Held": "125000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/15/2049"
-    },
-    {
-      "Name": "AUSTIN TEX WTR & WASTEWATER SY",
-      "Ticker": "-",
-      "Identifier": "BBG00XY95969",
-      "Weight": "0.003065",
-      "Market Value": "126791.56",
-      "Shares Held": "125000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/15/2045"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG00HVK9X29",
-      "Weight": "0.003065",
-      "Market Value": "126778.09",
-      "Shares Held": "125000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "02/15/2038"
     }
   ]
 }

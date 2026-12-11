@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 21,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CONNECTICUT ST SPL TAX OBLIG R",
+      "Ticker": "-",
+      "Identifier": "BBG013B84S24",
+      "Weight": "0.00585",
+      "Market Value": "241998.57",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "11/01/2039"
+    },
+    {
+      "Name": "SAN ANTONIO TEX ELEC & GAS REV",
+      "Ticker": "-",
+      "Identifier": "BBG01N63XJK5",
+      "Weight": "0.005849",
+      "Market Value": "241958.5",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/01/2054"
+    },
+    {
+      "Name": "NEW YORK N Y CITY MUN WTR FIN",
+      "Ticker": "-",
+      "Identifier": "BBG01LQSFW23",
+      "Weight": "0.005847",
+      "Market Value": "241859.72",
+      "Shares Held": "220000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2035"
+    },
+    {
+      "Name": "PROSPER TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG0087LQCB1",
+      "Weight": "0.005843",
+      "Market Value": "241685.95",
+      "Shares Held": "270000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "02/15/2043"
+    },
     {
       "Name": "TRIBOROUGH BRDG & TUNL AUTH N",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.5",
       "Maturity": "03/15/2051"
-    },
-    {
-      "Name": "CLARK CNTY NEV",
-      "Ticker": "-",
-      "Identifier": "BBG00K850VN1",
-      "Weight": "0.005363",
-      "Market Value": "221857.74",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "07/01/2044"
-    },
-    {
-      "Name": "PENNSYLVANIA ST TPK COMMN TPK",
-      "Ticker": "-",
-      "Identifier": "BBG00YXTB9Z5",
-      "Weight": "0.005363",
-      "Market Value": "221837.4",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "12/01/2043"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG00KB2V511",
-      "Weight": "0.005358",
-      "Market Value": "221645.57",
-      "Shares Held": "215000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/15/2033"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG00LDN85K6",
-      "Weight": "0.005354",
-      "Market Value": "221464.37",
-      "Shares Held": "215000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/15/2034"
     }
   ]
 }

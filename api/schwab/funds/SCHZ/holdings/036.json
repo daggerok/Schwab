@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 36,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "DOW CHEMICAL CO",
+      "Ticker": "-",
+      "Identifier": "BBG01X1F02H8",
+      "Weight": "0.00166",
+      "Market Value": "180987.8",
+      "Shares Held": "190000",
+      "Asset Category": "Materials",
+      "Coupon": "5.65",
+      "Maturity": "03/15/2036"
+    },
+    {
+      "Name": "VENTAS REALTY LP",
+      "Ticker": "-",
+      "Identifier": "BBG00PZ0YWL4",
+      "Weight": "0.00166",
+      "Market Value": "180977.61",
+      "Shares Held": "195000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "01/15/2030"
+    },
+    {
+      "Name": "CAMDEN PROPERTY TRUST",
+      "Ticker": "-",
+      "Identifier": "BBG00PD44KQ4",
+      "Weight": "0.001659",
+      "Market Value": "180906.54",
+      "Shares Held": "191000",
+      "Asset Category": "Real Estate",
+      "Coupon": "3.15",
+      "Maturity": "07/01/2029"
+    },
+    {
+      "Name": "ANHEUSER-BUSCH INBEV WORLDWIDE INC",
+      "Ticker": "-",
+      "Identifier": "BBG00KDPQMB6",
+      "Weight": "0.001659",
+      "Market Value": "180891.23",
+      "Shares Held": "220000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.75",
+      "Maturity": "04/15/2058"
+    },
     {
       "Name": "WEC ENERGY GROUP INC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "3",
       "Maturity": "05/01/2040"
-    },
-    {
-      "Name": "TARGET CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG01VF19TF2",
-      "Weight": "0.001588",
-      "Market Value": "173148.11",
-      "Shares Held": "175000",
-      "Asset Category": "Consumer Staples",
-      "Coupon": "4.35",
-      "Maturity": "06/15/2028"
-    },
-    {
-      "Name": "SIMON PROPERTY GROUP LP",
-      "Ticker": "-",
-      "Identifier": "BBG002QJQLG3",
-      "Weight": "0.001587",
-      "Market Value": "173100.92",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.75",
-      "Maturity": "03/15/2042"
-    },
-    {
-      "Name": "CSX CORP",
-      "Ticker": "-",
-      "Identifier": "BBG00NFNFB29",
-      "Weight": "0.001587",
-      "Market Value": "173074.16",
-      "Shares Held": "215000",
-      "Asset Category": "Industrials",
-      "Coupon": "4.5",
-      "Maturity": "03/15/2049"
-    },
-    {
-      "Name": "THE WILLIAMS COMPANIES INC",
-      "Ticker": "-",
-      "Identifier": "BBG024XY5KP1",
-      "Weight": "0.001586",
-      "Market Value": "173004.8",
-      "Shares Held": "175000",
-      "Asset Category": "Energy",
-      "Coupon": "5",
-      "Maturity": "10/15/2029"
     }
   ]
 }

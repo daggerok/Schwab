@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 19,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "T-MOBILE USA INC",
+      "Ticker": "-",
+      "Identifier": "BBG00YV1X5J0",
+      "Weight": "0.003108",
+      "Market Value": "338965.99",
+      "Shares Held": "360000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.625",
+      "Maturity": "02/15/2029"
+    },
+    {
+      "Name": "TOYOTA MOTOR CREDIT CORP",
+      "Ticker": "-",
+      "Identifier": "BBG01MVCHFJ7",
+      "Weight": "0.003105",
+      "Market Value": "338612.47",
+      "Shares Held": "340000",
+      "Asset Category": "Financials",
+      "Coupon": "5.05",
+      "Maturity": "05/16/2029"
+    },
+    {
+      "Name": "KRAFT HEINZ FOODS CO",
+      "Ticker": "-",
+      "Identifier": "BBG00DDZTGK0",
+      "Weight": "0.003105",
+      "Market Value": "338561.88",
+      "Shares Held": "439000",
+      "Asset Category": "Consumer Staples",
+      "Coupon": "4.375",
+      "Maturity": "06/01/2046"
+    },
+    {
+      "Name": "CHARTER COMMUNICATIONS OPERATING L",
+      "Ticker": "-",
+      "Identifier": "BBG0247J62N4",
+      "Weight": "0.003104",
+      "Market Value": "338512.2",
+      "Shares Held": "350000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "6.95",
+      "Maturity": "08/15/2036"
+    },
     {
       "Name": "TORONTO-DOMINION BANK/THE",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.375",
       "Maturity": "05/28/2031"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS MIRROR",
-      "Ticker": "-",
-      "Identifier": "BBG00MDJ7GS2",
-      "Weight": "0.002964",
-      "Market Value": "323256.84",
-      "Shares Held": "363720.78",
-      "Asset Category": "Financials",
-      "Coupon": "3.5",
-      "Maturity": "12/01/2047"
-    },
-    {
-      "Name": "TSMC ARIZONA CORP",
-      "Ticker": "-",
-      "Identifier": "BBG0133D4L36",
-      "Weight": "0.002964",
-      "Market Value": "323248.25",
-      "Shares Held": "435000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.125",
-      "Maturity": "10/25/2041"
-    },
-    {
-      "Name": "EQUINOR ASA",
-      "Ticker": "-",
-      "Identifier": "BBG004JPQB11",
-      "Weight": "0.002964",
-      "Market Value": "323186.04",
-      "Shares Held": "410000",
-      "Asset Category": "Energy",
-      "Coupon": "3.95",
-      "Maturity": "05/15/2043"
-    },
-    {
-      "Name": "ENERGY TRANSFER LP",
-      "Ticker": "-",
-      "Identifier": "BBG01N74MS42",
-      "Weight": "0.002963",
-      "Market Value": "323136.41",
-      "Shares Held": "350000",
-      "Asset Category": "Energy",
-      "Coupon": "6.05",
-      "Maturity": "09/01/2054"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHE",
   "page": 8,
   "pageSize": 250,
-  "totalRows": 2238,
+  "totalRows": 2240,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "SHANGHAI ZHENHUA HEAVY INDUSTRY LT",
+      "Ticker": "-",
+      "Identifier": "BBG000BYCB13",
+      "Weight": "0.00283",
+      "Market Value": "326699.41",
+      "Shares Held": "1346120",
+      "Asset Category": "Industrials"
+    },
     {
       "Name": "ACEN CORPORATION CORP",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "192171.51",
       "Shares Held": "14152",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "EURO",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "0.001659",
-      "Market Value": "191522.11",
-      "Shares Held": "182950.99",
-      "Asset Category": "-"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 17,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "MARYLAND ST TRANSN AUTH TRANSN",
+      "Ticker": "-",
+      "Identifier": "BBG01LKZMJZ8",
+      "Weight": "0.007638",
+      "Market Value": "315946.83",
+      "Shares Held": "285000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2035"
+    },
+    {
+      "Name": "MASSACHUSETTS ST",
+      "Ticker": "-",
+      "Identifier": "BBG00BH8MXC9",
+      "Weight": "0.007638",
+      "Market Value": "315943.15",
+      "Shares Held": "380000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.25",
+      "Maturity": "09/01/2040"
+    },
+    {
+      "Name": "KANSAS ST DEV FIN AUTH REV",
+      "Ticker": "-",
+      "Identifier": "BBG021VFN8K2",
+      "Weight": "0.007637",
+      "Market Value": "315915.62",
+      "Shares Held": "350000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.125",
+      "Maturity": "05/01/2044"
+    },
+    {
+      "Name": "NEW YORK N Y",
+      "Ticker": "-",
+      "Identifier": "BBG01GWQ1GC0",
+      "Weight": "0.007636",
+      "Market Value": "315886.45",
+      "Shares Held": "300000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "08/01/2029"
+    },
     {
       "Name": "PALM BEACH CNTY FLA SCH BRD CT",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "11/15/2035"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG01602V7P3",
-      "Weight": "0.006976",
-      "Market Value": "288580.82",
-      "Shares Held": "270000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2036"
-    },
-    {
-      "Name": "UNIVERSITY COLO ENTERPRISE SYS",
-      "Ticker": "-",
-      "Identifier": "BBG01RG0LPN7",
-      "Weight": "0.006976",
-      "Market Value": "288569.11",
-      "Shares Held": "260000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/01/2036"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG00Z1JM1Z4",
-      "Weight": "0.006976",
-      "Market Value": "288566.44",
-      "Shares Held": "300000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/01/2038"
-    },
-    {
-      "Name": "HONOLULU HAWAII CITY & CNTY",
-      "Ticker": "-",
-      "Identifier": "BBG00RN4PMG3",
-      "Weight": "0.006976",
-      "Market Value": "288559.76",
-      "Shares Held": "285000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/01/2027"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 23,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "PRUDENTIAL FINANCIAL INC",
+      "Ticker": "-",
+      "Identifier": "BBG00WS5ZMJ0",
+      "Weight": "0.002639",
+      "Market Value": "287830.04",
+      "Shares Held": "320000",
+      "Asset Category": "Financials",
+      "Coupon": "3.7",
+      "Maturity": "10/01/2050"
+    },
+    {
+      "Name": "COMCAST CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG00007PT75",
+      "Weight": "0.002639",
+      "Market Value": "287799.68",
+      "Shares Held": "270000",
+      "Asset Category": "Communication Services",
+      "Coupon": "7.05",
+      "Maturity": "03/15/2033"
+    },
+    {
+      "Name": "BECTON DICKINSON AND COMPANY",
+      "Ticker": "-",
+      "Identifier": "BBG01F3MR0G6",
+      "Weight": "0.002639",
+      "Market Value": "287765.23",
+      "Shares Held": "290000",
+      "Asset Category": "Health Care",
+      "Coupon": "4.693",
+      "Maturity": "02/13/2028"
+    },
+    {
+      "Name": "PHILIP MORRIS INTERNATIONAL INC",
+      "Ticker": "-",
+      "Identifier": "BBG00TJX9NZ5",
+      "Weight": "0.002639",
+      "Market Value": "287734.17",
+      "Shares Held": "320000",
+      "Asset Category": "Consumer Staples",
+      "Coupon": "2.1",
+      "Maturity": "05/01/2030"
+    },
     {
       "Name": "PACIFICORP",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "10.75",
       "Maturity": "08/01/2039"
-    },
-    {
-      "Name": "ENTERGY CORP",
-      "Ticker": "-",
-      "Identifier": "BBG0245DTDD1",
-      "Weight": "0.002531",
-      "Market Value": "276032.72",
-      "Shares Held": "285000",
-      "Asset Category": "Utilities",
-      "Coupon": "6.5",
-      "Maturity": "12/15/2058"
-    },
-    {
-      "Name": "ASTRAZENECA FINANCE LLC",
-      "Ticker": "-",
-      "Identifier": "BBG020MCNKX0",
-      "Weight": "0.002531",
-      "Market Value": "276005.01",
-      "Shares Held": "295000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.6",
-      "Maturity": "03/02/2036"
-    },
-    {
-      "Name": "SIMMONS FIRST NATIONAL CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG01X56YK41",
-      "Weight": "0.002531",
-      "Market Value": "275996.78",
-      "Shares Held": "280000",
-      "Asset Category": "Financials",
-      "Coupon": "6.25",
-      "Maturity": "10/01/2035"
-    },
-    {
-      "Name": "AETNA INC",
-      "Ticker": "-",
-      "Identifier": "BBG00000R0K6",
-      "Weight": "0.002531",
-      "Market Value": "275954.53",
-      "Shares Held": "265000",
-      "Asset Category": "Health Care",
-      "Coupon": "6.625",
-      "Maturity": "06/15/2036"
     }
   ]
 }

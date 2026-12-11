@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 2326,
+  "totalRows": 2327,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "ANTIN INFRASTRUCTURE PARTNERS",
+      "Ticker": "-",
+      "Identifier": "BBG012JF87V2",
+      "Weight": "0.018803",
+      "Market Value": "976114.19",
+      "Shares Held": "123506",
+      "Asset Category": "Financials"
+    },
     {
       "Name": "TOWA PHARMACEUTICAL",
       "Ticker": "-",
@@ -2252,15 +2261,6 @@
       "Weight": "0.013761",
       "Market Value": "714398.71",
       "Shares Held": "50433",
-      "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "KEIHANSHIN BUILDING LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BQPD67",
-      "Weight": "0.013753",
-      "Market Value": "713968.7",
-      "Shares Held": "139485",
       "Asset Category": "Real Estate"
     }
   ]

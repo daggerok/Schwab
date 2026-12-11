@@ -2,7 +2,7 @@
   "ticker": "FNDC",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 1579,
+  "totalRows": 1580,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "ITOCHU ENEX LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BMW7R8",
+      "Weight": "0.026898",
+      "Market Value": "778725.55",
+      "Shares Held": "64189",
+      "Asset Category": "Energy"
+    },
     {
       "Name": "NACHI-FUJIKOSHI CORP",
       "Ticker": "-",
@@ -2252,15 +2261,6 @@
       "Weight": "0.008837",
       "Market Value": "255850.65",
       "Shares Held": "8669",
-      "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "AXIAL RETAILING INC",
-      "Ticker": "-",
-      "Identifier": "BBG000BDJTH6",
-      "Weight": "0.00878",
-      "Market Value": "254186.39",
-      "Shares Held": "28901",
       "Asset Category": "Consumer Staples"
     }
   ]

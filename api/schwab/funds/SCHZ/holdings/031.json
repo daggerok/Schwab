@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 31,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "COMMONWEALTH EDISON COMPANY",
+      "Ticker": "-",
+      "Identifier": "BBG0225FHB47",
+      "Weight": "0.001952",
+      "Market Value": "212899.93",
+      "Shares Held": "220000",
+      "Asset Category": "Utilities",
+      "Coupon": "4.55",
+      "Maturity": "06/01/2031"
+    },
+    {
+      "Name": "KEMPER CORP",
+      "Ticker": "-",
+      "Identifier": "BBG00XK3KSX8",
+      "Weight": "0.001952",
+      "Market Value": "212892.74",
+      "Shares Held": "245000",
+      "Asset Category": "Financials",
+      "Coupon": "2.4",
+      "Maturity": "09/30/2030"
+    },
+    {
+      "Name": "FGOLD 20YR",
+      "Ticker": "-",
+      "Identifier": "BBG00GW0XSG3",
+      "Weight": "0.001952",
+      "Market Value": "212878.74",
+      "Shares Held": "232330.39",
+      "Asset Category": "Financials",
+      "Coupon": "3",
+      "Maturity": "09/01/2037"
+    },
+    {
+      "Name": "FNMA 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG00FXWW4T4",
+      "Weight": "0.001952",
+      "Market Value": "212866.66",
+      "Shares Held": "232295.08",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "04/01/2047"
+    },
     {
       "Name": "PUBLIC SERVICE COMPANY OF NEW HAMP",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "6.35",
       "Maturity": "01/05/2034"
-    },
-    {
-      "Name": "LEIDOS INC",
-      "Ticker": "-",
-      "Identifier": "BBG01FC3RGD6",
-      "Weight": "0.001873",
-      "Market Value": "204216.62",
-      "Shares Held": "205000",
-      "Asset Category": "Information Technology",
-      "Coupon": "5.75",
-      "Maturity": "03/15/2033"
-    },
-    {
-      "Name": "NEW YORK N Y",
-      "Ticker": "-",
-      "Identifier": "BBG001BJVH10",
-      "Weight": "0.001873",
-      "Market Value": "204214.22",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "6.271",
-      "Maturity": "12/01/2037"
-    },
-    {
-      "Name": "CONSOLIDATED EDISON COMPANY OF NEW",
-      "Ticker": "-",
-      "Identifier": "BBG00P2YVJP4",
-      "Weight": "0.001873",
-      "Market Value": "204204.04",
-      "Shares Held": "275000",
-      "Asset Category": "Utilities",
-      "Coupon": "4.125",
-      "Maturity": "05/15/2049"
-    },
-    {
-      "Name": "GENUINE PARTS COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG00Y040X12",
-      "Weight": "0.001872",
-      "Market Value": "204165.2",
-      "Shares Held": "230000",
-      "Asset Category": "Consumer Discretionary",
-      "Coupon": "1.875",
-      "Maturity": "11/01/2030"
     }
   ]
 }

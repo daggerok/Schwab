@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FHMS_K-176",
+      "Ticker": "-",
+      "Identifier": "BBG01ZRHCWM6",
+      "Weight": "0.012924",
+      "Market Value": "1409346.34",
+      "Shares Held": "1500000",
+      "Asset Category": "Financials",
+      "Coupon": "0",
+      "Maturity": "01/25/2064"
+    },
+    {
+      "Name": "MEXICO (UNITED MEXICAN STATES) (GO",
+      "Ticker": "-",
+      "Identifier": "BBG0237B56T9",
+      "Weight": "0.012891",
+      "Market Value": "1405782.14",
+      "Shares Held": "1500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "6.25",
+      "Maturity": "08/27/2037"
+    },
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG013QR4KF9",
+      "Weight": "0.012877",
+      "Market Value": "1404227.32",
+      "Shares Held": "1715468.51",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.5",
+      "Maturity": "03/20/2052"
+    },
+    {
+      "Name": "INTERNATIONAL BANK FOR RECONSTRUCT",
+      "Ticker": "-",
+      "Identifier": "BBG01K20S126",
+      "Weight": "0.012858",
+      "Market Value": "1402216.44",
+      "Shares Held": "1415000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.75",
+      "Maturity": "11/14/2033"
+    },
     {
       "Name": "WFCM_25-C64",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.223",
       "Maturity": "05/01/2029"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG01TQ7B2Z6",
-      "Weight": "0.010434",
-      "Market Value": "1137848.99",
-      "Shares Held": "1193836.44",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/20/2055"
-    },
-    {
-      "Name": "PERU (REPUBLIC OF)",
-      "Ticker": "-",
-      "Identifier": "BBG00008FJV9",
-      "Weight": "0.010398",
-      "Market Value": "1133901.22",
-      "Shares Held": "980000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "8.75",
-      "Maturity": "11/21/2033"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG01NXWL9Z0",
-      "Weight": "0.010398",
-      "Market Value": "1133880.31",
-      "Shares Held": "1129676.58",
-      "Asset Category": "Financials",
-      "Coupon": "6",
-      "Maturity": "07/01/2054"
-    },
-    {
-      "Name": "BANK OF AMERICA CORP",
-      "Ticker": "-",
-      "Identifier": "BBG01RVZG688",
-      "Weight": "0.010394",
-      "Market Value": "1133417.87",
-      "Shares Held": "1160000",
-      "Asset Category": "Financials",
-      "Coupon": "5.511",
-      "Maturity": "01/24/2036"
     }
   ]
 }

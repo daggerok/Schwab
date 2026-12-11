@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 2326,
+  "totalRows": 2327,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "NEXTEER AUTOMOTIVE GROUP LTD",
+      "Ticker": "1316",
+      "Identifier": "BBG004Q13M26",
+      "Weight": "0.024612",
+      "Market Value": "1277693.2",
+      "Shares Held": "2212436",
+      "Asset Category": "Consumer Discretionary"
+    },
     {
       "Name": "SUEDZUCKER AG",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "976759.81",
       "Shares Held": "177229",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "ANTIN INFRASTRUCTURE PARTNERS",
-      "Ticker": "-",
-      "Identifier": "BBG012JF87V2",
-      "Weight": "0.018803",
-      "Market Value": "976114.19",
-      "Shares Held": "123506",
-      "Asset Category": "Financials"
     }
   ]
 }

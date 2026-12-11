@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 30,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG01HWR66M2",
+      "Weight": "0.002486",
+      "Market Value": "102834.61",
+      "Shares Held": "95000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/01/2035"
+    },
+    {
+      "Name": "ILLINOIS ST",
+      "Ticker": "-",
+      "Identifier": "BBG00LSLL823",
+      "Weight": "0.002486",
+      "Market Value": "102822.08",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2030"
+    },
+    {
+      "Name": "NEW JERSEY ST TPK AUTH TPK REV",
+      "Ticker": "-",
+      "Identifier": "BBG00H5WFQC9",
+      "Weight": "0.002485",
+      "Market Value": "102779.47",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/01/2028"
+    },
+    {
+      "Name": "CALIFORNIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG015Y3VTT4",
+      "Weight": "0.002484",
+      "Market Value": "102748.24",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "04/01/2047"
+    },
     {
       "Name": "MARYLAND ST",
       "Ticker": "-",
@@ -1723,7 +1767,7 @@
     {
       "Name": "MASSACHUSETTS ST",
       "Ticker": "-",
-      "Identifier": "BBG00DLV3FP5",
+      "Identifier": "BBG00BH8MX84",
       "Weight": "0.002362",
       "Market Value": "97726.18",
       "Shares Held": "100000",
@@ -1734,7 +1778,7 @@
     {
       "Name": "MASSACHUSETTS ST",
       "Ticker": "-",
-      "Identifier": "BBG00BH8MX84",
+      "Identifier": "BBG00DLV3FP5",
       "Weight": "0.002362",
       "Market Value": "97726.18",
       "Shares Held": "100000",
@@ -2504,7 +2548,7 @@
     {
       "Name": "UNIVERSITY CALIF REVS",
       "Ticker": "-",
-      "Identifier": "BBG01NWPWMW8",
+      "Identifier": "BBG01NWPS3S0",
       "Weight": "0.002223",
       "Market Value": "91973.68",
       "Shares Held": "85000",
@@ -2515,7 +2559,7 @@
     {
       "Name": "UNIVERSITY CALIF REVS",
       "Ticker": "-",
-      "Identifier": "BBG01NWPS3S0",
+      "Identifier": "BBG01NWPWMW8",
       "Weight": "0.002223",
       "Market Value": "91973.68",
       "Shares Held": "85000",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.5",
       "Maturity": "02/01/2055"
-    },
-    {
-      "Name": "NORTHEAST OHIO REGL SWR DIST W 2019",
-      "Ticker": "-",
-      "Identifier": "BBG00Q3CSVK1",
-      "Weight": "0.002185",
-      "Market Value": "90403.02",
-      "Shares Held": "110000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "11/15/2039"
-    },
-    {
-      "Name": "SAN DIEGO CALIF UNI SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG00QKYNFF0",
-      "Weight": "0.002182",
-      "Market Value": "90268.18",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "07/01/2044"
-    },
-    {
-      "Name": "CHICAGO ILL WTR REV",
-      "Ticker": "-",
-      "Identifier": "BBG022444KN6",
-      "Weight": "0.002182",
-      "Market Value": "90246",
-      "Shares Held": "90000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2044"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG00MS8XCN5",
-      "Weight": "0.002181",
-      "Market Value": "90229",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "03/15/2043"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG015KNWR27",
+      "Weight": "0.017312",
+      "Market Value": "1887915.12",
+      "Shares Held": "2089493.68",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "06/20/2052"
+    },
     {
       "Name": "FNMA 30YR UMBS",
       "Ticker": "-",
@@ -469,6 +480,17 @@
     {
       "Name": "FNMA 30YR UMBS",
       "Ticker": "-",
+      "Identifier": "BBG024S3NYT1",
+      "Weight": "0.016348",
+      "Market Value": "1782708.32",
+      "Shares Held": "1746983.61",
+      "Asset Category": "Financials",
+      "Coupon": "6.5",
+      "Maturity": "09/01/2056"
+    },
+    {
+      "Name": "FNMA 30YR UMBS",
+      "Ticker": "-",
       "Identifier": "BBG00XS6P504",
       "Weight": "0.016331",
       "Market Value": "1780873.63",
@@ -663,6 +685,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.25",
       "Maturity": "08/16/2032"
+    },
+    {
+      "Name": "FNMA 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG025BJX620",
+      "Weight": "0.01603",
+      "Market Value": "1748119.57",
+      "Shares Held": "1928633.16",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "05/01/2053"
     },
     {
       "Name": "FNMA 30YR UMBS SUPER",
@@ -1952,6 +1985,17 @@
       "Maturity": "08/27/2035"
     },
     {
+      "Name": "FNMA 30YR UMBS",
+      "Ticker": "-",
+      "Identifier": "BBG026CRGV23",
+      "Weight": "0.013828",
+      "Market Value": "1507950.5",
+      "Shares Held": "1497652.69",
+      "Asset Category": "Financials",
+      "Coupon": "6",
+      "Maturity": "11/01/2056"
+    },
+    {
       "Name": "GNMA2 30YR",
       "Ticker": "-",
       "Identifier": "BBG015KNWPQ5",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "2",
       "Maturity": "11/01/2050"
-    },
-    {
-      "Name": "FHMS_K-176",
-      "Ticker": "-",
-      "Identifier": "BBG01ZRHCWM6",
-      "Weight": "0.012924",
-      "Market Value": "1409346.34",
-      "Shares Held": "1500000",
-      "Asset Category": "Financials",
-      "Coupon": "0",
-      "Maturity": "01/25/2064"
-    },
-    {
-      "Name": "MEXICO (UNITED MEXICAN STATES) (GO",
-      "Ticker": "-",
-      "Identifier": "BBG0237B56T9",
-      "Weight": "0.012891",
-      "Market Value": "1405782.14",
-      "Shares Held": "1500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "6.25",
-      "Maturity": "08/27/2037"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG013QR4KF9",
-      "Weight": "0.012877",
-      "Market Value": "1404227.32",
-      "Shares Held": "1715468.51",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2.5",
-      "Maturity": "03/20/2052"
-    },
-    {
-      "Name": "INTERNATIONAL BANK FOR RECONSTRUCT",
-      "Ticker": "-",
-      "Identifier": "BBG01K20S126",
-      "Weight": "0.012858",
-      "Market Value": "1402216.44",
-      "Shares Held": "1415000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.75",
-      "Maturity": "11/14/2033"
     }
   ]
 }

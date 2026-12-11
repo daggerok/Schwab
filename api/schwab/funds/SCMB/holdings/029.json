@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 29,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CALIFORNIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG01PHBL7M7",
+      "Weight": "0.002691",
+      "Market Value": "111329.12",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "08/01/2035"
+    },
+    {
+      "Name": "TRIBOROUGH BRDG & TUNL AUTH N",
+      "Ticker": "-",
+      "Identifier": "BBG01C86DDL4",
+      "Weight": "0.00269",
+      "Market Value": "111291.09",
+      "Shares Held": "110000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "11/15/2035"
+    },
+    {
+      "Name": "OHIO ST WTR DEV AUTH WTR POLLU",
+      "Ticker": "-",
+      "Identifier": "BBG01MFKQ5N4",
+      "Weight": "0.00269",
+      "Market Value": "111288.78",
+      "Shares Held": "105000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2041"
+    },
+    {
+      "Name": "MT PLEASANT S C WTR & SWR REV",
+      "Ticker": "-",
+      "Identifier": "BBG00GGX24P6",
+      "Weight": "0.00269",
+      "Market Value": "111270.73",
+      "Shares Held": "125000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "06/01/2044"
+    },
     {
       "Name": "UTILITY DEBT SECURITIZATION AU",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "11/01/2044"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG01HWR66M2",
-      "Weight": "0.002486",
-      "Market Value": "102834.61",
-      "Shares Held": "95000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/01/2035"
-    },
-    {
-      "Name": "ILLINOIS ST",
-      "Ticker": "-",
-      "Identifier": "BBG00LSLL823",
-      "Weight": "0.002486",
-      "Market Value": "102822.08",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/01/2030"
-    },
-    {
-      "Name": "NEW JERSEY ST TPK AUTH TPK REV",
-      "Ticker": "-",
-      "Identifier": "BBG00H5WFQC9",
-      "Weight": "0.002485",
-      "Market Value": "102779.47",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "01/01/2028"
-    },
-    {
-      "Name": "CALIFORNIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG015Y3VTT4",
-      "Weight": "0.002484",
-      "Market Value": "102748.24",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "04/01/2047"
     }
   ]
 }

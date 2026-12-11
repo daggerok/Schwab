@@ -38,9 +38,9 @@
     "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$25.02",
-    "value": 25.025,
-    "asOfDate": "Dec 10 2026",
+    "display": "$25.04",
+    "value": 25.041,
+    "asOfDate": "Dec 11 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
@@ -58,7 +58,7 @@
   "fundFacts": {
     "sharesOutstanding": 10400000,
     "portfolioTurnover": 53.64,
-    "publishedTotalHoldings": 127,
+    "publishedTotalHoldings": 135,
     "bidAskMidpoint": 25.02
   },
   "yields": {
@@ -80,8 +80,8 @@
       "mo1Text": "0.24%",
       "mo3": 0.77,
       "mo3Text": "0.77%",
-      "qtd": 0.68,
-      "qtdText": "0.68%",
+      "qtd": 0.75,
+      "qtdText": "0.75%",
       "ytd": 3.04,
       "ytdText": "3.04%",
       "yr1": 3.41,
@@ -270,20 +270,20 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 127,
+    "totalRows": 135,
     "asOfDate": "2026-12-10",
     "asOf": "Dec 10 2026",
     "source": "schwabassetmanagement.com full holdings CSV export (SCUS_FundHoldings_2026-12-10.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 127
+    "publishedTotalHoldings": 135
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 585,
-    "asOf": "Dec 10 2026",
+    "totalRows": 586,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

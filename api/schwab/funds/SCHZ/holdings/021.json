@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 21,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FNMA 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG003981RF9",
+      "Weight": "0.002842",
+      "Market Value": "309922.49",
+      "Shares Held": "331373.38",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "07/01/2042"
+    },
+    {
+      "Name": "ATHENE HOLDING LTD",
+      "Ticker": "-",
+      "Identifier": "BBG00JNKTMX2",
+      "Weight": "0.002842",
+      "Market Value": "309873.51",
+      "Shares Held": "315000",
+      "Asset Category": "Financials",
+      "Coupon": "4.125",
+      "Maturity": "01/12/2028"
+    },
+    {
+      "Name": "NEXTERA ENERGY CAPITAL HOLDINGS IN",
+      "Ticker": "-",
+      "Identifier": "BBG01F3MFVY1",
+      "Weight": "0.002841",
+      "Market Value": "309858.33",
+      "Shares Held": "365000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.25",
+      "Maturity": "02/28/2053"
+    },
+    {
+      "Name": "CHENIERE CORPUS CHRISTI HOLDINGS L",
+      "Ticker": "-",
+      "Identifier": "BBG00XLXLLW6",
+      "Weight": "0.00284",
+      "Market Value": "309678.53",
+      "Shares Held": "325000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.7",
+      "Maturity": "11/15/2029"
+    },
     {
       "Name": "PROCTER & GAMBLE CO",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Consumer Discretionary",
       "Coupon": "5",
       "Maturity": "10/01/2028"
-    },
-    {
-      "Name": "UNITEDHEALTH GROUP INC",
-      "Ticker": "-",
-      "Identifier": "BBG00MT62ZB4",
-      "Weight": "0.002726",
-      "Market Value": "297265.14",
-      "Shares Held": "380000",
-      "Asset Category": "Health Care",
-      "Coupon": "4.45",
-      "Maturity": "12/15/2048"
-    },
-    {
-      "Name": "FNMA 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG00PKFJ2V9",
-      "Weight": "0.002726",
-      "Market Value": "297256.27",
-      "Shares Held": "334489.69",
-      "Asset Category": "Financials",
-      "Coupon": "3.5",
-      "Maturity": "12/01/2048"
-    },
-    {
-      "Name": "CONSTELLATION BRANDS INC",
-      "Ticker": "-",
-      "Identifier": "BBG0175RFVF7",
-      "Weight": "0.002726",
-      "Market Value": "297236.97",
-      "Shares Held": "310000",
-      "Asset Category": "Consumer Staples",
-      "Coupon": "4.75",
-      "Maturity": "05/09/2032"
-    },
-    {
-      "Name": "PHILIP MORRIS INTERNATIONAL INC",
-      "Ticker": "-",
-      "Identifier": "BBG007GDN9K1",
-      "Weight": "0.002725",
-      "Market Value": "297199.83",
-      "Shares Held": "375000",
-      "Asset Category": "Consumer Staples",
-      "Coupon": "4.25",
-      "Maturity": "11/10/2044"
     }
   ]
 }

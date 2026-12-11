@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 39,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ALABAMA POWER COMPANY",
+      "Ticker": "-",
+      "Identifier": "BBG01K1Z7D45",
+      "Weight": "0.001444",
+      "Market Value": "157519.01",
+      "Shares Held": "155000",
+      "Asset Category": "Utilities",
+      "Coupon": "5.85",
+      "Maturity": "11/15/2033"
+    },
+    {
+      "Name": "DUKE ENERGY PROGRESS LLC",
+      "Ticker": "-",
+      "Identifier": "BBG01FRDCRD0",
+      "Weight": "0.001444",
+      "Market Value": "157499.92",
+      "Shares Held": "160000",
+      "Asset Category": "Utilities",
+      "Coupon": "5.25",
+      "Maturity": "03/15/2033"
+    },
+    {
+      "Name": "EDISON INTERNATIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG01BFG6BM7",
+      "Weight": "0.001444",
+      "Market Value": "157450.9",
+      "Shares Held": "155000",
+      "Asset Category": "Utilities",
+      "Coupon": "6.95",
+      "Maturity": "11/15/2029"
+    },
+    {
+      "Name": "TARGET CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG00003WQG2",
+      "Weight": "0.001444",
+      "Market Value": "157448.5",
+      "Shares Held": "150000",
+      "Asset Category": "Consumer Staples",
+      "Coupon": "6.35",
+      "Maturity": "11/01/2032"
+    },
     {
       "Name": "FHLMC GOLD 30YR",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.6",
       "Maturity": "04/15/2031"
-    },
-    {
-      "Name": "FNMA 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG009HXQMC9",
-      "Weight": "0.001381",
-      "Market Value": "150604.59",
-      "Shares Held": "167767.4",
-      "Asset Category": "Financials",
-      "Coupon": "3.5",
-      "Maturity": "07/01/2045"
-    },
-    {
-      "Name": "CAMPBELL SOUP COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG01Q357LN7",
-      "Weight": "0.001381",
-      "Market Value": "150578.74",
-      "Shares Held": "170000",
-      "Asset Category": "Consumer Staples",
-      "Coupon": "4.75",
-      "Maturity": "03/23/2035"
-    },
-    {
-      "Name": "WALMART INC",
-      "Ticker": "-",
-      "Identifier": "BBG02614T743",
-      "Weight": "0.001381",
-      "Market Value": "150571.26",
-      "Shares Held": "150000",
-      "Asset Category": "Consumer Staples",
-      "Coupon": "5.15",
-      "Maturity": "10/23/2031"
-    },
-    {
-      "Name": "ESSENT GROUP LTD",
-      "Ticker": "-",
-      "Identifier": "BBG01NJBXT03",
-      "Weight": "0.001381",
-      "Market Value": "150565.26",
-      "Shares Held": "150000",
-      "Asset Category": "Financials",
-      "Coupon": "6.25",
-      "Maturity": "07/01/2029"
     }
   ]
 }

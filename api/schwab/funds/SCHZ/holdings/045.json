@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 45,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ESSENTIAL PROPERTIES LP",
+      "Ticker": "-",
+      "Identifier": "BBG01WT0JWY8",
+      "Weight": "0.001043",
+      "Market Value": "113760.42",
+      "Shares Held": "120000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.4",
+      "Maturity": "12/01/2035"
+    },
+    {
+      "Name": "AVALONBAY COMMUNITIES INC",
+      "Ticker": "-",
+      "Identifier": "BBG01VVLB8Q1",
+      "Weight": "0.001042",
+      "Market Value": "113678.93",
+      "Shares Held": "120000",
+      "Asset Category": "Real Estate",
+      "Coupon": "5",
+      "Maturity": "08/01/2035"
+    },
+    {
+      "Name": "ALLINA HEALTH SYSTEM",
+      "Ticker": "-",
+      "Identifier": "BBG013CTDNF4",
+      "Weight": "0.001042",
+      "Market Value": "113620.16",
+      "Shares Held": "185000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.902",
+      "Maturity": "11/15/2051"
+    },
+    {
+      "Name": "MID-AMERICA APARTMENTS LP",
+      "Ticker": "-",
+      "Identifier": "BBG01YBKRGC9",
+      "Weight": "0.001042",
+      "Market Value": "113613.02",
+      "Shares Held": "120000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.65",
+      "Maturity": "01/15/2033"
+    },
     {
       "Name": "FGOLD 30YR GIANT",
       "Ticker": "-",
@@ -2238,6 +2282,17 @@
       "Maturity": "10/01/2049"
     },
     {
+      "Name": "LANDWIRTSCHAFTLICHE RENTENBANK",
+      "Ticker": "-",
+      "Identifier": "BBG0253328P9",
+      "Weight": "0.000963",
+      "Market Value": "104978.35",
+      "Shares Held": "105000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "09/22/2036"
+    },
+    {
       "Name": "FNMA 15YR",
       "Ticker": "-",
       "Identifier": "BBG00J6P9RN2",
@@ -2709,61 +2764,6 @@
       "Asset Category": "Communication Services",
       "Coupon": "5.15",
       "Maturity": "02/15/2050"
-    },
-    {
-      "Name": "AETNA INC",
-      "Ticker": "-",
-      "Identifier": "BBG0063HNT97",
-      "Weight": "0.000942",
-      "Market Value": "102729.17",
-      "Shares Held": "125000",
-      "Asset Category": "Health Care",
-      "Coupon": "4.75",
-      "Maturity": "03/15/2044"
-    },
-    {
-      "Name": "UDR INC",
-      "Ticker": "-",
-      "Identifier": "BBG00M8R8683",
-      "Weight": "0.000942",
-      "Market Value": "102725.98",
-      "Shares Held": "105000",
-      "Asset Category": "Real Estate",
-      "Coupon": "4.4",
-      "Maturity": "01/26/2029"
-    },
-    {
-      "Name": "AEP TEXAS INC",
-      "Ticker": "-",
-      "Identifier": "BBG00MTN9820",
-      "Weight": "0.000942",
-      "Market Value": "102717.59",
-      "Shares Held": "105000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.95",
-      "Maturity": "06/01/2028"
-    },
-    {
-      "Name": "AT&T INC",
-      "Ticker": "-",
-      "Identifier": "BBG00C85PP91",
-      "Weight": "0.000942",
-      "Market Value": "102706.06",
-      "Shares Held": "105000",
-      "Asset Category": "Communication Services",
-      "Coupon": "6.375",
-      "Maturity": "03/01/2041"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG00LK942B0",
-      "Weight": "0.000941",
-      "Market Value": "102633.94",
-      "Shares Held": "115380.85",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.5",
-      "Maturity": "11/20/2048"
     }
   ]
 }

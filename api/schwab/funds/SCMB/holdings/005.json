@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "MASSACHUSETTS (COMMONWEALTH OF)",
+      "Ticker": "-",
+      "Identifier": "BBG022XF9C89",
+      "Weight": "0.025053",
+      "Market Value": "1036351.74",
+      "Shares Held": "985000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/01/2043"
+    },
+    {
+      "Name": "NEW YORK N Y CITY TR CULTURAL",
+      "Ticker": "-",
+      "Identifier": "BBG021MH3SM4",
+      "Weight": "0.025034",
+      "Market Value": "1035579.46",
+      "Shares Held": "950000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2032"
+    },
+    {
+      "Name": "NEW YORK N Y CITY MUN WTR FIN",
+      "Ticker": "-",
+      "Identifier": "BBG01MG6K3P3",
+      "Weight": "0.025034",
+      "Market Value": "1035576.87",
+      "Shares Held": "1015000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2046"
+    },
     {
       "Name": "HONOLULU HAWAII CITY & CNTY",
       "Ticker": "-",
@@ -245,6 +278,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "10/01/2044"
+    },
+    {
+      "Name": "ALLEGHENY CNTY PA SAN AUTH",
+      "Ticker": "-",
+      "Identifier": "BBG02792QS44",
+      "Weight": "0.024885",
+      "Market Value": "1029401.52",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.5",
+      "Maturity": "12/01/2056"
     },
     {
       "Name": "KATY TEX INDPT SCH DIST",
@@ -612,7 +656,7 @@
     {
       "Name": "NEW YORK N Y",
       "Ticker": "-",
-      "Identifier": "BBG0194FYXF5",
+      "Identifier": "BBG01P7FLTZ7",
       "Weight": "0.024696",
       "Market Value": "1021594.7",
       "Shares Held": "1000000",
@@ -623,7 +667,7 @@
     {
       "Name": "NEW YORK N Y",
       "Ticker": "-",
-      "Identifier": "BBG01P7FLTZ7",
+      "Identifier": "BBG0194FYXF5",
       "Weight": "0.024696",
       "Market Value": "1021594.7",
       "Shares Held": "1000000",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "2.5",
       "Maturity": "05/15/2050"
-    },
-    {
-      "Name": "PERALTA CALIF CMNTY COLLEGE DI",
-      "Ticker": "-",
-      "Identifier": "BBG024H1NLT5",
-      "Weight": "0.022789",
-      "Market Value": "942674.17",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.5",
-      "Maturity": "08/01/2051"
-    },
-    {
-      "Name": "INTERMOUNTAIN PWR AGY UTAH PWR",
-      "Ticker": "-",
-      "Identifier": "BBG0173024Q0",
-      "Weight": "0.022773",
-      "Market Value": "942037.26",
-      "Shares Held": "915000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2041"
-    },
-    {
-      "Name": "MICHIGAN ST BLDG AUTH REV",
-      "Ticker": "-",
-      "Identifier": "BBG01VS5K265",
-      "Weight": "0.022772",
-      "Market Value": "941971.78",
-      "Shares Held": "850000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "04/15/2034"
-    },
-    {
-      "Name": "DOWNEY CALIF UNI SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG01GNN04C5",
-      "Weight": "0.022769",
-      "Market Value": "941872.53",
-      "Shares Held": "1130000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "08/01/2052"
     }
   ]
 }

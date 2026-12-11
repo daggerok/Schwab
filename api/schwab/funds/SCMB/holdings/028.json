@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 28,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEVADA ST HWY IMPT REV",
+      "Ticker": "-",
+      "Identifier": "BBG00FWRV676",
+      "Weight": "0.003066",
+      "Market Value": "126848.06",
+      "Shares Held": "125000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2031"
+    },
+    {
+      "Name": "BEXAR CNTY TEX",
+      "Ticker": "-",
+      "Identifier": "BBG01KDWFHK3",
+      "Weight": "0.003066",
+      "Market Value": "126823.51",
+      "Shares Held": "125000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2049"
+    },
+    {
+      "Name": "AUSTIN TEX WTR & WASTEWATER SY",
+      "Ticker": "-",
+      "Identifier": "BBG00XY95969",
+      "Weight": "0.003065",
+      "Market Value": "126791.56",
+      "Shares Held": "125000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/15/2045"
+    },
+    {
+      "Name": "NEW YORK ST DORM AUTH ST PERS",
+      "Ticker": "-",
+      "Identifier": "BBG00HVK9X29",
+      "Weight": "0.003065",
+      "Market Value": "126778.09",
+      "Shares Held": "125000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/15/2038"
+    },
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "10/01/2052"
-    },
-    {
-      "Name": "CALIFORNIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG01PHBL7M7",
-      "Weight": "0.002691",
-      "Market Value": "111329.12",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/01/2035"
-    },
-    {
-      "Name": "TRIBOROUGH BRDG & TUNL AUTH N",
-      "Ticker": "-",
-      "Identifier": "BBG01C86DDL4",
-      "Weight": "0.00269",
-      "Market Value": "111291.09",
-      "Shares Held": "110000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "11/15/2035"
-    },
-    {
-      "Name": "OHIO ST WTR DEV AUTH WTR POLLU",
-      "Ticker": "-",
-      "Identifier": "BBG01MFKQ5N4",
-      "Weight": "0.00269",
-      "Market Value": "111288.78",
-      "Shares Held": "105000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2041"
-    },
-    {
-      "Name": "MT PLEASANT S C WTR & SWR REV",
-      "Ticker": "-",
-      "Identifier": "BBG00GGX24P6",
-      "Weight": "0.00269",
-      "Market Value": "111270.73",
-      "Shares Held": "125000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "06/01/2044"
     }
   ]
 }

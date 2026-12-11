@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 24,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK ST TWY AUTH ST PERS I",
+      "Ticker": "-",
+      "Identifier": "BBG018RDBGT4",
+      "Weight": "0.004615",
+      "Market Value": "190900.81",
+      "Shares Held": "180000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2039"
+    },
+    {
+      "Name": "NEW YORK ST ENVIRONMENTAL FACS",
+      "Ticker": "-",
+      "Identifier": "BBG01VXTX4M1",
+      "Weight": "0.004615",
+      "Market Value": "190897.52",
+      "Shares Held": "190000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2055"
+    },
+    {
+      "Name": "PENNSYLVANIA ST TPK COMMN OIL",
+      "Ticker": "-",
+      "Identifier": "BBG01WRWSS15",
+      "Weight": "0.004614",
+      "Market Value": "190880.01",
+      "Shares Held": "200000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2053"
+    },
+    {
+      "Name": "DETROIT MICH",
+      "Ticker": "-",
+      "Identifier": "BBG00Z5KGS85",
+      "Weight": "0.004614",
+      "Market Value": "190852.63",
+      "Shares Held": "200000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "04/01/2050"
+    },
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "10/01/2028"
-    },
-    {
-      "Name": "ATLANTA GA WTR & WASTEWTR REV",
-      "Ticker": "-",
-      "Identifier": "BBG01QHNLHN6",
-      "Weight": "0.004168",
-      "Market Value": "172404.35",
-      "Shares Held": "160000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2030"
-    },
-    {
-      "Name": "UNIVERSITY CALIF REVS",
-      "Ticker": "-",
-      "Identifier": "BBG01S1F88L3",
-      "Weight": "0.004167",
-      "Market Value": "172372.32",
-      "Shares Held": "155000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/15/2036"
-    },
-    {
-      "Name": "SEATTLE WASH MUN LT & PWR REV",
-      "Ticker": "-",
-      "Identifier": "BBG007DJ0ZR1",
-      "Weight": "0.004166",
-      "Market Value": "172348.92",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "09/01/2044"
-    },
-    {
-      "Name": "CALIFORNIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG01PHBL337",
-      "Weight": "0.004166",
-      "Market Value": "172313.75",
-      "Shares Held": "165000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/01/2028"
     }
   ]
 }

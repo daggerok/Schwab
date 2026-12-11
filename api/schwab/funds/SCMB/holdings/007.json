@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "DALLAS TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG01CD9NH69",
+      "Weight": "0.019625",
+      "Market Value": "811793.3",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "02/15/2053"
+    },
+    {
+      "Name": "METROPOLITAN TRANSN AUTH N Y R",
+      "Ticker": "-",
+      "Identifier": "BBG01XBJ5480",
+      "Weight": "0.019603",
+      "Market Value": "810909.83",
+      "Shares Held": "745000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/15/2033"
+    },
+    {
+      "Name": "CENTRAL FLA EXPWY AUTH SR LIEN",
+      "Ticker": "-",
+      "Identifier": "BBG00MKGTZJ4",
+      "Weight": "0.019599",
+      "Market Value": "810743.04",
+      "Shares Held": "800000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2043"
+    },
+    {
+      "Name": "MONTGOMERY TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG01G6YK0T8",
+      "Weight": "0.019599",
+      "Market Value": "810718.9",
+      "Shares Held": "1010000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "02/15/2053"
+    },
     {
       "Name": "MARYLAND ST",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "04/01/2056"
-    },
-    {
-      "Name": "SAN DIEGO CA UNIF SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG00J047Y70",
-      "Weight": "0.017651",
-      "Market Value": "730139.6",
-      "Shares Held": "840000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "07/01/2047"
-    },
-    {
-      "Name": "CALIFORNIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG01M681MH8",
-      "Weight": "0.017648",
-      "Market Value": "730023.62",
-      "Shares Held": "700000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "09/01/2034"
-    },
-    {
-      "Name": "CALIFORNIA ST UNIV REV",
-      "Ticker": "-",
-      "Identifier": "BBG01W17RK70",
-      "Weight": "0.017624",
-      "Market Value": "729040.87",
-      "Shares Held": "685000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2043"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG01M0S8PB2",
-      "Weight": "0.017605",
-      "Market Value": "728254.47",
-      "Shares Held": "900000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "03/15/2054"
     }
   ]
 }

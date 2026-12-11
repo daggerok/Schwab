@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 26,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG01B32NVV8",
+      "Weight": "0.003779",
+      "Market Value": "156316.78",
+      "Shares Held": "150000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.25",
+      "Maturity": "11/01/2042"
+    },
+    {
+      "Name": "PORT AUTH N Y & N J",
+      "Ticker": "-",
+      "Identifier": "BBG01MMQZ198",
+      "Weight": "0.003778",
+      "Market Value": "156288.59",
+      "Shares Held": "145000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/15/2039"
+    },
+    {
+      "Name": "MIAMI-DADE CNTY FLA EXPWY AUTH TOL",
+      "Ticker": "-",
+      "Identifier": "BBG0014GHSB5",
+      "Weight": "0.003778",
+      "Market Value": "156272.83",
+      "Shares Held": "155000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2040"
+    },
+    {
+      "Name": "LOS ANGELES CALIF DEPT ARPTS R",
+      "Ticker": "-",
+      "Identifier": "BBG00RZFDP80",
+      "Weight": "0.003777",
+      "Market Value": "156227.72",
+      "Shares Held": "150000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/15/2039"
+    },
     {
       "Name": "DALLAS TEX INDPT SCH DIST",
       "Ticker": "-",
@@ -766,7 +810,7 @@
     {
       "Name": "CONNECTICUT ST SPL TAX OBLIG R",
       "Ticker": "-",
-      "Identifier": "BBG01JNF3K46",
+      "Identifier": "BBG01YRFR9L9",
       "Weight": "0.003696",
       "Market Value": "152897.01",
       "Shares Held": "150000",
@@ -777,7 +821,7 @@
     {
       "Name": "CONNECTICUT ST SPL TAX OBLIG R",
       "Ticker": "-",
-      "Identifier": "BBG01YRFR9L9",
+      "Identifier": "BBG01JNF3K46",
       "Weight": "0.003696",
       "Market Value": "152897.01",
       "Shares Held": "150000",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "08/01/2039"
-    },
-    {
-      "Name": "CHARLOTTE N C STORM WTR FEE RE",
-      "Ticker": "-",
-      "Identifier": "BBG01PFTGSV0",
-      "Weight": "0.003419",
-      "Market Value": "141446.19",
-      "Shares Held": "170000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "12/01/2054"
-    },
-    {
-      "Name": "LOWER COLO RIV AUTH TEX TRANSM",
-      "Ticker": "-",
-      "Identifier": "BBG00XML0T39",
-      "Weight": "0.003418",
-      "Market Value": "141400.93",
-      "Shares Held": "140000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/15/2045"
-    },
-    {
-      "Name": "HOMEWOOD ALA EDL BLDG AUTH REV",
-      "Ticker": "-",
-      "Identifier": "BBG01MZCZF21",
-      "Weight": "0.003417",
-      "Market Value": "141364.6",
-      "Shares Held": "150000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.5",
-      "Maturity": "10/01/2054"
-    },
-    {
-      "Name": "GREGORY PORTLAND TEX INDPT SCH",
-      "Ticker": "-",
-      "Identifier": "BBG01HP78YZ7",
-      "Weight": "0.003417",
-      "Market Value": "141331.21",
-      "Shares Held": "155000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/15/2043"
     }
   ]
 }

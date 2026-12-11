@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 43,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ALEXANDRIA REAL ESTATE EQUITIES IN",
+      "Ticker": "-",
+      "Identifier": "BBG01L9ZYSZ8",
+      "Weight": "0.001203",
+      "Market Value": "131150.4",
+      "Shares Held": "140000",
+      "Asset Category": "Real Estate",
+      "Coupon": "5.25",
+      "Maturity": "05/15/2036"
+    },
+    {
+      "Name": "SOUTHERN CALIFORNIA EDISON COMPANY",
+      "Ticker": "-",
+      "Identifier": "BBG00YRTKJB6",
+      "Weight": "0.001202",
+      "Market Value": "131068.67",
+      "Shares Held": "235000",
+      "Asset Category": "Utilities",
+      "Coupon": "2.95",
+      "Maturity": "02/01/2051"
+    },
+    {
+      "Name": "DIAGEO CAPITAL PLC",
+      "Ticker": "-",
+      "Identifier": "BBG004H7V761",
+      "Weight": "0.001202",
+      "Market Value": "131068.62",
+      "Shares Held": "170000",
+      "Asset Category": "Consumer Staples",
+      "Coupon": "3.875",
+      "Maturity": "04/29/2043"
+    },
+    {
+      "Name": "FNMA 20YR",
+      "Ticker": "-",
+      "Identifier": "BBG00F5NQLD1",
+      "Weight": "0.001201",
+      "Market Value": "131015.38",
+      "Shares Held": "144705.23",
+      "Asset Category": "Financials",
+      "Coupon": "2.5",
+      "Maturity": "12/01/2036"
+    },
     {
       "Name": "JOHNSON CONTROLS INTERNATIONAL PLC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "5.121",
       "Maturity": "04/04/2031"
-    },
-    {
-      "Name": "SOUTHERN CALIFORNIA EDISON COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG0046R95K2",
-      "Weight": "0.001124",
-      "Market Value": "122603.81",
-      "Shares Held": "170000",
-      "Asset Category": "Utilities",
-      "Coupon": "3.9",
-      "Maturity": "03/15/2043"
-    },
-    {
-      "Name": "CUBESMART LP",
-      "Ticker": "-",
-      "Identifier": "BBG01WMCMWW7",
-      "Weight": "0.001124",
-      "Market Value": "122545.9",
-      "Shares Held": "130000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.125",
-      "Maturity": "11/01/2035"
-    },
-    {
-      "Name": "AGREE LP",
-      "Ticker": "-",
-      "Identifier": "BBG0257BN6X9",
-      "Weight": "0.001123",
-      "Market Value": "122502.55",
-      "Shares Held": "125000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.65",
-      "Maturity": "10/15/2036"
-    },
-    {
-      "Name": "BARINGS PRIVATE CREDIT CORP",
-      "Ticker": "-",
-      "Identifier": "BBG022473GP7",
-      "Weight": "0.001123",
-      "Market Value": "122410.17",
-      "Shares Held": "125000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.75",
-      "Maturity": "02/06/2029"
     }
   ]
 }

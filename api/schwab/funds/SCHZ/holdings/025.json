@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 25,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "MONDELEZ INTERNATIONAL INC",
+      "Ticker": "-",
+      "Identifier": "BBG01TT2H3R5",
+      "Weight": "0.00244",
+      "Market Value": "266050.77",
+      "Shares Held": "270000",
+      "Asset Category": "Consumer Staples",
+      "Coupon": "4.25",
+      "Maturity": "05/06/2028"
+    },
+    {
+      "Name": "EATON CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG005DP5LS6",
+      "Weight": "0.00244",
+      "Market Value": "266034.54",
+      "Shares Held": "325000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.15",
+      "Maturity": "11/02/2042"
+    },
+    {
+      "Name": "BAT CAPITAL CORP",
+      "Ticker": "-",
+      "Identifier": "BBG01HQ3H0D3",
+      "Weight": "0.00244",
+      "Market Value": "266031.79",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "7.079",
+      "Maturity": "08/02/2043"
+    },
+    {
+      "Name": "WALMART INC",
+      "Ticker": "-",
+      "Identifier": "BBG019J0FPR7",
+      "Weight": "0.002439",
+      "Market Value": "265995.59",
+      "Shares Held": "325000",
+      "Asset Category": "Consumer Staples",
+      "Coupon": "4.5",
+      "Maturity": "09/09/2052"
+    },
     {
       "Name": "CANADIAN PACIFIC RAILWAY COMPANY",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Communication Services",
       "Coupon": "6.25",
       "Maturity": "11/30/2032"
-    },
-    {
-      "Name": "DELTA AIR LINES 2020-1 CLASS AA PA",
-      "Ticker": "-",
-      "Identifier": "BBG00S5K7082",
-      "Weight": "0.002334",
-      "Market Value": "254570.68",
-      "Shares Held": "262875.96",
-      "Asset Category": "Industrials",
-      "Coupon": "2",
-      "Maturity": "06/10/2028"
-    },
-    {
-      "Name": "BROADRIDGE FINANCIAL SOLUTIONS INC",
-      "Ticker": "-",
-      "Identifier": "BBG00R0XZVW5",
-      "Weight": "0.002334",
-      "Market Value": "254552",
-      "Shares Held": "275000",
-      "Asset Category": "Industrials",
-      "Coupon": "2.9",
-      "Maturity": "12/01/2029"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG009J9KLW6",
-      "Weight": "0.002334",
-      "Market Value": "254491.4",
-      "Shares Held": "256872.23",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/20/2045"
-    },
-    {
-      "Name": "PLAINS ALL AMERICAN LP",
-      "Ticker": "-",
-      "Identifier": "BBG00VC8N2L7",
-      "Weight": "0.002333",
-      "Market Value": "254432.11",
-      "Shares Held": "270000",
-      "Asset Category": "Energy",
-      "Coupon": "3.8",
-      "Maturity": "09/15/2030"
     }
   ]
 }

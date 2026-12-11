@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 50,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,61 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG00BL2V1H2",
+      "Weight": "0.000443",
+      "Market Value": "48322.92",
+      "Shares Held": "55134.21",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "12/20/2045"
+    },
+    {
+      "Name": "HEALTHPEAK OP LLC",
+      "Ticker": "-",
+      "Identifier": "BBG01S53S0M0",
+      "Weight": "0.000443",
+      "Market Value": "48322.43",
+      "Shares Held": "50000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.375",
+      "Maturity": "02/15/2035"
+    },
+    {
+      "Name": "FGOLD 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG0009LJHP8",
+      "Weight": "0.000443",
+      "Market Value": "48316.86",
+      "Shares Held": "49840.68",
+      "Asset Category": "Financials",
+      "Coupon": "4.5",
+      "Maturity": "10/01/2039"
+    },
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG00K7CX692",
+      "Weight": "0.000442",
+      "Market Value": "48207.3",
+      "Shares Held": "55575.95",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "03/20/2048"
+    },
+    {
+      "Name": "CHUBB INA HOLDINGS LLC",
+      "Ticker": "-",
+      "Identifier": "BBG0000CB759",
+      "Weight": "0.000442",
+      "Market Value": "48190.42",
+      "Shares Held": "45000",
+      "Asset Category": "Financials",
+      "Coupon": "6.7",
+      "Maturity": "05/15/2036"
+    },
     {
       "Name": "SAFEHOLD GL HOLDINGS LLC",
       "Ticker": "-",
@@ -2709,61 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "6",
       "Maturity": "07/01/2033"
-    },
-    {
-      "Name": "FGOLD 30YR GIANT",
-      "Ticker": "-",
-      "Identifier": "BBG003GQ5HX9",
-      "Weight": "0.00024",
-      "Market Value": "26220.11",
-      "Shares Held": "27237.94",
-      "Asset Category": "Financials",
-      "Coupon": "4.5",
-      "Maturity": "09/01/2042"
-    },
-    {
-      "Name": "FHLMC GOLD 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG003MMBM72",
-      "Weight": "0.00024",
-      "Market Value": "26167.24",
-      "Shares Held": "29421.29",
-      "Asset Category": "Financials",
-      "Coupon": "3",
-      "Maturity": "12/01/2042"
-    },
-    {
-      "Name": "FNMA 15YR",
-      "Ticker": "-",
-      "Identifier": "BBG004K0ZY87",
-      "Weight": "0.000237",
-      "Market Value": "25875.71",
-      "Shares Held": "26501.07",
-      "Asset Category": "Financials",
-      "Coupon": "2",
-      "Maturity": "05/01/2028"
-    },
-    {
-      "Name": "FHLMC GOLD 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG002N0BMC5",
-      "Weight": "0.000236",
-      "Market Value": "25760.98",
-      "Shares Held": "27430.47",
-      "Asset Category": "Financials",
-      "Coupon": "4",
-      "Maturity": "02/01/2042"
-    },
-    {
-      "Name": "FNMA 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG005S5YKK2",
-      "Weight": "0.000232",
-      "Market Value": "25278.2",
-      "Shares Held": "26426.78",
-      "Asset Category": "Financials",
-      "Coupon": "4.5",
-      "Maturity": "01/01/2044"
     }
   ]
 }

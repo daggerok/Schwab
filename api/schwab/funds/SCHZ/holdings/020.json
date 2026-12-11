@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 20,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FHLMC 30YR UMBS MIRROR",
+      "Ticker": "-",
+      "Identifier": "BBG00MDJ7GS2",
+      "Weight": "0.002964",
+      "Market Value": "323256.84",
+      "Shares Held": "363720.78",
+      "Asset Category": "Financials",
+      "Coupon": "3.5",
+      "Maturity": "12/01/2047"
+    },
+    {
+      "Name": "TSMC ARIZONA CORP",
+      "Ticker": "-",
+      "Identifier": "BBG0133D4L36",
+      "Weight": "0.002964",
+      "Market Value": "323248.25",
+      "Shares Held": "435000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.125",
+      "Maturity": "10/25/2041"
+    },
+    {
+      "Name": "EQUINOR ASA",
+      "Ticker": "-",
+      "Identifier": "BBG004JPQB11",
+      "Weight": "0.002964",
+      "Market Value": "323186.04",
+      "Shares Held": "410000",
+      "Asset Category": "Energy",
+      "Coupon": "3.95",
+      "Maturity": "05/15/2043"
+    },
+    {
+      "Name": "ENERGY TRANSFER LP",
+      "Ticker": "-",
+      "Identifier": "BBG01N74MS42",
+      "Weight": "0.002963",
+      "Market Value": "323136.41",
+      "Shares Held": "350000",
+      "Asset Category": "Energy",
+      "Coupon": "6.05",
+      "Maturity": "09/01/2054"
+    },
     {
       "Name": "WAL-MART STORES INC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.125",
       "Maturity": "11/20/2045"
-    },
-    {
-      "Name": "FNMA 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG003981RF9",
-      "Weight": "0.002842",
-      "Market Value": "309922.49",
-      "Shares Held": "331373.38",
-      "Asset Category": "Financials",
-      "Coupon": "4",
-      "Maturity": "07/01/2042"
-    },
-    {
-      "Name": "ATHENE HOLDING LTD",
-      "Ticker": "-",
-      "Identifier": "BBG00JNKTMX2",
-      "Weight": "0.002842",
-      "Market Value": "309873.51",
-      "Shares Held": "315000",
-      "Asset Category": "Financials",
-      "Coupon": "4.125",
-      "Maturity": "01/12/2028"
-    },
-    {
-      "Name": "NEXTERA ENERGY CAPITAL HOLDINGS IN",
-      "Ticker": "-",
-      "Identifier": "BBG01F3MFVY1",
-      "Weight": "0.002841",
-      "Market Value": "309858.33",
-      "Shares Held": "365000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "02/28/2053"
-    },
-    {
-      "Name": "CHENIERE CORPUS CHRISTI HOLDINGS L",
-      "Ticker": "-",
-      "Identifier": "BBG00XLXLLW6",
-      "Weight": "0.00284",
-      "Market Value": "309678.53",
-      "Shares Held": "325000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.7",
-      "Maturity": "11/15/2029"
     }
   ]
 }

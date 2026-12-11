@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 26,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "DELTA AIR LINES 2020-1 CLASS AA PA",
+      "Ticker": "-",
+      "Identifier": "BBG00S5K7082",
+      "Weight": "0.002334",
+      "Market Value": "254570.68",
+      "Shares Held": "262875.96",
+      "Asset Category": "Industrials",
+      "Coupon": "2",
+      "Maturity": "06/10/2028"
+    },
+    {
+      "Name": "BROADRIDGE FINANCIAL SOLUTIONS INC",
+      "Ticker": "-",
+      "Identifier": "BBG00R0XZVW5",
+      "Weight": "0.002334",
+      "Market Value": "254552",
+      "Shares Held": "275000",
+      "Asset Category": "Industrials",
+      "Coupon": "2.9",
+      "Maturity": "12/01/2029"
+    },
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG009J9KLW6",
+      "Weight": "0.002334",
+      "Market Value": "254491.4",
+      "Shares Held": "256872.23",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/20/2045"
+    },
+    {
+      "Name": "PLAINS ALL AMERICAN LP",
+      "Ticker": "-",
+      "Identifier": "BBG00VC8N2L7",
+      "Weight": "0.002333",
+      "Market Value": "254432.11",
+      "Shares Held": "270000",
+      "Asset Category": "Energy",
+      "Coupon": "3.8",
+      "Maturity": "09/15/2030"
+    },
     {
       "Name": "EASTERN ENERGY GAS HOLDINGS LLC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.2",
       "Maturity": "05/15/2028"
-    },
-    {
-      "Name": "SKYWORKS SOLUTIONS INC",
-      "Ticker": "-",
-      "Identifier": "BBG0245D0SY6",
-      "Weight": "0.002263",
-      "Market Value": "246782.71",
-      "Shares Held": "250000",
-      "Asset Category": "Information Technology",
-      "Coupon": "5",
-      "Maturity": "08/10/2028"
-    },
-    {
-      "Name": "ABBVIE INC",
-      "Ticker": "-",
-      "Identifier": "BBG01SCG3FJ1",
-      "Weight": "0.002263",
-      "Market Value": "246772.27",
-      "Shares Held": "265000",
-      "Asset Category": "Health Care",
-      "Coupon": "5.6",
-      "Maturity": "03/15/2055"
-    },
-    {
-      "Name": "MPLX LP",
-      "Ticker": "-",
-      "Identifier": "BBG00MH8SKD6",
-      "Weight": "0.002262",
-      "Market Value": "246695.33",
-      "Shares Held": "250000",
-      "Asset Category": "Energy",
-      "Coupon": "4.8",
-      "Maturity": "02/15/2029"
-    },
-    {
-      "Name": "ZIONS BANCORPORATION NATIONAL ASSO",
-      "Ticker": "-",
-      "Identifier": "BBG02411WTM2",
-      "Weight": "0.002262",
-      "Market Value": "246667.87",
-      "Shares Held": "250000",
-      "Asset Category": "Financials",
-      "Coupon": "5.239",
-      "Maturity": "10/01/2029"
     }
   ]
 }

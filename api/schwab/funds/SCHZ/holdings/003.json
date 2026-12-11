@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -1037,6 +1037,17 @@
       "Asset Category": "Financials",
       "Coupon": "2.5",
       "Maturity": "06/01/2050"
+    },
+    {
+      "Name": "FHMS_K137",
+      "Ticker": "-",
+      "Identifier": "BBG014FPFYW2",
+      "Weight": "0.022623",
+      "Market Value": "2467094.22",
+      "Shares Held": "2800000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.347",
+      "Maturity": "11/25/2031"
     },
     {
       "Name": "FNMA 30YR UMBS",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Communication Services",
       "Coupon": "5.65",
       "Maturity": "07/15/2033"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG015KNWR27",
-      "Weight": "0.017312",
-      "Market Value": "1887915.12",
-      "Shares Held": "2089493.68",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "06/20/2052"
     }
   ]
 }

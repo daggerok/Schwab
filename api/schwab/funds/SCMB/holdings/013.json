@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 13,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "OKLAHOMA ST WTR RES BRD REVOLV",
+      "Ticker": "-",
+      "Identifier": "BBG01G9TH243",
+      "Weight": "0.011301",
+      "Market Value": "467492.54",
+      "Shares Held": "550000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.125",
+      "Maturity": "04/01/2053"
+    },
+    {
+      "Name": "MASSACHUSETTS ST TRANSN FD REV",
+      "Ticker": "-",
+      "Identifier": "BBG01XS96C58",
+      "Weight": "0.011297",
+      "Market Value": "467309.68",
+      "Shares Held": "450000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/01/2045"
+    },
+    {
+      "Name": "MASSACHUSETTS BAY TRANSPORTATION A",
+      "Ticker": "-",
+      "Identifier": "BBG0236Q61F2",
+      "Weight": "0.011295",
+      "Market Value": "467237.14",
+      "Shares Held": "420000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2038"
+    },
+    {
+      "Name": "ALABAMA ST PUB SCH & COLLEGE A",
+      "Ticker": "-",
+      "Identifier": "BBG00XV3CTZ1",
+      "Weight": "0.011281",
+      "Market Value": "466650.45",
+      "Shares Held": "440000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/01/2034"
+    },
     {
       "Name": "VIRGINIA COMWLTH TRANSN BRD TR",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "11/01/2033"
-    },
-    {
-      "Name": "MASSACHUSETTS ST DEV FIN AGY R",
-      "Ticker": "-",
-      "Identifier": "BBG01SLV6FR6",
-      "Weight": "0.010164",
-      "Market Value": "420428.85",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "10/01/2048"
-    },
-    {
-      "Name": "NEW YORK ST URBAN DEV CORP REV",
-      "Ticker": "-",
-      "Identifier": "BBG01KHH4GB6",
-      "Weight": "0.01016",
-      "Market Value": "420287.73",
-      "Shares Held": "435000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2063"
-    },
-    {
-      "Name": "NEW JERSEY ST TRANSN TR FD AUT",
-      "Ticker": "-",
-      "Identifier": "BBG00M567ZL4",
-      "Weight": "0.010156",
-      "Market Value": "420126.82",
-      "Shares Held": "405000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/15/2030"
-    },
-    {
-      "Name": "TARRANT CNTY TEX HOSP DIST",
-      "Ticker": "-",
-      "Identifier": "BBG01F3MX1H6",
-      "Weight": "0.01015",
-      "Market Value": "419854.54",
-      "Shares Held": "480000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.25",
-      "Maturity": "08/15/2048"
     }
   ]
 }

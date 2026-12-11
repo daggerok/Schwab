@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 42,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "REPUBLIC SERVICES INC",
+      "Ticker": "-",
+      "Identifier": "BBG00008B2V0",
+      "Weight": "0.001279",
+      "Market Value": "139476.45",
+      "Shares Held": "135000",
+      "Asset Category": "Industrials",
+      "Coupon": "6.2",
+      "Maturity": "03/01/2040"
+    },
+    {
+      "Name": "FRED HUTCHINSON CANCER RESEARCH CE",
+      "Ticker": "-",
+      "Identifier": "BBG018DZPNK9",
+      "Weight": "0.001279",
+      "Market Value": "139474.8",
+      "Shares Held": "165000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.966",
+      "Maturity": "01/01/2052"
+    },
+    {
+      "Name": "LEAR CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG00RTVV229",
+      "Weight": "0.001279",
+      "Market Value": "139448.74",
+      "Shares Held": "150000",
+      "Asset Category": "Consumer Discretionary",
+      "Coupon": "3.5",
+      "Maturity": "05/30/2030"
+    },
+    {
+      "Name": "ORIX CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG016LL2GK5",
+      "Weight": "0.001279",
+      "Market Value": "139430.76",
+      "Shares Held": "150000",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "04/13/2032"
+    },
     {
       "Name": "GNMA2 30YR",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "3",
       "Maturity": "07/01/2043"
-    },
-    {
-      "Name": "ALEXANDRIA REAL ESTATE EQUITIES IN",
-      "Ticker": "-",
-      "Identifier": "BBG01L9ZYSZ8",
-      "Weight": "0.001203",
-      "Market Value": "131150.4",
-      "Shares Held": "140000",
-      "Asset Category": "Real Estate",
-      "Coupon": "5.25",
-      "Maturity": "05/15/2036"
-    },
-    {
-      "Name": "SOUTHERN CALIFORNIA EDISON COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG00YRTKJB6",
-      "Weight": "0.001202",
-      "Market Value": "131068.67",
-      "Shares Held": "235000",
-      "Asset Category": "Utilities",
-      "Coupon": "2.95",
-      "Maturity": "02/01/2051"
-    },
-    {
-      "Name": "DIAGEO CAPITAL PLC",
-      "Ticker": "-",
-      "Identifier": "BBG004H7V761",
-      "Weight": "0.001202",
-      "Market Value": "131068.62",
-      "Shares Held": "170000",
-      "Asset Category": "Consumer Staples",
-      "Coupon": "3.875",
-      "Maturity": "04/29/2043"
-    },
-    {
-      "Name": "FNMA 20YR",
-      "Ticker": "-",
-      "Identifier": "BBG00F5NQLD1",
-      "Weight": "0.001201",
-      "Market Value": "131015.38",
-      "Shares Held": "144705.23",
-      "Asset Category": "Financials",
-      "Coupon": "2.5",
-      "Maturity": "12/01/2036"
     }
   ]
 }

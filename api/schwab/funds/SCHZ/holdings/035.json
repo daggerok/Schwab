@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 35,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NORTHERN STATES POWER COMPANY (MIN",
+      "Ticker": "-",
+      "Identifier": "BBG00VC8NN95",
+      "Weight": "0.001728",
+      "Market Value": "188486.4",
+      "Shares Held": "330000",
+      "Asset Category": "Utilities",
+      "Coupon": "2.6",
+      "Maturity": "06/01/2051"
+    },
+    {
+      "Name": "GE HEALTHCARE TECHNOLOGIES INC",
+      "Ticker": "-",
+      "Identifier": "BBG01YV6QBX7",
+      "Weight": "0.001728",
+      "Market Value": "188448.26",
+      "Shares Held": "200000",
+      "Asset Category": "Health Care",
+      "Coupon": "4.95",
+      "Maturity": "12/15/2035"
+    },
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG008MMB195",
+      "Weight": "0.001728",
+      "Market Value": "188400.66",
+      "Shares Held": "209171.82",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.5",
+      "Maturity": "05/20/2045"
+    },
+    {
+      "Name": "UNUM GROUP",
+      "Ticker": "-",
+      "Identifier": "BBG00PDLXT30",
+      "Weight": "0.001727",
+      "Market Value": "188362.07",
+      "Shares Held": "195000",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "06/15/2029"
+    },
     {
       "Name": "FEDEX FREIGHT HOLDING COMPANY INC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.45",
       "Maturity": "01/08/2036"
-    },
-    {
-      "Name": "DOW CHEMICAL CO",
-      "Ticker": "-",
-      "Identifier": "BBG01X1F02H8",
-      "Weight": "0.00166",
-      "Market Value": "180987.8",
-      "Shares Held": "190000",
-      "Asset Category": "Materials",
-      "Coupon": "5.65",
-      "Maturity": "03/15/2036"
-    },
-    {
-      "Name": "VENTAS REALTY LP",
-      "Ticker": "-",
-      "Identifier": "BBG00PZ0YWL4",
-      "Weight": "0.00166",
-      "Market Value": "180977.61",
-      "Shares Held": "195000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "01/15/2030"
-    },
-    {
-      "Name": "CAMDEN PROPERTY TRUST",
-      "Ticker": "-",
-      "Identifier": "BBG00PD44KQ4",
-      "Weight": "0.001659",
-      "Market Value": "180906.54",
-      "Shares Held": "191000",
-      "Asset Category": "Real Estate",
-      "Coupon": "3.15",
-      "Maturity": "07/01/2029"
-    },
-    {
-      "Name": "ANHEUSER-BUSCH INBEV WORLDWIDE INC",
-      "Ticker": "-",
-      "Identifier": "BBG00KDPQMB6",
-      "Weight": "0.001659",
-      "Market Value": "180891.23",
-      "Shares Held": "220000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.75",
-      "Maturity": "04/15/2058"
     }
   ]
 }

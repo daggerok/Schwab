@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 9,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "HEWLETT PACKARD ENTERPRISE CO",
+      "Ticker": "-",
+      "Identifier": "BBG01PQG5735",
+      "Weight": "0.006607",
+      "Market Value": "720527.52",
+      "Shares Held": "770000",
+      "Asset Category": "Information Technology",
+      "Coupon": "5",
+      "Maturity": "10/15/2034"
+    },
+    {
+      "Name": "CHILE (REPUBLIC OF)",
+      "Ticker": "-",
+      "Identifier": "BBG011XMHHW0",
+      "Weight": "0.006599",
+      "Market Value": "719608.57",
+      "Shares Held": "870000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.55",
+      "Maturity": "07/27/2033"
+    },
+    {
+      "Name": "FNMA 30YR UMBS",
+      "Ticker": "-",
+      "Identifier": "BBG00RP7FRB9",
+      "Weight": "0.006592",
+      "Market Value": "718828.27",
+      "Shares Held": "849561.19",
+      "Asset Category": "Financials",
+      "Coupon": "3",
+      "Maturity": "04/01/2050"
+    },
+    {
+      "Name": "BARCLAYS PLC",
+      "Ticker": "-",
+      "Identifier": "BBG01SCY50Z5",
+      "Weight": "0.00659",
+      "Market Value": "718645.36",
+      "Shares Held": "740000",
+      "Asset Category": "Financials",
+      "Coupon": "5.785",
+      "Maturity": "02/25/2036"
+    },
     {
       "Name": "ABBVIE INC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.133",
       "Maturity": "10/18/2029"
-    },
-    {
-      "Name": "AON NORTH AMERICA INC",
-      "Ticker": "-",
-      "Identifier": "BBG01LR4J8W1",
-      "Weight": "0.005801",
-      "Market Value": "632644.05",
-      "Shares Held": "690000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.75",
-      "Maturity": "03/01/2054"
-    },
-    {
-      "Name": "ROYAL BANK OF SCOTLAND GROUP PLC",
-      "Ticker": "-",
-      "Identifier": "BBG00M31PV90",
-      "Weight": "0.0058",
-      "Market Value": "632505.14",
-      "Shares Held": "640000",
-      "Asset Category": "Financials",
-      "Coupon": "5.076",
-      "Maturity": "01/27/2030"
-    },
-    {
-      "Name": "PFIZER INC",
-      "Ticker": "-",
-      "Identifier": "BBG00NJ29R96",
-      "Weight": "0.005797",
-      "Market Value": "632121.21",
-      "Shares Held": "655000",
-      "Asset Category": "Health Care",
-      "Coupon": "3.45",
-      "Maturity": "03/15/2029"
-    },
-    {
-      "Name": "VERIZON COMMUNICATIONS INC",
-      "Ticker": "-",
-      "Identifier": "BBG0227DF8S3",
-      "Weight": "0.005796",
-      "Market Value": "632096.39",
-      "Shares Held": "675000",
-      "Asset Category": "Communication Services",
-      "Coupon": "6.05",
-      "Maturity": "05/14/2058"
     }
   ]
 }

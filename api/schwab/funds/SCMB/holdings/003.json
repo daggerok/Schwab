@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,28 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "SALT RIV PROJ AGRIC IMPT & PWR",
+      "Ticker": "-",
+      "Identifier": "BBG01S83FXL0",
+      "Weight": "0.033763",
+      "Market Value": "1396640.35",
+      "Shares Held": "1250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/01/2036"
+    },
+    {
+      "Name": "NEW JERSEY ST TPK AUTH TPK REV",
+      "Ticker": "-",
+      "Identifier": "BBG01B0JSBY0",
+      "Weight": "0.033676",
+      "Market Value": "1393035.79",
+      "Shares Held": "1500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.5",
+      "Maturity": "01/01/2048"
+    },
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
@@ -1235,6 +1257,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "01/01/2029"
+    },
+    {
+      "Name": "NEW YORK ST DORM AUTH ST PERS",
+      "Ticker": "-",
+      "Identifier": "BBG02754H045",
+      "Weight": "0.030523",
+      "Market Value": "1262608.61",
+      "Shares Held": "1165000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2032"
     },
     {
       "Name": "ILLINOIS ST",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "02/15/2038"
-    },
-    {
-      "Name": "NEW YORK ST ENVIRONMENTAL FACS",
-      "Ticker": "-",
-      "Identifier": "BBG01M460JG3",
-      "Weight": "0.027281",
-      "Market Value": "1128507.51",
-      "Shares Held": "1100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "06/15/2053"
-    },
-    {
-      "Name": "OKLAHOMA TRANSN AUTH OK F/K/A",
-      "Ticker": "-",
-      "Identifier": "BBG01JS4LCJ8",
-      "Weight": "0.027271",
-      "Market Value": "1128102.04",
-      "Shares Held": "1095000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.5",
-      "Maturity": "01/01/2053"
-    },
-    {
-      "Name": "NEW JERSEY ST TRANSN TR FD AUT",
-      "Ticker": "-",
-      "Identifier": "BBG01R2JSG63",
-      "Weight": "0.027267",
-      "Market Value": "1127933.46",
-      "Shares Held": "1380000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.125",
-      "Maturity": "06/15/2050"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 28,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FIFTH THIRD BANCORP",
+      "Ticker": "-",
+      "Identifier": "BBG018YRYS87",
+      "Weight": "0.002197",
+      "Market Value": "239608.32",
+      "Shares Held": "245000",
+      "Asset Category": "Financials",
+      "Coupon": "4.772",
+      "Maturity": "07/28/2030"
+    },
+    {
+      "Name": "FGOLD 30YR GIANT",
+      "Ticker": "-",
+      "Identifier": "BBG00BM2S9J6",
+      "Weight": "0.002197",
+      "Market Value": "239591.89",
+      "Shares Held": "257833.79",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "01/01/2046"
+    },
+    {
+      "Name": "FNMA 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG001CG9ST6",
+      "Weight": "0.002197",
+      "Market Value": "239554.42",
+      "Shares Held": "254451.14",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "02/01/2041"
+    },
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG0046J6284",
+      "Weight": "0.002197",
+      "Market Value": "239543.79",
+      "Shares Held": "261644.15",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.5",
+      "Maturity": "03/20/2043"
+    },
     {
       "Name": "LOCKHEED MARTIN CORPORATION",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Information Technology",
       "Coupon": "4.6",
       "Maturity": "03/25/2040"
-    },
-    {
-      "Name": "DUKE ENERGY CORP",
-      "Ticker": "-",
-      "Identifier": "BBG01X4R84W0",
-      "Weight": "0.002112",
-      "Market Value": "230337.75",
-      "Shares Held": "245000",
-      "Asset Category": "Utilities",
-      "Coupon": "4.95",
-      "Maturity": "09/15/2035"
-    },
-    {
-      "Name": "EQUIFAX INC",
-      "Ticker": "-",
-      "Identifier": "BBG00TDL2LZ8",
-      "Weight": "0.002112",
-      "Market Value": "230322.37",
-      "Shares Held": "250000",
-      "Asset Category": "Industrials",
-      "Coupon": "3.1",
-      "Maturity": "05/15/2030"
-    },
-    {
-      "Name": "APPLIED MATERIALS INC",
-      "Ticker": "-",
-      "Identifier": "BBG00V30XYL3",
-      "Weight": "0.002112",
-      "Market Value": "230307.29",
-      "Shares Held": "260000",
-      "Asset Category": "Information Technology",
-      "Coupon": "1.75",
-      "Maturity": "06/01/2030"
-    },
-    {
-      "Name": "CONOCOPHILLIPS CO",
-      "Ticker": "-",
-      "Identifier": "BBG01R0KN678",
-      "Weight": "0.002112",
-      "Market Value": "230278.98",
-      "Shares Held": "235000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.85",
-      "Maturity": "01/15/2032"
     }
   ]
 }

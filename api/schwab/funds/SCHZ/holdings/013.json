@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 13,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "HONEYWELL AEROSPACE INC",
+      "Ticker": "-",
+      "Identifier": "BBG023NZC5L0",
+      "Weight": "0.00434",
+      "Market Value": "473262.76",
+      "Shares Held": "500000",
+      "Asset Category": "Industrials",
+      "Coupon": "5.622",
+      "Maturity": "03/16/2046"
+    },
+    {
+      "Name": "COREBRIDGE FINANCIAL INC",
+      "Ticker": "-",
+      "Identifier": "BBG01GGWB574",
+      "Weight": "0.004339",
+      "Market Value": "473218.02",
+      "Shares Held": "520000",
+      "Asset Category": "Financials",
+      "Coupon": "3.9",
+      "Maturity": "04/05/2032"
+    },
+    {
+      "Name": "NVIDIA CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG011F51HK7",
+      "Weight": "0.004336",
+      "Market Value": "472828.34",
+      "Shares Held": "500000",
+      "Asset Category": "Information Technology",
+      "Coupon": "1.55",
+      "Maturity": "06/15/2028"
+    },
+    {
+      "Name": "CAPITAL ONE FINANCIAL CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG01X4R86R1",
+      "Weight": "0.004336",
+      "Market Value": "472816.01",
+      "Shares Held": "495000",
+      "Asset Category": "Financials",
+      "Coupon": "4.493",
+      "Maturity": "09/11/2031"
+    },
     {
       "Name": "FORD MOTOR CREDIT COMPANY LLC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Health Care",
       "Coupon": "5.1",
       "Maturity": "02/22/2031"
-    },
-    {
-      "Name": "TRANSCANADA PIPELINES LTD",
-      "Ticker": "-",
-      "Identifier": "BBG00629Q2Y4",
-      "Weight": "0.004052",
-      "Market Value": "441919.72",
-      "Shares Held": "475000",
-      "Asset Category": "Energy",
-      "Coupon": "4.625",
-      "Maturity": "03/01/2034"
-    },
-    {
-      "Name": "GNMA2 30YR PLATINUM",
-      "Ticker": "-",
-      "Identifier": "BBG0014W8J84",
-      "Weight": "0.004052",
-      "Market Value": "441841.95",
-      "Shares Held": "446663.34",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/20/2040"
-    },
-    {
-      "Name": "FORD MOTOR CREDIT COMPANY LLC",
-      "Ticker": "-",
-      "Identifier": "BBG01X0WXXX0",
-      "Weight": "0.004051",
-      "Market Value": "441795.63",
-      "Shares Held": "450000",
-      "Asset Category": "Financials",
-      "Coupon": "5.73",
-      "Maturity": "09/05/2030"
-    },
-    {
-      "Name": "MERCK & CO INC",
-      "Ticker": "-",
-      "Identifier": "BBG01GKRP021",
-      "Weight": "0.00405",
-      "Market Value": "441661.56",
-      "Shares Held": "515000",
-      "Asset Category": "Health Care",
-      "Coupon": "5",
-      "Maturity": "05/17/2053"
     }
   ]
 }

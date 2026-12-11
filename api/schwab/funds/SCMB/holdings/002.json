@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK CITY TRANSITIONAL FIN AUT",
+      "Ticker": "-",
+      "Identifier": "BBG0249FHZK8",
+      "Weight": "0.048052",
+      "Market Value": "1987723.2",
+      "Shares Held": "1950000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.25",
+      "Maturity": "11/01/2050"
+    },
     {
       "Name": "NEW JERSEY ST TPK AUTH TPK REV",
       "Ticker": "-",
@@ -1235,6 +1246,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.25",
       "Maturity": "11/01/2048"
+    },
+    {
+      "Name": "NEW YORK ST DORM AUTH ST PERS",
+      "Ticker": "-",
+      "Identifier": "BBG02754H027",
+      "Weight": "0.038966",
+      "Market Value": "1611889.02",
+      "Shares Held": "1500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2031"
     },
     {
       "Name": "CONNECTICUT ST HEALTH & EDL FA",
@@ -2742,28 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "12/01/2044"
-    },
-    {
-      "Name": "SALT RIV PROJ AGRIC IMPT & PWR",
-      "Ticker": "-",
-      "Identifier": "BBG01S83FXL0",
-      "Weight": "0.033763",
-      "Market Value": "1396640.35",
-      "Shares Held": "1250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "01/01/2036"
-    },
-    {
-      "Name": "NEW JERSEY ST TPK AUTH TPK REV",
-      "Ticker": "-",
-      "Identifier": "BBG01B0JSBY0",
-      "Weight": "0.033676",
-      "Market Value": "1393035.79",
-      "Shares Held": "1500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.5",
-      "Maturity": "01/01/2048"
     }
   ]
 }

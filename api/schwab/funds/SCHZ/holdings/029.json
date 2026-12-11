@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 29,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "DUKE ENERGY CORP",
+      "Ticker": "-",
+      "Identifier": "BBG01X4R84W0",
+      "Weight": "0.002112",
+      "Market Value": "230337.75",
+      "Shares Held": "245000",
+      "Asset Category": "Utilities",
+      "Coupon": "4.95",
+      "Maturity": "09/15/2035"
+    },
+    {
+      "Name": "EQUIFAX INC",
+      "Ticker": "-",
+      "Identifier": "BBG00TDL2LZ8",
+      "Weight": "0.002112",
+      "Market Value": "230322.37",
+      "Shares Held": "250000",
+      "Asset Category": "Industrials",
+      "Coupon": "3.1",
+      "Maturity": "05/15/2030"
+    },
+    {
+      "Name": "APPLIED MATERIALS INC",
+      "Ticker": "-",
+      "Identifier": "BBG00V30XYL3",
+      "Weight": "0.002112",
+      "Market Value": "230307.29",
+      "Shares Held": "260000",
+      "Asset Category": "Information Technology",
+      "Coupon": "1.75",
+      "Maturity": "06/01/2030"
+    },
+    {
+      "Name": "CONOCOPHILLIPS CO",
+      "Ticker": "-",
+      "Identifier": "BBG01R0KN678",
+      "Weight": "0.002112",
+      "Market Value": "230278.98",
+      "Shares Held": "235000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.85",
+      "Maturity": "01/15/2032"
+    },
     {
       "Name": "ORACLE CORPORATION",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "5.272",
       "Maturity": "01/15/2031"
-    },
-    {
-      "Name": "SOUTHERN CALIFORNIA EDISON COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG0000FSY64",
-      "Weight": "0.002034",
-      "Market Value": "221757.21",
-      "Shares Held": "230000",
-      "Asset Category": "Utilities",
-      "Coupon": "5.95",
-      "Maturity": "02/01/2038"
-    },
-    {
-      "Name": "BLUE OWL CREDIT INCOME CORP",
-      "Ticker": "-",
-      "Identifier": "BBG024YHLKK4",
-      "Weight": "0.002034",
-      "Market Value": "221756.16",
-      "Shares Held": "225000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "6.25",
-      "Maturity": "06/15/2029"
-    },
-    {
-      "Name": "NXP BV",
-      "Ticker": "-",
-      "Identifier": "BBG016W2FHS1",
-      "Weight": "0.002033",
-      "Market Value": "221742.03",
-      "Shares Held": "310000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.25",
-      "Maturity": "05/11/2041"
-    },
-    {
-      "Name": "FERGUSON ENTERPRISES INC",
-      "Ticker": "-",
-      "Identifier": "BBG0249X22S0",
-      "Weight": "0.002033",
-      "Market Value": "221722.46",
-      "Shares Held": "225000",
-      "Asset Category": "Industrials",
-      "Coupon": "4.8",
-      "Maturity": "08/14/2029"
     }
   ]
 }

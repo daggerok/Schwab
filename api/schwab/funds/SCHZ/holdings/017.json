@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 17,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "COMCAST CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG00SSK64T7",
+      "Weight": "0.003428",
+      "Market Value": "373856.61",
+      "Shares Held": "500000",
+      "Asset Category": "Communication Services",
+      "Coupon": "3.75",
+      "Maturity": "04/01/2040"
+    },
+    {
+      "Name": "TAKEDA PHARMACEUTICAL CO LTD",
+      "Ticker": "-",
+      "Identifier": "BBG00VSGV563",
+      "Weight": "0.003428",
+      "Market Value": "373852.76",
+      "Shares Held": "595000",
+      "Asset Category": "Health Care",
+      "Coupon": "3.175",
+      "Maturity": "07/09/2050"
+    },
+    {
+      "Name": "COCA-COLA CO",
+      "Ticker": "-",
+      "Identifier": "BBG00ZHCFLS4",
+      "Weight": "0.003428",
+      "Market Value": "373806.97",
+      "Shares Held": "390000",
+      "Asset Category": "Consumer Staples",
+      "Coupon": "1.5",
+      "Maturity": "03/05/2028"
+    },
+    {
+      "Name": "MORGAN ST DEAN WITTER",
+      "Ticker": "-",
+      "Identifier": "BBG00001WGX9",
+      "Weight": "0.003427",
+      "Market Value": "373711.4",
+      "Shares Held": "345000",
+      "Asset Category": "Financials",
+      "Coupon": "7.25",
+      "Maturity": "04/01/2032"
+    },
     {
       "Name": "WASTE CONNECTIONS INC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Utilities",
       "Coupon": "6.2",
       "Maturity": "07/01/2058"
-    },
-    {
-      "Name": "AERCAP IRELAND CAPITAL DAC",
-      "Ticker": "-",
-      "Identifier": "BBG0134PYTG4",
-      "Weight": "0.003252",
-      "Market Value": "354614.92",
-      "Shares Held": "460000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.85",
-      "Maturity": "10/29/2041"
-    },
-    {
-      "Name": "GENERAL MOTORS FINANCIAL COMPANY I",
-      "Ticker": "-",
-      "Identifier": "BBG022W42N97",
-      "Weight": "0.003251",
-      "Market Value": "354576.32",
-      "Shares Held": "365000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.1",
-      "Maturity": "09/15/2031"
-    },
-    {
-      "Name": "BLACKROCK FUNDING INC",
-      "Ticker": "-",
-      "Identifier": "BBG01NTCFP26",
-      "Weight": "0.00325",
-      "Market Value": "354367.15",
-      "Shares Held": "395000",
-      "Asset Category": "Financials",
-      "Coupon": "5.35",
-      "Maturity": "01/08/2055"
-    },
-    {
-      "Name": "COMCAST CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG00JYGQZ36",
-      "Weight": "0.00325",
-      "Market Value": "354365.85",
-      "Shares Held": "445000",
-      "Asset Category": "Communication Services",
-      "Coupon": "3.9",
-      "Maturity": "03/01/2038"
     }
   ]
 }

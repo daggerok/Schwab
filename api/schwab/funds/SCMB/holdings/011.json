@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 11,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "SPRINGFIELD ILL ELEC REV",
+      "Ticker": "-",
+      "Identifier": "BBG01QGNRVC2",
+      "Weight": "0.012798",
+      "Market Value": "529423.54",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/01/2039"
+    },
+    {
+      "Name": "HOUSTON TEX",
+      "Ticker": "-",
+      "Identifier": "BBG00Q39TMT8",
+      "Weight": "0.012795",
+      "Market Value": "529291.69",
+      "Shares Held": "505000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/01/2029"
+    },
+    {
+      "Name": "NEW JERSEY ST EDL FACS AUTH RE",
+      "Ticker": "-",
+      "Identifier": "BBG01LN326T3",
+      "Weight": "0.012793",
+      "Market Value": "529195.96",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/01/2043"
+    },
+    {
+      "Name": "MASSACHUSETTS ST",
+      "Ticker": "-",
+      "Identifier": "BBG00Y7B1VR4",
+      "Weight": "0.012791",
+      "Market Value": "529117.75",
+      "Shares Held": "565000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "11/01/2041"
+    },
     {
       "Name": "INDIANA ST FIN AUTH REV",
       "Ticker": "-",
@@ -1789,7 +1833,7 @@
     {
       "Name": "MASSACHUSETTS ST",
       "Ticker": "-",
-      "Identifier": "BBG00D7HMZM0",
+      "Identifier": "BBG00GXGFCM5",
       "Weight": "0.012324",
       "Market Value": "509796.21",
       "Shares Held": "500000",
@@ -1800,7 +1844,7 @@
     {
       "Name": "MASSACHUSETTS ST",
       "Ticker": "-",
-      "Identifier": "BBG00GXGFCM5",
+      "Identifier": "BBG00D7HMZM0",
       "Weight": "0.012324",
       "Market Value": "509796.21",
       "Shares Held": "500000",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "3",
       "Maturity": "01/01/2035"
-    },
-    {
-      "Name": "ORANGE CNTY FLA TOURIST DEV TA",
-      "Ticker": "-",
-      "Identifier": "BBG022QMVG15",
-      "Weight": "0.01217",
-      "Market Value": "503407.12",
-      "Shares Held": "485000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/01/2043"
-    },
-    {
-      "Name": "HAMPTON RDS VA TRANSN ACCOUNTA",
-      "Ticker": "-",
-      "Identifier": "BBG016X9QXK6",
-      "Weight": "0.012164",
-      "Market Value": "503165.94",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2048"
-    },
-    {
-      "Name": "ST LUCIE CNTY FLA SCH BRD CTFS",
-      "Ticker": "-",
-      "Identifier": "BBG01HGS61J3",
-      "Weight": "0.012159",
-      "Market Value": "502977.53",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "07/01/2053"
-    },
-    {
-      "Name": "RICHMOND VA PUB UTIL REV",
-      "Ticker": "-",
-      "Identifier": "BBG00F941KJ2",
-      "Weight": "0.012156",
-      "Market Value": "502830.63",
-      "Shares Held": "540000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "01/15/2040"
     }
   ]
 }

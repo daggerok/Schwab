@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 9,
   "pageSize": 250,
-  "totalRows": 2326,
+  "totalRows": 2327,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "BUKWANG PHARMACEUTICAL IND LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BGY566",
+      "Weight": "0.009786",
+      "Market Value": "508046.03",
+      "Shares Held": "166516",
+      "Asset Category": "Health Care"
+    },
     {
       "Name": "HEALIUS",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "312204.51",
       "Shares Held": "112065",
       "Asset Category": "Communication Services"
-    },
-    {
-      "Name": "XEBIO HOLDINGS LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BF1G06",
-      "Weight": "0.00595",
-      "Market Value": "308892.43",
-      "Shares Held": "45475",
-      "Asset Category": "Consumer Discretionary"
     }
   ]
 }

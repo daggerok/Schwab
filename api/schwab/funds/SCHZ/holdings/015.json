@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 15,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FNMA 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG007H0LNL8",
+      "Weight": "0.00379",
+      "Market Value": "413347.48",
+      "Shares Held": "446927.39",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "11/01/2044"
+    },
+    {
+      "Name": "ENBRIDGE INC",
+      "Ticker": "-",
+      "Identifier": "BBG01K1YXY43",
+      "Weight": "0.00379",
+      "Market Value": "413299.5",
+      "Shares Held": "400000",
+      "Asset Category": "Energy",
+      "Coupon": "6.7",
+      "Maturity": "11/15/2053"
+    },
+    {
+      "Name": "ALPHABET INC",
+      "Ticker": "-",
+      "Identifier": "BBG01TR4HV64",
+      "Weight": "0.00379",
+      "Market Value": "413280.92",
+      "Shares Held": "505000",
+      "Asset Category": "Communication Services",
+      "Coupon": "5.3",
+      "Maturity": "05/15/2065"
+    },
+    {
+      "Name": "ENTERPRISE PRODUCTS OPERATING LLC",
+      "Ticker": "-",
+      "Identifier": "BBG00R9NRJR0",
+      "Weight": "0.003789",
+      "Market Value": "413217.95",
+      "Shares Held": "445000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.8",
+      "Maturity": "01/31/2030"
+    },
     {
       "Name": "SOUTH BOW USA INFRASTRUCTURE HOLDI",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.7",
       "Maturity": "08/20/2029"
-    },
-    {
-      "Name": "WELLS FARGO BANK NA",
-      "Ticker": "-",
-      "Identifier": "BBG0000GGM89",
-      "Weight": "0.00361",
-      "Market Value": "393629.99",
-      "Shares Held": "400000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.85",
-      "Maturity": "02/01/2037"
-    },
-    {
-      "Name": "TRUIST FINANCIAL CORP",
-      "Ticker": "-",
-      "Identifier": "BBG023VWYKL1",
-      "Weight": "0.003608",
-      "Market Value": "393442.23",
-      "Shares Held": "400000",
-      "Asset Category": "Financials",
-      "Coupon": "4.957",
-      "Maturity": "07/23/2030"
-    },
-    {
-      "Name": "BANCO SANTANDER SA",
-      "Ticker": "-",
-      "Identifier": "BBG024FY6F62",
-      "Weight": "0.003607",
-      "Market Value": "393302.42",
-      "Shares Held": "400000",
-      "Asset Category": "Financials",
-      "Coupon": "5.005",
-      "Maturity": "08/25/2030"
-    },
-    {
-      "Name": "KFW BANKENGRUPPE",
-      "Ticker": "-",
-      "Identifier": "BBG0000DR3D0",
-      "Weight": "0.003606",
-      "Market Value": "393197.12",
-      "Shares Held": "665000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0",
-      "Maturity": "06/29/2037"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 51,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,61 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FGOLD 30YR GIANT",
+      "Ticker": "-",
+      "Identifier": "BBG003GQ5HX9",
+      "Weight": "0.00024",
+      "Market Value": "26220.11",
+      "Shares Held": "27237.94",
+      "Asset Category": "Financials",
+      "Coupon": "4.5",
+      "Maturity": "09/01/2042"
+    },
+    {
+      "Name": "FHLMC GOLD 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG003MMBM72",
+      "Weight": "0.00024",
+      "Market Value": "26167.24",
+      "Shares Held": "29421.29",
+      "Asset Category": "Financials",
+      "Coupon": "3",
+      "Maturity": "12/01/2042"
+    },
+    {
+      "Name": "FNMA 15YR",
+      "Ticker": "-",
+      "Identifier": "BBG004K0ZY87",
+      "Weight": "0.000237",
+      "Market Value": "25875.71",
+      "Shares Held": "26501.07",
+      "Asset Category": "Financials",
+      "Coupon": "2",
+      "Maturity": "05/01/2028"
+    },
+    {
+      "Name": "FHLMC GOLD 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG002N0BMC5",
+      "Weight": "0.000236",
+      "Market Value": "25760.98",
+      "Shares Held": "27430.47",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "02/01/2042"
+    },
+    {
+      "Name": "FNMA 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG005S5YKK2",
+      "Weight": "0.000232",
+      "Market Value": "25278.2",
+      "Shares Held": "26426.78",
+      "Asset Category": "Financials",
+      "Coupon": "4.5",
+      "Maturity": "01/01/2044"
+    },
     {
       "Name": "FNMA 30YR",
       "Ticker": "-",
@@ -2709,61 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "2.5",
       "Maturity": "05/01/2028"
-    },
-    {
-      "Name": "FGOLD 15YR",
-      "Ticker": "-",
-      "Identifier": "BBG003Q4XZC9",
-      "Weight": "0.000036",
-      "Market Value": "3903.69",
-      "Shares Held": "3958.84",
-      "Asset Category": "Financials",
-      "Coupon": "2.5",
-      "Maturity": "01/01/2028"
-    },
-    {
-      "Name": "GNMA 15YR",
-      "Ticker": "-",
-      "Identifier": "BBG0043DGB61",
-      "Weight": "0.000035",
-      "Market Value": "3824.48",
-      "Shares Held": "3870.92",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "01/15/2028"
-    },
-    {
-      "Name": "FNMA 15YR",
-      "Ticker": "-",
-      "Identifier": "BBG004K10087",
-      "Weight": "0.000034",
-      "Market Value": "3685.72",
-      "Shares Held": "3746.16",
-      "Asset Category": "Financials",
-      "Coupon": "3",
-      "Maturity": "06/01/2028"
-    },
-    {
-      "Name": "FNMA 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG001CPJ141",
-      "Weight": "0.00003",
-      "Market Value": "3320.87",
-      "Shares Held": "3527.38",
-      "Asset Category": "Financials",
-      "Coupon": "4",
-      "Maturity": "01/01/2041"
-    },
-    {
-      "Name": "FGOLD 15YR",
-      "Ticker": "-",
-      "Identifier": "BBG003MCFCV5",
-      "Weight": "0.00003",
-      "Market Value": "3259.35",
-      "Shares Held": "3302",
-      "Asset Category": "Financials",
-      "Coupon": "2.5",
-      "Maturity": "12/01/2027"
     }
   ]
 }

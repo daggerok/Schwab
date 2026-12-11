@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 44,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "SOUTHERN CALIFORNIA EDISON COMPANY",
+      "Ticker": "-",
+      "Identifier": "BBG0046R95K2",
+      "Weight": "0.001124",
+      "Market Value": "122603.81",
+      "Shares Held": "170000",
+      "Asset Category": "Utilities",
+      "Coupon": "3.9",
+      "Maturity": "03/15/2043"
+    },
+    {
+      "Name": "CUBESMART LP",
+      "Ticker": "-",
+      "Identifier": "BBG01WMCMWW7",
+      "Weight": "0.001124",
+      "Market Value": "122545.9",
+      "Shares Held": "130000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.125",
+      "Maturity": "11/01/2035"
+    },
+    {
+      "Name": "AGREE LP",
+      "Ticker": "-",
+      "Identifier": "BBG0257BN6X9",
+      "Weight": "0.001123",
+      "Market Value": "122502.55",
+      "Shares Held": "125000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.65",
+      "Maturity": "10/15/2036"
+    },
+    {
+      "Name": "BARINGS PRIVATE CREDIT CORP",
+      "Ticker": "-",
+      "Identifier": "BBG022473GP7",
+      "Weight": "0.001123",
+      "Market Value": "122410.17",
+      "Shares Held": "125000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.75",
+      "Maturity": "02/06/2029"
+    },
     {
       "Name": "PROCTER & GAMBLE CO",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Consumer Discretionary",
       "Coupon": "3.5",
       "Maturity": "04/01/2051"
-    },
-    {
-      "Name": "ESSENTIAL PROPERTIES LP",
-      "Ticker": "-",
-      "Identifier": "BBG01WT0JWY8",
-      "Weight": "0.001043",
-      "Market Value": "113760.42",
-      "Shares Held": "120000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.4",
-      "Maturity": "12/01/2035"
-    },
-    {
-      "Name": "AVALONBAY COMMUNITIES INC",
-      "Ticker": "-",
-      "Identifier": "BBG01VVLB8Q1",
-      "Weight": "0.001042",
-      "Market Value": "113678.93",
-      "Shares Held": "120000",
-      "Asset Category": "Real Estate",
-      "Coupon": "5",
-      "Maturity": "08/01/2035"
-    },
-    {
-      "Name": "ALLINA HEALTH SYSTEM",
-      "Ticker": "-",
-      "Identifier": "BBG013CTDNF4",
-      "Weight": "0.001042",
-      "Market Value": "113620.16",
-      "Shares Held": "185000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2.902",
-      "Maturity": "11/15/2051"
-    },
-    {
-      "Name": "MID-AMERICA APARTMENTS LP",
-      "Ticker": "-",
-      "Identifier": "BBG01YBKRGC9",
-      "Weight": "0.001042",
-      "Market Value": "113613.02",
-      "Shares Held": "120000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.65",
-      "Maturity": "01/15/2033"
     }
   ]
 }

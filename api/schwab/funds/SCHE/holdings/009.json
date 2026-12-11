@@ -2,7 +2,7 @@
   "ticker": "SCHE",
   "page": 9,
   "pageSize": 250,
-  "totalRows": 2238,
+  "totalRows": 2240,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "EURO",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.001659",
+      "Market Value": "191522.11",
+      "Shares Held": "182950.99",
+      "Asset Category": "-"
+    },
     {
       "Name": "SHANGHAI LUJIAZUI FINANCE & TRADE",
       "Ticker": "-",
@@ -2014,7 +2023,7 @@
     {
       "Name": "ALIBABA HEALTH INFO TECH-500",
       "Ticker": "-",
-      "Identifier": "BBG000BDZJK6",
+      "Identifier": "BBG00JRG1N74",
       "Weight": "0.000137",
       "Market Value": "15787.85",
       "Shares Held": "47016",
@@ -2090,6 +2099,15 @@
       "Weight": "0",
       "Market Value": "0",
       "Shares Held": "23200",
+      "Asset Category": "-"
+    },
+    {
+      "Name": "TRY/USD FWD 20261211",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "-0.000163",
+      "Market Value": "-18867.22",
+      "Shares Held": "993028",
       "Asset Category": "-"
     },
     {

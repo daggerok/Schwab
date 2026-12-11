@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 38,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG001YD1G68",
+      "Weight": "0.001523",
+      "Market Value": "166109.33",
+      "Shares Held": "176696.27",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "08/20/2041"
+    },
+    {
+      "Name": "KIMCO REALTY CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG008D036T9",
+      "Weight": "0.001523",
+      "Market Value": "166096.35",
+      "Shares Held": "210000",
+      "Asset Category": "Real Estate",
+      "Coupon": "4.25",
+      "Maturity": "04/01/2045"
+    },
+    {
+      "Name": "XYLEM INC",
+      "Ticker": "-",
+      "Identifier": "BBG022GKJK06",
+      "Weight": "0.001523",
+      "Market Value": "166094.16",
+      "Shares Held": "170000",
+      "Asset Category": "Industrials",
+      "Coupon": "5.45",
+      "Maturity": "06/01/2036"
+    },
+    {
+      "Name": "OWENS CORNING INC",
+      "Ticker": "-",
+      "Identifier": "BBG00009H821",
+      "Weight": "0.001523",
+      "Market Value": "166086.72",
+      "Shares Held": "155000",
+      "Asset Category": "Industrials",
+      "Coupon": "7",
+      "Maturity": "12/01/2036"
+    },
     {
       "Name": "VIPER ENERGY PARTNERS LLC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Utilities",
       "Coupon": "3.2",
       "Maturity": "03/01/2050"
-    },
-    {
-      "Name": "ALABAMA POWER COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG01K1Z7D45",
-      "Weight": "0.001444",
-      "Market Value": "157519.01",
-      "Shares Held": "155000",
-      "Asset Category": "Utilities",
-      "Coupon": "5.85",
-      "Maturity": "11/15/2033"
-    },
-    {
-      "Name": "DUKE ENERGY PROGRESS LLC",
-      "Ticker": "-",
-      "Identifier": "BBG01FRDCRD0",
-      "Weight": "0.001444",
-      "Market Value": "157499.92",
-      "Shares Held": "160000",
-      "Asset Category": "Utilities",
-      "Coupon": "5.25",
-      "Maturity": "03/15/2033"
-    },
-    {
-      "Name": "EDISON INTERNATIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG01BFG6BM7",
-      "Weight": "0.001444",
-      "Market Value": "157450.9",
-      "Shares Held": "155000",
-      "Asset Category": "Utilities",
-      "Coupon": "6.95",
-      "Maturity": "11/15/2029"
-    },
-    {
-      "Name": "TARGET CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG00003WQG2",
-      "Weight": "0.001444",
-      "Market Value": "157448.5",
-      "Shares Held": "150000",
-      "Asset Category": "Consumer Staples",
-      "Coupon": "6.35",
-      "Maturity": "11/01/2032"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 33,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ARIZONA PUBLIC SERVICE COMPANY",
+      "Ticker": "-",
+      "Identifier": "BBG01WN19QG6",
+      "Weight": "0.001818",
+      "Market Value": "198210.41",
+      "Shares Held": "210000",
+      "Asset Category": "Utilities",
+      "Coupon": "5.9",
+      "Maturity": "08/15/2055"
+    },
+    {
+      "Name": "PACIFIC GAS AND ELECTRIC COMPANY",
+      "Ticker": "-",
+      "Identifier": "BBG01VC2STP1",
+      "Weight": "0.001817",
+      "Market Value": "198197.13",
+      "Shares Held": "200000",
+      "Asset Category": "Utilities",
+      "Coupon": "5",
+      "Maturity": "06/04/2028"
+    },
+    {
+      "Name": "MCDONALDS CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG00G5C5MJ8",
+      "Weight": "0.001817",
+      "Market Value": "198193.13",
+      "Shares Held": "250000",
+      "Asset Category": "Consumer Discretionary",
+      "Coupon": "4.45",
+      "Maturity": "03/01/2047"
+    },
+    {
+      "Name": "CANADIAN PACIFIC RR CO",
+      "Ticker": "-",
+      "Identifier": "BBG0000HPYQ1",
+      "Weight": "0.001817",
+      "Market Value": "198188.54",
+      "Shares Held": "195000",
+      "Asset Category": "Industrials",
+      "Coupon": "5.95",
+      "Maturity": "05/15/2037"
+    },
     {
       "Name": "LOCKHEED MARTIN CORPORATION",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Information Technology",
       "Coupon": "4.7",
       "Maturity": "05/15/2030"
-    },
-    {
-      "Name": "CONSOLIDATED EDISON CO OF NEW YORK",
-      "Ticker": "-",
-      "Identifier": "BBG00461KHJ2",
-      "Weight": "0.001781",
-      "Market Value": "194240.96",
-      "Shares Held": "250000",
-      "Asset Category": "Utilities",
-      "Coupon": "3.95",
-      "Maturity": "03/01/2043"
-    },
-    {
-      "Name": "EOG RESOURCES INC",
-      "Ticker": "-",
-      "Identifier": "BBG00T2NJ495",
-      "Weight": "0.001781",
-      "Market Value": "194226.48",
-      "Shares Held": "230000",
-      "Asset Category": "Energy",
-      "Coupon": "4.95",
-      "Maturity": "04/15/2050"
-    },
-    {
-      "Name": "INTEL CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG00RPK2N96",
-      "Weight": "0.001781",
-      "Market Value": "194224.63",
-      "Shares Held": "395000",
-      "Asset Category": "Information Technology",
-      "Coupon": "3.1",
-      "Maturity": "02/15/2060"
-    },
-    {
-      "Name": "THERMO FISHER SCIENTIFIC INC",
-      "Ticker": "-",
-      "Identifier": "BBG00HFCMK73",
-      "Weight": "0.001781",
-      "Market Value": "194196.02",
-      "Shares Held": "250000",
-      "Asset Category": "Health Care",
-      "Coupon": "4.1",
-      "Maturity": "08/15/2047"
     }
   ]
 }

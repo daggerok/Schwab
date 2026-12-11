@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 2326,
+  "totalRows": 2327,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "TOKUYAMA",
+      "Ticker": "-",
+      "Identifier": "BBG000BK6425",
+      "Weight": "0.060945",
+      "Market Value": "3163921.08",
+      "Shares Held": "141538",
+      "Asset Category": "Materials"
+    },
     {
       "Name": "CAREL",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "2263714.62",
       "Shares Held": "93181",
       "Asset Category": "Materials"
-    },
-    {
-      "Name": "NIHON M&A CENTER HOLDINGS INC",
-      "Ticker": "-",
-      "Identifier": "BBG000H68CY5",
-      "Weight": "0.043584",
-      "Market Value": "2262596.61",
-      "Shares Held": "594573",
-      "Asset Category": "Financials"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 20,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "LOS ANGELES CALIF DEPT WTR & P",
+      "Ticker": "-",
+      "Identifier": "BBG014KDTRB6",
+      "Weight": "0.006171",
+      "Market Value": "255254.46",
+      "Shares Held": "265000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2051"
+    },
+    {
+      "Name": "JEA FLA ELEC SYS REV",
+      "Ticker": "-",
+      "Identifier": "BBG00JHG9PH1",
+      "Weight": "0.006167",
+      "Market Value": "255114.94",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2030"
+    },
+    {
+      "Name": "NEW YORK ST DORM AUTH SALES TA",
+      "Ticker": "-",
+      "Identifier": "BBG01NKY8R94",
+      "Weight": "0.006166",
+      "Market Value": "255083.29",
+      "Shares Held": "260000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2052"
+    },
+    {
+      "Name": "NEW YORK N Y",
+      "Ticker": "-",
+      "Identifier": "BBG01M2Y8WQ6",
+      "Weight": "0.006163",
+      "Market Value": "254948.16",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "04/01/2044"
+    },
     {
       "Name": "LOS ANGELES CALIF UNI SCH DIST",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "12/01/2055"
-    },
-    {
-      "Name": "CONNECTICUT ST SPL TAX OBLIG R",
-      "Ticker": "-",
-      "Identifier": "BBG013B84S24",
-      "Weight": "0.00585",
-      "Market Value": "241998.57",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "11/01/2039"
-    },
-    {
-      "Name": "SAN ANTONIO TEX ELEC & GAS REV",
-      "Ticker": "-",
-      "Identifier": "BBG01N63XJK5",
-      "Weight": "0.005849",
-      "Market Value": "241958.5",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "02/01/2054"
-    },
-    {
-      "Name": "NEW YORK N Y CITY MUN WTR FIN",
-      "Ticker": "-",
-      "Identifier": "BBG01LQSFW23",
-      "Weight": "0.005847",
-      "Market Value": "241859.72",
-      "Shares Held": "220000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/15/2035"
-    },
-    {
-      "Name": "PROSPER TEX INDPT SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG0087LQCB1",
-      "Weight": "0.005843",
-      "Market Value": "241685.95",
-      "Shares Held": "270000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/15/2043"
     }
   ]
 }

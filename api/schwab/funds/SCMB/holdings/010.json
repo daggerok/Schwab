@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 10,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "MASSACHUSETTS ST",
+      "Ticker": "-",
+      "Identifier": "BBG01B3652K5",
+      "Weight": "0.013746",
+      "Market Value": "568621.01",
+      "Shares Held": "525000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2035"
+    },
+    {
+      "Name": "EL CAMINO CA CMNTY CLG DIST",
+      "Ticker": "-",
+      "Identifier": "BBG003BKYXH8",
+      "Weight": "0.013741",
+      "Market Value": "568402.03",
+      "Shares Held": "750000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "0",
+      "Maturity": "08/01/2034"
+    },
+    {
+      "Name": "NEW YORK N Y",
+      "Ticker": "-",
+      "Identifier": "BBG00K23SFN7",
+      "Weight": "0.013737",
+      "Market Value": "568263.45",
+      "Shares Held": "555000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.25",
+      "Maturity": "03/01/2035"
+    },
+    {
+      "Name": "FORNEY TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG018ZC06V8",
+      "Weight": "0.013737",
+      "Market Value": "568255.6",
+      "Shares Held": "650000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "08/15/2047"
+    },
     {
       "Name": "NEW YORK N Y CITY MUN WTR FIN",
       "Ticker": "-",
@@ -1701,7 +1745,7 @@
     {
       "Name": "LOS ANGELES CALIF DEPT WTR & P",
       "Ticker": "-",
-      "Identifier": "BBG01JR75TS3",
+      "Identifier": "BBG021DMWT12",
       "Weight": "0.013072",
       "Market Value": "540724.48",
       "Shares Held": "500000",
@@ -1712,7 +1756,7 @@
     {
       "Name": "LOS ANGELES CALIF DEPT WTR & P",
       "Ticker": "-",
-      "Identifier": "BBG021DMWT12",
+      "Identifier": "BBG01JR75TS3",
       "Weight": "0.013072",
       "Market Value": "540724.48",
       "Shares Held": "500000",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "01/01/2030"
-    },
-    {
-      "Name": "SPRINGFIELD ILL ELEC REV",
-      "Ticker": "-",
-      "Identifier": "BBG01QGNRVC2",
-      "Weight": "0.012798",
-      "Market Value": "529423.54",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/01/2039"
-    },
-    {
-      "Name": "HOUSTON TEX",
-      "Ticker": "-",
-      "Identifier": "BBG00Q39TMT8",
-      "Weight": "0.012795",
-      "Market Value": "529291.69",
-      "Shares Held": "505000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/01/2029"
-    },
-    {
-      "Name": "NEW JERSEY ST EDL FACS AUTH RE",
-      "Ticker": "-",
-      "Identifier": "BBG01LN326T3",
-      "Weight": "0.012793",
-      "Market Value": "529195.96",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/01/2043"
-    },
-    {
-      "Name": "MASSACHUSETTS ST",
-      "Ticker": "-",
-      "Identifier": "BBG00Y7B1VR4",
-      "Weight": "0.012791",
-      "Market Value": "529117.75",
-      "Shares Held": "565000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "11/01/2041"
     }
   ]
 }

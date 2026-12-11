@@ -2,7 +2,7 @@
   "ticker": "SCHE",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 2238,
+  "totalRows": 2240,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "SHENZHEN KEDALI INDUSTRY A",
+      "Ticker": "-",
+      "Identifier": "BBG00JMZYGF7",
+      "Weight": "0.004245",
+      "Market Value": "489986.57",
+      "Shares Held": "23100",
+      "Asset Category": "Consumer Discretionary"
+    },
     {
       "Name": "BEIJING COMPASS TECHNOLOGY DEVELOP",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "326947.06",
       "Shares Held": "247500",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "SHANGHAI ZHENHUA HEAVY INDUSTRY LT",
-      "Ticker": "-",
-      "Identifier": "BBG000BYCB13",
-      "Weight": "0.00283",
-      "Market Value": "326699.41",
-      "Shares Held": "1346120",
-      "Asset Category": "Industrials"
     }
   ]
 }

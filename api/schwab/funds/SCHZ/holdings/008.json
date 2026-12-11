@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 8,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "HSBC HOLDINGS PLC",
+      "Ticker": "-",
+      "Identifier": "BBG020T22874",
+      "Weight": "0.007719",
+      "Market Value": "841743.6",
+      "Shares Held": "900000",
+      "Asset Category": "Financials",
+      "Coupon": "5.279",
+      "Maturity": "03/10/2037"
+    },
+    {
+      "Name": "FHLMC 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG01MNL5RG6",
+      "Weight": "0.007715",
+      "Market Value": "841304.33",
+      "Shares Held": "841592.4",
+      "Asset Category": "Financials",
+      "Coupon": "6",
+      "Maturity": "04/01/2054"
+    },
+    {
+      "Name": "INTERNATIONAL BANK FOR RECONSTRUCT",
+      "Ticker": "-",
+      "Identifier": "BBG01HGXGTD6",
+      "Weight": "0.00771",
+      "Market Value": "840729.23",
+      "Shares Held": "865000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "07/25/2030"
+    },
+    {
+      "Name": "FHLMC 30YR UMBS",
+      "Ticker": "-",
+      "Identifier": "BBG01K1DV5Z0",
+      "Weight": "0.007705",
+      "Market Value": "840215.69",
+      "Shares Held": "825646.24",
+      "Asset Category": "Financials",
+      "Coupon": "6.5",
+      "Maturity": "11/01/2053"
+    },
     {
       "Name": "GOLDMAN SACHS GROUP INC/THE",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.5",
       "Maturity": "10/01/2041"
-    },
-    {
-      "Name": "HEWLETT PACKARD ENTERPRISE CO",
-      "Ticker": "-",
-      "Identifier": "BBG01PQG5735",
-      "Weight": "0.006607",
-      "Market Value": "720527.52",
-      "Shares Held": "770000",
-      "Asset Category": "Information Technology",
-      "Coupon": "5",
-      "Maturity": "10/15/2034"
-    },
-    {
-      "Name": "CHILE (REPUBLIC OF)",
-      "Ticker": "-",
-      "Identifier": "BBG011XMHHW0",
-      "Weight": "0.006599",
-      "Market Value": "719608.57",
-      "Shares Held": "870000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2.55",
-      "Maturity": "07/27/2033"
-    },
-    {
-      "Name": "FNMA 30YR UMBS",
-      "Ticker": "-",
-      "Identifier": "BBG00RP7FRB9",
-      "Weight": "0.006592",
-      "Market Value": "718828.27",
-      "Shares Held": "849561.19",
-      "Asset Category": "Financials",
-      "Coupon": "3",
-      "Maturity": "04/01/2050"
-    },
-    {
-      "Name": "BARCLAYS PLC",
-      "Ticker": "-",
-      "Identifier": "BBG01SCY50Z5",
-      "Weight": "0.00659",
-      "Market Value": "718645.36",
-      "Shares Held": "740000",
-      "Asset Category": "Financials",
-      "Coupon": "5.785",
-      "Maturity": "02/25/2036"
     }
   ]
 }

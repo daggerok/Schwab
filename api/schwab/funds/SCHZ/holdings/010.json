@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 10,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "AON NORTH AMERICA INC",
+      "Ticker": "-",
+      "Identifier": "BBG01LR4J8W1",
+      "Weight": "0.005801",
+      "Market Value": "632644.05",
+      "Shares Held": "690000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.75",
+      "Maturity": "03/01/2054"
+    },
+    {
+      "Name": "ROYAL BANK OF SCOTLAND GROUP PLC",
+      "Ticker": "-",
+      "Identifier": "BBG00M31PV90",
+      "Weight": "0.0058",
+      "Market Value": "632505.14",
+      "Shares Held": "640000",
+      "Asset Category": "Financials",
+      "Coupon": "5.076",
+      "Maturity": "01/27/2030"
+    },
+    {
+      "Name": "PFIZER INC",
+      "Ticker": "-",
+      "Identifier": "BBG00NJ29R96",
+      "Weight": "0.005797",
+      "Market Value": "632121.21",
+      "Shares Held": "655000",
+      "Asset Category": "Health Care",
+      "Coupon": "3.45",
+      "Maturity": "03/15/2029"
+    },
+    {
+      "Name": "VERIZON COMMUNICATIONS INC",
+      "Ticker": "-",
+      "Identifier": "BBG0227DF8S3",
+      "Weight": "0.005796",
+      "Market Value": "632096.39",
+      "Shares Held": "675000",
+      "Asset Category": "Communication Services",
+      "Coupon": "6.05",
+      "Maturity": "05/14/2058"
+    },
     {
       "Name": "WYETH",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.45",
       "Maturity": "11/20/2035"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG009QTM851",
-      "Weight": "0.005205",
-      "Market Value": "567553.7",
-      "Shares Held": "647552.41",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "08/20/2045"
-    },
-    {
-      "Name": "BAT INTERNATIONAL FINANCE PLC",
-      "Ticker": "-",
-      "Identifier": "BBG00XK3N1S0",
-      "Weight": "0.005201",
-      "Market Value": "567211.56",
-      "Shares Held": "590000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2.259",
-      "Maturity": "03/25/2028"
-    },
-    {
-      "Name": "BANK OF MONTREAL",
-      "Ticker": "-",
-      "Identifier": "BBG00JFZCL13",
-      "Weight": "0.0052",
-      "Market Value": "567079.11",
-      "Shares Held": "579000",
-      "Asset Category": "Financials",
-      "Coupon": "3.803",
-      "Maturity": "12/15/2032"
-    },
-    {
-      "Name": "WELLS FARGO BANK NA",
-      "Ticker": "-",
-      "Identifier": "BBG0000LGD51",
-      "Weight": "0.005195",
-      "Market Value": "566478.7",
-      "Shares Held": "545000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "6.6",
-      "Maturity": "01/15/2038"
     }
   ]
 }

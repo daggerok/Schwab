@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FHLMC 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG01K1HL7P9",
+      "Weight": "0.008865",
+      "Market Value": "966744.1",
+      "Shares Held": "937882.68",
+      "Asset Category": "Financials",
+      "Coupon": "7",
+      "Maturity": "01/01/2054"
+    },
+    {
+      "Name": "COMCAST CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG01715FDZ7",
+      "Weight": "0.008861",
+      "Market Value": "966339.31",
+      "Shares Held": "1933000",
+      "Asset Category": "Communication Services",
+      "Coupon": "2.937",
+      "Maturity": "11/01/2056"
+    },
+    {
+      "Name": "AMAZON.COM INC",
+      "Ticker": "-",
+      "Identifier": "BBG01YLDX283",
+      "Weight": "0.008861",
+      "Market Value": "966329.16",
+      "Shares Held": "1130000",
+      "Asset Category": "Consumer Discretionary",
+      "Coupon": "5.45",
+      "Maturity": "11/20/2055"
+    },
+    {
+      "Name": "ONTARIO (PROVINCE OF)",
+      "Ticker": "-",
+      "Identifier": "BBG021HMPZ03",
+      "Weight": "0.008859",
+      "Market Value": "966089.18",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.05",
+      "Maturity": "04/16/2031"
+    },
     {
       "Name": "CITIGROUP INC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.375",
       "Maturity": "02/28/2034"
-    },
-    {
-      "Name": "HSBC HOLDINGS PLC",
-      "Ticker": "-",
-      "Identifier": "BBG020T22874",
-      "Weight": "0.007719",
-      "Market Value": "841743.6",
-      "Shares Held": "900000",
-      "Asset Category": "Financials",
-      "Coupon": "5.279",
-      "Maturity": "03/10/2037"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG01MNL5RG6",
-      "Weight": "0.007715",
-      "Market Value": "841304.33",
-      "Shares Held": "841592.4",
-      "Asset Category": "Financials",
-      "Coupon": "6",
-      "Maturity": "04/01/2054"
-    },
-    {
-      "Name": "INTERNATIONAL BANK FOR RECONSTRUCT",
-      "Ticker": "-",
-      "Identifier": "BBG01HGXGTD6",
-      "Weight": "0.00771",
-      "Market Value": "840729.23",
-      "Shares Held": "865000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "07/25/2030"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS",
-      "Ticker": "-",
-      "Identifier": "BBG01K1DV5Z0",
-      "Weight": "0.007705",
-      "Market Value": "840215.69",
-      "Shares Held": "825646.24",
-      "Asset Category": "Financials",
-      "Coupon": "6.5",
-      "Maturity": "11/01/2053"
     }
   ]
 }

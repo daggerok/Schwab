@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 30,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "SOUTHERN CALIFORNIA EDISON COMPANY",
+      "Ticker": "-",
+      "Identifier": "BBG0000FSY64",
+      "Weight": "0.002034",
+      "Market Value": "221757.21",
+      "Shares Held": "230000",
+      "Asset Category": "Utilities",
+      "Coupon": "5.95",
+      "Maturity": "02/01/2038"
+    },
+    {
+      "Name": "BLUE OWL CREDIT INCOME CORP",
+      "Ticker": "-",
+      "Identifier": "BBG024YHLKK4",
+      "Weight": "0.002034",
+      "Market Value": "221756.16",
+      "Shares Held": "225000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "6.25",
+      "Maturity": "06/15/2029"
+    },
+    {
+      "Name": "NXP BV",
+      "Ticker": "-",
+      "Identifier": "BBG016W2FHS1",
+      "Weight": "0.002033",
+      "Market Value": "221742.03",
+      "Shares Held": "310000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.25",
+      "Maturity": "05/11/2041"
+    },
+    {
+      "Name": "FERGUSON ENTERPRISES INC",
+      "Ticker": "-",
+      "Identifier": "BBG0249X22S0",
+      "Weight": "0.002033",
+      "Market Value": "221722.46",
+      "Shares Held": "225000",
+      "Asset Category": "Industrials",
+      "Coupon": "4.8",
+      "Maturity": "08/14/2029"
+    },
     {
       "Name": "BB&T CORP",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.421",
       "Maturity": "05/13/2033"
-    },
-    {
-      "Name": "COMMONWEALTH EDISON COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG0225FHB47",
-      "Weight": "0.001952",
-      "Market Value": "212899.93",
-      "Shares Held": "220000",
-      "Asset Category": "Utilities",
-      "Coupon": "4.55",
-      "Maturity": "06/01/2031"
-    },
-    {
-      "Name": "KEMPER CORP",
-      "Ticker": "-",
-      "Identifier": "BBG00XK3KSX8",
-      "Weight": "0.001952",
-      "Market Value": "212892.74",
-      "Shares Held": "245000",
-      "Asset Category": "Financials",
-      "Coupon": "2.4",
-      "Maturity": "09/30/2030"
-    },
-    {
-      "Name": "FGOLD 20YR",
-      "Ticker": "-",
-      "Identifier": "BBG00GW0XSG3",
-      "Weight": "0.001952",
-      "Market Value": "212878.74",
-      "Shares Held": "232330.39",
-      "Asset Category": "Financials",
-      "Coupon": "3",
-      "Maturity": "09/01/2037"
-    },
-    {
-      "Name": "FNMA 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG00FXWW4T4",
-      "Weight": "0.001952",
-      "Market Value": "212866.66",
-      "Shares Held": "232295.08",
-      "Asset Category": "Financials",
-      "Coupon": "4",
-      "Maturity": "04/01/2047"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 49,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,61 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FHLMC 30YR UMBS MIRROR",
+      "Ticker": "-",
+      "Identifier": "BBG00M36LX71",
+      "Weight": "0.000637",
+      "Market Value": "69472.67",
+      "Shares Held": "73505.81",
+      "Asset Category": "Financials",
+      "Coupon": "4.5",
+      "Maturity": "07/01/2047"
+    },
+    {
+      "Name": "FHLMC 20YR UMBS",
+      "Ticker": "-",
+      "Identifier": "BBG00QRNKBF9",
+      "Weight": "0.000636",
+      "Market Value": "69371.09",
+      "Shares Held": "79075.01",
+      "Asset Category": "Financials",
+      "Coupon": "2.5",
+      "Maturity": "02/01/2040"
+    },
+    {
+      "Name": "LUBRIZOL CORPORATION (THE)",
+      "Ticker": "-",
+      "Identifier": "BBG0000920T5",
+      "Weight": "0.000636",
+      "Market Value": "69348.07",
+      "Shares Held": "65000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "6.5",
+      "Maturity": "10/01/2034"
+    },
+    {
+      "Name": "PG&E ENERGY RECOVERY FUNDING LLC",
+      "Ticker": "-",
+      "Identifier": "BBG0136HFBY0",
+      "Weight": "0.000634",
+      "Market Value": "69159.88",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.822",
+      "Maturity": "07/15/2046"
+    },
+    {
+      "Name": "UMASS MEMORIAL HLTH CARE INC OBLIG",
+      "Ticker": "-",
+      "Identifier": "BBG017RFSDF5",
+      "Weight": "0.000633",
+      "Market Value": "68996.7",
+      "Shares Held": "80000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.363",
+      "Maturity": "07/01/2052"
+    },
     {
       "Name": "DUKE UNIVERSITY",
       "Ticker": "-",
@@ -2709,61 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "5",
       "Maturity": "02/01/2049"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG00BL2V1H2",
-      "Weight": "0.000443",
-      "Market Value": "48322.92",
-      "Shares Held": "55134.21",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "12/20/2045"
-    },
-    {
-      "Name": "HEALTHPEAK OP LLC",
-      "Ticker": "-",
-      "Identifier": "BBG01S53S0M0",
-      "Weight": "0.000443",
-      "Market Value": "48322.43",
-      "Shares Held": "50000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.375",
-      "Maturity": "02/15/2035"
-    },
-    {
-      "Name": "FGOLD 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG0009LJHP8",
-      "Weight": "0.000443",
-      "Market Value": "48316.86",
-      "Shares Held": "49840.68",
-      "Asset Category": "Financials",
-      "Coupon": "4.5",
-      "Maturity": "10/01/2039"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG00K7CX692",
-      "Weight": "0.000442",
-      "Market Value": "48207.3",
-      "Shares Held": "55575.95",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "03/20/2048"
-    },
-    {
-      "Name": "CHUBB INA HOLDINGS LLC",
-      "Ticker": "-",
-      "Identifier": "BBG0000CB759",
-      "Weight": "0.000442",
-      "Market Value": "48190.42",
-      "Shares Held": "45000",
-      "Asset Category": "Financials",
-      "Coupon": "6.7",
-      "Maturity": "05/15/2036"
     }
   ]
 }

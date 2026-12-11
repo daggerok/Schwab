@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 12,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "KRAFT HEINZ FOODS CO",
+      "Ticker": "-",
+      "Identifier": "BBG00YM39GS9",
+      "Weight": "0.004681",
+      "Market Value": "510444.29",
+      "Shares Held": "630000",
+      "Asset Category": "Consumer Staples",
+      "Coupon": "4.875",
+      "Maturity": "10/01/2049"
+    },
+    {
+      "Name": "VICI PROPERTIES LP",
+      "Ticker": "-",
+      "Identifier": "BBG016XT0P54",
+      "Weight": "0.004673",
+      "Market Value": "509607.52",
+      "Shares Held": "535000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.125",
+      "Maturity": "05/15/2032"
+    },
+    {
+      "Name": "HOME DEPOT INC",
+      "Ticker": "-",
+      "Identifier": "BBG01NC35NC9",
+      "Weight": "0.004672",
+      "Market Value": "509514.2",
+      "Shares Held": "525000",
+      "Asset Category": "Consumer Discretionary",
+      "Coupon": "4.95",
+      "Maturity": "06/25/2034"
+    },
+    {
+      "Name": "BANK OF AMERICA CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG002H1MV01",
+      "Weight": "0.004671",
+      "Market Value": "509361.35",
+      "Shares Held": "520000",
+      "Asset Category": "Financials",
+      "Coupon": "5.875",
+      "Maturity": "02/07/2042"
+    },
     {
       "Name": "FHLMC 20YR UMBS",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.2",
       "Maturity": "04/15/2054"
-    },
-    {
-      "Name": "HONEYWELL AEROSPACE INC",
-      "Ticker": "-",
-      "Identifier": "BBG023NZC5L0",
-      "Weight": "0.00434",
-      "Market Value": "473262.76",
-      "Shares Held": "500000",
-      "Asset Category": "Industrials",
-      "Coupon": "5.622",
-      "Maturity": "03/16/2046"
-    },
-    {
-      "Name": "COREBRIDGE FINANCIAL INC",
-      "Ticker": "-",
-      "Identifier": "BBG01GGWB574",
-      "Weight": "0.004339",
-      "Market Value": "473218.02",
-      "Shares Held": "520000",
-      "Asset Category": "Financials",
-      "Coupon": "3.9",
-      "Maturity": "04/05/2032"
-    },
-    {
-      "Name": "NVIDIA CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG011F51HK7",
-      "Weight": "0.004336",
-      "Market Value": "472828.34",
-      "Shares Held": "500000",
-      "Asset Category": "Information Technology",
-      "Coupon": "1.55",
-      "Maturity": "06/15/2028"
-    },
-    {
-      "Name": "CAPITAL ONE FINANCIAL CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG01X4R86R1",
-      "Weight": "0.004336",
-      "Market Value": "472816.01",
-      "Shares Held": "495000",
-      "Asset Category": "Financials",
-      "Coupon": "4.493",
-      "Maturity": "09/11/2031"
     }
   ]
 }

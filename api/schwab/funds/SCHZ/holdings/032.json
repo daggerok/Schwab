@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 32,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "LEIDOS INC",
+      "Ticker": "-",
+      "Identifier": "BBG01FC3RGD6",
+      "Weight": "0.001873",
+      "Market Value": "204216.62",
+      "Shares Held": "205000",
+      "Asset Category": "Information Technology",
+      "Coupon": "5.75",
+      "Maturity": "03/15/2033"
+    },
+    {
+      "Name": "NEW YORK N Y",
+      "Ticker": "-",
+      "Identifier": "BBG001BJVH10",
+      "Weight": "0.001873",
+      "Market Value": "204214.22",
+      "Shares Held": "200000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "6.271",
+      "Maturity": "12/01/2037"
+    },
+    {
+      "Name": "CONSOLIDATED EDISON COMPANY OF NEW",
+      "Ticker": "-",
+      "Identifier": "BBG00P2YVJP4",
+      "Weight": "0.001873",
+      "Market Value": "204204.04",
+      "Shares Held": "275000",
+      "Asset Category": "Utilities",
+      "Coupon": "4.125",
+      "Maturity": "05/15/2049"
+    },
+    {
+      "Name": "GENUINE PARTS COMPANY",
+      "Ticker": "-",
+      "Identifier": "BBG00Y040X12",
+      "Weight": "0.001872",
+      "Market Value": "204165.2",
+      "Shares Held": "230000",
+      "Asset Category": "Consumer Discretionary",
+      "Coupon": "1.875",
+      "Maturity": "11/01/2030"
+    },
     {
       "Name": "MEADWESTVACO CORP",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Utilities",
       "Coupon": "5.45",
       "Maturity": "04/15/2033"
-    },
-    {
-      "Name": "ARIZONA PUBLIC SERVICE COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG01WN19QG6",
-      "Weight": "0.001818",
-      "Market Value": "198210.41",
-      "Shares Held": "210000",
-      "Asset Category": "Utilities",
-      "Coupon": "5.9",
-      "Maturity": "08/15/2055"
-    },
-    {
-      "Name": "PACIFIC GAS AND ELECTRIC COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG01VC2STP1",
-      "Weight": "0.001817",
-      "Market Value": "198197.13",
-      "Shares Held": "200000",
-      "Asset Category": "Utilities",
-      "Coupon": "5",
-      "Maturity": "06/04/2028"
-    },
-    {
-      "Name": "MCDONALDS CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG00G5C5MJ8",
-      "Weight": "0.001817",
-      "Market Value": "198193.13",
-      "Shares Held": "250000",
-      "Asset Category": "Consumer Discretionary",
-      "Coupon": "4.45",
-      "Maturity": "03/01/2047"
-    },
-    {
-      "Name": "CANADIAN PACIFIC RR CO",
-      "Ticker": "-",
-      "Identifier": "BBG0000HPYQ1",
-      "Weight": "0.001817",
-      "Market Value": "198188.54",
-      "Shares Held": "195000",
-      "Asset Category": "Industrials",
-      "Coupon": "5.95",
-      "Maturity": "05/15/2037"
     }
   ]
 }

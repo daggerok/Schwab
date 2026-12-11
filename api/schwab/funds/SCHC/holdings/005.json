@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 2326,
+  "totalRows": 2327,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "ESR REAL ESTATE INVESTMENT TRUST U",
+      "Ticker": "-",
+      "Identifier": "BBG000JZDDS8",
+      "Weight": "0.032051",
+      "Market Value": "1663902.24",
+      "Shares Held": "1168326",
+      "Asset Category": "Real Estate"
+    },
     {
       "Name": "SILICON2",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "1281319.08",
       "Shares Held": "80040",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "NEXTEER AUTOMOTIVE GROUP LTD",
-      "Ticker": "1316",
-      "Identifier": "BBG004Q13M26",
-      "Weight": "0.024612",
-      "Market Value": "1277693.2",
-      "Shares Held": "2212436",
-      "Asset Category": "Consumer Discretionary"
     }
   ]
 }

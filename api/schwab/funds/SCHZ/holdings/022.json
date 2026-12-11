@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 22,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "UNITEDHEALTH GROUP INC",
+      "Ticker": "-",
+      "Identifier": "BBG00MT62ZB4",
+      "Weight": "0.002726",
+      "Market Value": "297265.14",
+      "Shares Held": "380000",
+      "Asset Category": "Health Care",
+      "Coupon": "4.45",
+      "Maturity": "12/15/2048"
+    },
+    {
+      "Name": "FNMA 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG00PKFJ2V9",
+      "Weight": "0.002726",
+      "Market Value": "297256.27",
+      "Shares Held": "334489.69",
+      "Asset Category": "Financials",
+      "Coupon": "3.5",
+      "Maturity": "12/01/2048"
+    },
+    {
+      "Name": "CONSTELLATION BRANDS INC",
+      "Ticker": "-",
+      "Identifier": "BBG0175RFVF7",
+      "Weight": "0.002726",
+      "Market Value": "297236.97",
+      "Shares Held": "310000",
+      "Asset Category": "Consumer Staples",
+      "Coupon": "4.75",
+      "Maturity": "05/09/2032"
+    },
+    {
+      "Name": "PHILIP MORRIS INTERNATIONAL INC",
+      "Ticker": "-",
+      "Identifier": "BBG007GDN9K1",
+      "Weight": "0.002725",
+      "Market Value": "297199.83",
+      "Shares Held": "375000",
+      "Asset Category": "Consumer Staples",
+      "Coupon": "4.25",
+      "Maturity": "11/10/2044"
+    },
     {
       "Name": "AMERICAN MUN PWR OHIO INC",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.9",
       "Maturity": "06/23/2030"
-    },
-    {
-      "Name": "PRUDENTIAL FINANCIAL INC",
-      "Ticker": "-",
-      "Identifier": "BBG00WS5ZMJ0",
-      "Weight": "0.002639",
-      "Market Value": "287830.04",
-      "Shares Held": "320000",
-      "Asset Category": "Financials",
-      "Coupon": "3.7",
-      "Maturity": "10/01/2050"
-    },
-    {
-      "Name": "COMCAST CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG00007PT75",
-      "Weight": "0.002639",
-      "Market Value": "287799.68",
-      "Shares Held": "270000",
-      "Asset Category": "Communication Services",
-      "Coupon": "7.05",
-      "Maturity": "03/15/2033"
-    },
-    {
-      "Name": "BECTON DICKINSON AND COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG01F3MR0G6",
-      "Weight": "0.002639",
-      "Market Value": "287765.23",
-      "Shares Held": "290000",
-      "Asset Category": "Health Care",
-      "Coupon": "4.693",
-      "Maturity": "02/13/2028"
-    },
-    {
-      "Name": "PHILIP MORRIS INTERNATIONAL INC",
-      "Ticker": "-",
-      "Identifier": "BBG00TJX9NZ5",
-      "Weight": "0.002639",
-      "Market Value": "287734.17",
-      "Shares Held": "320000",
-      "Asset Category": "Consumer Staples",
-      "Coupon": "2.1",
-      "Maturity": "05/01/2030"
     }
   ]
 }

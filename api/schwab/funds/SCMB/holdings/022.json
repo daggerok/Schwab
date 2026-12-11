@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 22,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CLARK CNTY NEV",
+      "Ticker": "-",
+      "Identifier": "BBG00K850VN1",
+      "Weight": "0.005363",
+      "Market Value": "221857.74",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "07/01/2044"
+    },
+    {
+      "Name": "PENNSYLVANIA ST TPK COMMN TPK",
+      "Ticker": "-",
+      "Identifier": "BBG00YXTB9Z5",
+      "Weight": "0.005363",
+      "Market Value": "221837.4",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "12/01/2043"
+    },
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG00KB2V511",
+      "Weight": "0.005358",
+      "Market Value": "221645.57",
+      "Shares Held": "215000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/15/2033"
+    },
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG00LDN85K6",
+      "Weight": "0.005354",
+      "Market Value": "221464.37",
+      "Shares Held": "215000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/15/2034"
+    },
     {
       "Name": "SALT LAKE CITY UTAH PUB UTILS",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "10/31/2058"
-    },
-    {
-      "Name": "WASHINGTON ST",
-      "Ticker": "-",
-      "Identifier": "BBG01NG4MG84",
-      "Weight": "0.005014",
-      "Market Value": "207426.44",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/01/2044"
-    },
-    {
-      "Name": "ENERGY NORTHWEST WASH ELEC REV",
-      "Ticker": "-",
-      "Identifier": "BBG01799JQ24",
-      "Weight": "0.005014",
-      "Market Value": "207399.05",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2028"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH SALES TA",
-      "Ticker": "-",
-      "Identifier": "BBG00K8H7VX7",
-      "Weight": "0.005012",
-      "Market Value": "207347.07",
-      "Shares Held": "205000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2042"
-    },
-    {
-      "Name": "METROPOLITAN GOVT NASHVILLE &",
-      "Ticker": "-",
-      "Identifier": "BBG01VJKSJW8",
-      "Weight": "0.00501",
-      "Market Value": "207260.49",
-      "Shares Held": "205000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2050"
     }
   ]
 }

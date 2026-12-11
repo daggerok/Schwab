@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 23,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "WASHINGTON ST",
+      "Ticker": "-",
+      "Identifier": "BBG01NG4MG84",
+      "Weight": "0.005014",
+      "Market Value": "207426.44",
+      "Shares Held": "200000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "08/01/2044"
+    },
+    {
+      "Name": "ENERGY NORTHWEST WASH ELEC REV",
+      "Ticker": "-",
+      "Identifier": "BBG01799JQ24",
+      "Weight": "0.005014",
+      "Market Value": "207399.05",
+      "Shares Held": "200000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2028"
+    },
+    {
+      "Name": "NEW YORK ST DORM AUTH SALES TA",
+      "Ticker": "-",
+      "Identifier": "BBG00K8H7VX7",
+      "Weight": "0.005012",
+      "Market Value": "207347.07",
+      "Shares Held": "205000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2042"
+    },
+    {
+      "Name": "METROPOLITAN GOVT NASHVILLE &",
+      "Ticker": "-",
+      "Identifier": "BBG01VJKSJW8",
+      "Weight": "0.00501",
+      "Market Value": "207260.49",
+      "Shares Held": "205000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2050"
+    },
     {
       "Name": "LEE CNTY FLA SCH BRD CTFS PART",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "07/01/2054"
-    },
-    {
-      "Name": "NEW YORK ST TWY AUTH ST PERS I",
-      "Ticker": "-",
-      "Identifier": "BBG018RDBGT4",
-      "Weight": "0.004615",
-      "Market Value": "190900.81",
-      "Shares Held": "180000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2039"
-    },
-    {
-      "Name": "NEW YORK ST ENVIRONMENTAL FACS",
-      "Ticker": "-",
-      "Identifier": "BBG01VXTX4M1",
-      "Weight": "0.004615",
-      "Market Value": "190897.52",
-      "Shares Held": "190000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/15/2055"
-    },
-    {
-      "Name": "PENNSYLVANIA ST TPK COMMN OIL",
-      "Ticker": "-",
-      "Identifier": "BBG01WRWSS15",
-      "Weight": "0.004614",
-      "Market Value": "190880.01",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2053"
-    },
-    {
-      "Name": "DETROIT MICH",
-      "Ticker": "-",
-      "Identifier": "BBG00Z5KGS85",
-      "Weight": "0.004614",
-      "Market Value": "190852.63",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "04/01/2050"
     }
   ]
 }

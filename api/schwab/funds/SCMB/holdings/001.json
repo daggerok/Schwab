@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -2040,6 +2040,17 @@
       "Maturity": "10/15/2042"
     },
     {
+      "Name": "NEW YORK ST DORM AUTH ST PERS",
+      "Ticker": "-",
+      "Identifier": "BBG02754H018",
+      "Weight": "0.051387",
+      "Market Value": "2125691.61",
+      "Shares Held": "2000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2030"
+    },
+    {
       "Name": "ILLINOIS ST",
       "Ticker": "-",
       "Identifier": "BBG01G9VNK14",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.25",
       "Maturity": "07/01/2053"
-    },
-    {
-      "Name": "NEW YORK CITY TRANSITIONAL FIN AUT",
-      "Ticker": "-",
-      "Identifier": "BBG0249FHZK8",
-      "Weight": "0.048052",
-      "Market Value": "1987723.2",
-      "Shares Held": "1950000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "11/01/2050"
     }
   ]
 }

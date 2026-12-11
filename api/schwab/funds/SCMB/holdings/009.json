@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 9,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "PENNSYLVANIA ST TPK COMMN TPK",
+      "Ticker": "-",
+      "Identifier": "BBG008KSHX43",
+      "Weight": "0.015721",
+      "Market Value": "650308.44",
+      "Shares Held": "725000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "12/01/2041"
+    },
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG00R0S01V1",
+      "Weight": "0.01571",
+      "Market Value": "649875.32",
+      "Shares Held": "725000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "11/01/2043"
+    },
+    {
+      "Name": "NEW JERSEY ST TRANSN TR FD AUT",
+      "Ticker": "-",
+      "Identifier": "BBG00Q9LST93",
+      "Weight": "0.015705",
+      "Market Value": "649648.65",
+      "Shares Held": "665000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2044"
+    },
+    {
+      "Name": "VIRGINIA COLLEGE BLDG AUTH VA",
+      "Ticker": "-",
+      "Identifier": "BBG0179F24P2",
+      "Weight": "0.015703",
+      "Market Value": "649566.77",
+      "Shares Held": "620000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/01/2029"
+    },
     {
       "Name": "MICHIGAN ST",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "11/01/2028"
-    },
-    {
-      "Name": "MASSACHUSETTS ST",
-      "Ticker": "-",
-      "Identifier": "BBG01B3652K5",
-      "Weight": "0.013746",
-      "Market Value": "568621.01",
-      "Shares Held": "525000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/01/2035"
-    },
-    {
-      "Name": "EL CAMINO CA CMNTY CLG DIST",
-      "Ticker": "-",
-      "Identifier": "BBG003BKYXH8",
-      "Weight": "0.013741",
-      "Market Value": "568402.03",
-      "Shares Held": "750000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0",
-      "Maturity": "08/01/2034"
-    },
-    {
-      "Name": "NEW YORK N Y",
-      "Ticker": "-",
-      "Identifier": "BBG00K23SFN7",
-      "Weight": "0.013737",
-      "Market Value": "568263.45",
-      "Shares Held": "555000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "03/01/2035"
-    },
-    {
-      "Name": "FORNEY TEX INDPT SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG018ZC06V8",
-      "Weight": "0.013737",
-      "Market Value": "568255.6",
-      "Shares Held": "650000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "08/15/2047"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 31,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NORTHEAST OHIO REGL SWR DIST W 2019",
+      "Ticker": "-",
+      "Identifier": "BBG00Q3CSVK1",
+      "Weight": "0.002185",
+      "Market Value": "90403.02",
+      "Shares Held": "110000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "11/15/2039"
+    },
+    {
+      "Name": "SAN DIEGO CALIF UNI SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG00QKYNFF0",
+      "Weight": "0.002182",
+      "Market Value": "90268.18",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "07/01/2044"
+    },
+    {
+      "Name": "CHICAGO ILL WTR REV",
+      "Ticker": "-",
+      "Identifier": "BBG022444KN6",
+      "Weight": "0.002182",
+      "Market Value": "90246",
+      "Shares Held": "90000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/01/2044"
+    },
+    {
+      "Name": "NEW YORK ST DORM AUTH ST PERS",
+      "Ticker": "-",
+      "Identifier": "BBG00MS8XCN5",
+      "Weight": "0.002181",
+      "Market Value": "90229",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "03/15/2043"
+    },
     {
       "Name": "MOUNT SAN ANTONIO CALIF CMNTY",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "05/01/2031"
-    },
-    {
-      "Name": "LOWER COLO RIV AUTH TEX TRANSM",
-      "Ticker": "-",
-      "Identifier": "BBG01GJTJ384",
-      "Weight": "0.001573",
-      "Market Value": "65057.3",
-      "Shares Held": "60000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/15/2033"
-    },
-    {
-      "Name": "AMERICAN MUN PWR OHIO INC REV",
-      "Ticker": "-",
-      "Identifier": "BBG0133T56V2",
-      "Weight": "0.001571",
-      "Market Value": "64969.31",
-      "Shares Held": "65000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/15/2034"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH SALES TA",
-      "Ticker": "-",
-      "Identifier": "BBG00K8H7X45",
-      "Weight": "0.001566",
-      "Market Value": "64777.55",
-      "Shares Held": "75000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "03/15/2047"
-    },
-    {
-      "Name": "SALEM-KEIZER ORE SCH DIST NO 24J",
-      "Ticker": "-",
-      "Identifier": "BBG000V18XC8",
-      "Weight": "0.001562",
-      "Market Value": "64605.28",
-      "Shares Held": "70000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0",
-      "Maturity": "06/15/2029"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 11,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG009QTM851",
+      "Weight": "0.005205",
+      "Market Value": "567553.7",
+      "Shares Held": "647552.41",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "08/20/2045"
+    },
+    {
+      "Name": "BAT INTERNATIONAL FINANCE PLC",
+      "Ticker": "-",
+      "Identifier": "BBG00XK3N1S0",
+      "Weight": "0.005201",
+      "Market Value": "567211.56",
+      "Shares Held": "590000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.259",
+      "Maturity": "03/25/2028"
+    },
+    {
+      "Name": "BANK OF MONTREAL",
+      "Ticker": "-",
+      "Identifier": "BBG00JFZCL13",
+      "Weight": "0.0052",
+      "Market Value": "567079.11",
+      "Shares Held": "579000",
+      "Asset Category": "Financials",
+      "Coupon": "3.803",
+      "Maturity": "12/15/2032"
+    },
+    {
+      "Name": "WELLS FARGO BANK NA",
+      "Ticker": "-",
+      "Identifier": "BBG0000LGD51",
+      "Weight": "0.005195",
+      "Market Value": "566478.7",
+      "Shares Held": "545000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "6.6",
+      "Maturity": "01/15/2038"
+    },
     {
       "Name": "QUEBEC (PROVINCE OF)",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Information Technology",
       "Coupon": "3.45",
       "Maturity": "02/09/2045"
-    },
-    {
-      "Name": "KRAFT HEINZ FOODS CO",
-      "Ticker": "-",
-      "Identifier": "BBG00YM39GS9",
-      "Weight": "0.004681",
-      "Market Value": "510444.29",
-      "Shares Held": "630000",
-      "Asset Category": "Consumer Staples",
-      "Coupon": "4.875",
-      "Maturity": "10/01/2049"
-    },
-    {
-      "Name": "VICI PROPERTIES LP",
-      "Ticker": "-",
-      "Identifier": "BBG016XT0P54",
-      "Weight": "0.004673",
-      "Market Value": "509607.52",
-      "Shares Held": "535000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.125",
-      "Maturity": "05/15/2032"
-    },
-    {
-      "Name": "HOME DEPOT INC",
-      "Ticker": "-",
-      "Identifier": "BBG01NC35NC9",
-      "Weight": "0.004672",
-      "Market Value": "509514.2",
-      "Shares Held": "525000",
-      "Asset Category": "Consumer Discretionary",
-      "Coupon": "4.95",
-      "Maturity": "06/25/2034"
-    },
-    {
-      "Name": "BANK OF AMERICA CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG002H1MV01",
-      "Weight": "0.004671",
-      "Market Value": "509361.35",
-      "Shares Held": "520000",
-      "Asset Category": "Financials",
-      "Coupon": "5.875",
-      "Maturity": "02/07/2042"
     }
   ]
 }

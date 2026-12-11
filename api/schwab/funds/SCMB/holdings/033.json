@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 33,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "COLORADO SCH MINES INSTL ENTER",
+      "Ticker": "-",
+      "Identifier": "BBG01M2W4PD3",
+      "Weight": "0.000995",
+      "Market Value": "41148.76",
+      "Shares Held": "50000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "12/01/2049"
+    },
+    {
+      "Name": "NORTH TEX TWY AUTH REV",
+      "Ticker": "-",
+      "Identifier": "BBG0266P9WN7",
+      "Weight": "0.000994",
+      "Market Value": "41106.01",
+      "Shares Held": "40000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/01/2043"
+    },
+    {
+      "Name": "NEW YORK ST URBAN DEV CORP ST",
+      "Ticker": "-",
+      "Identifier": "BBG00QN8R973",
+      "Weight": "0.000993",
+      "Market Value": "41090.26",
+      "Shares Held": "40000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2041"
+    },
+    {
+      "Name": "UNIVERSITY CALIF REVS",
+      "Ticker": "-",
+      "Identifier": "BBG00L02QVF5",
+      "Weight": "0.000992",
+      "Market Value": "41051.98",
+      "Shares Held": "40000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/15/2037"
+    },
     {
       "Name": "HUDSON CNTY N J IMPT AUTH LEAS",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "3",
       "Maturity": "05/01/2032"
-    },
-    {
-      "Name": "CHICAGO ILL TRAN AUTH SALES TA",
-      "Ticker": "-",
-      "Identifier": "BBG01615NRF1",
-      "Weight": "0.000564",
-      "Market Value": "23345.71",
-      "Shares Held": "25000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2052"
-    },
-    {
-      "Name": "NEW YORK N Y",
-      "Ticker": "-",
-      "Identifier": "BBG01LN1LDH4",
-      "Weight": "0.000556",
-      "Market Value": "22994.79",
-      "Shares Held": "25000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "03/01/2041"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG00Z1JM237",
-      "Weight": "0.000552",
-      "Market Value": "22828.7",
-      "Shares Held": "25000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/01/2041"
-    },
-    {
-      "Name": "CHICAGO ILL",
-      "Ticker": "-",
-      "Identifier": "BBG013YVN9Y4",
-      "Weight": "0.000544",
-      "Market Value": "22514.37",
-      "Shares Held": "25000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "01/01/2036"
     }
   ]
 }

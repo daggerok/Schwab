@@ -2,7 +2,7 @@
   "ticker": "FNDC",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 1579,
+  "totalRows": 1580,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "INTERROLL HOLDING AG",
+      "Ticker": "-",
+      "Identifier": "BBG000BW8TQ6",
+      "Weight": "0.037858",
+      "Market Value": "1096049.11",
+      "Shares Held": "611",
+      "Asset Category": "Industrials"
+    },
     {
       "Name": "ODFJELL DRILLING",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "779652.9",
       "Shares Held": "2793",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "ITOCHU ENEX LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BMW7R8",
-      "Weight": "0.026898",
-      "Market Value": "778725.55",
-      "Shares Held": "64189",
-      "Asset Category": "Energy"
     }
   ]
 }

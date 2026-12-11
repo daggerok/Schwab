@@ -2,7 +2,7 @@
   "ticker": "SCHE",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 2238,
+  "totalRows": 2240,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "JOYY ADR INC",
+      "Ticker": "JOYY",
+      "Identifier": "BBG003H0XVM5",
+      "Weight": "0.019622",
+      "Market Value": "2265094.35",
+      "Shares Held": "28496",
+      "Asset Category": "Communication Services"
+    },
     {
       "Name": "FOSHAN HAI TIAN FLAVOURING & FOOD",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "1326506.87",
       "Shares Held": "58169",
       "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "ALDREES PETROLEUM AND TRANSPORT SE",
-      "Ticker": "-",
-      "Identifier": "BBG000C3KQJ9",
-      "Weight": "0.011476",
-      "Market Value": "1324760.7",
-      "Shares Held": "45183",
-      "Asset Category": "Consumer Discretionary"
     }
   ]
 }

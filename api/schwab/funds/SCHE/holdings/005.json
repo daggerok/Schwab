@@ -2,7 +2,7 @@
   "ticker": "SCHE",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 2238,
+  "totalRows": 2240,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "ALDREES PETROLEUM AND TRANSPORT SE",
+      "Ticker": "-",
+      "Identifier": "BBG000C3KQJ9",
+      "Weight": "0.011476",
+      "Market Value": "1324760.7",
+      "Shares Held": "45183",
+      "Asset Category": "Consumer Discretionary"
+    },
     {
       "Name": "NEW CHINA LIFE INSURANCE LTD A",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "800069.18",
       "Shares Held": "96400",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "MLP SAGLIK HIZMETLERI",
-      "Ticker": "-",
-      "Identifier": "BBG00JDHCTT8",
-      "Weight": "0.006919",
-      "Market Value": "798694.93",
-      "Shares Held": "95648",
-      "Asset Category": "Health Care"
     }
   ]
 }

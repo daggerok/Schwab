@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 27,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "SKYWORKS SOLUTIONS INC",
+      "Ticker": "-",
+      "Identifier": "BBG0245D0SY6",
+      "Weight": "0.002263",
+      "Market Value": "246782.71",
+      "Shares Held": "250000",
+      "Asset Category": "Information Technology",
+      "Coupon": "5",
+      "Maturity": "08/10/2028"
+    },
+    {
+      "Name": "ABBVIE INC",
+      "Ticker": "-",
+      "Identifier": "BBG01SCG3FJ1",
+      "Weight": "0.002263",
+      "Market Value": "246772.27",
+      "Shares Held": "265000",
+      "Asset Category": "Health Care",
+      "Coupon": "5.6",
+      "Maturity": "03/15/2055"
+    },
+    {
+      "Name": "MPLX LP",
+      "Ticker": "-",
+      "Identifier": "BBG00MH8SKD6",
+      "Weight": "0.002262",
+      "Market Value": "246695.33",
+      "Shares Held": "250000",
+      "Asset Category": "Energy",
+      "Coupon": "4.8",
+      "Maturity": "02/15/2029"
+    },
+    {
+      "Name": "ZIONS BANCORPORATION NATIONAL ASSO",
+      "Ticker": "-",
+      "Identifier": "BBG02411WTM2",
+      "Weight": "0.002262",
+      "Market Value": "246667.87",
+      "Shares Held": "250000",
+      "Asset Category": "Financials",
+      "Coupon": "5.239",
+      "Maturity": "10/01/2029"
+    },
     {
       "Name": "SCHLUMBERGER INVESTMENT SA",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "5.5",
       "Maturity": "07/01/2044"
-    },
-    {
-      "Name": "FIFTH THIRD BANCORP",
-      "Ticker": "-",
-      "Identifier": "BBG018YRYS87",
-      "Weight": "0.002197",
-      "Market Value": "239608.32",
-      "Shares Held": "245000",
-      "Asset Category": "Financials",
-      "Coupon": "4.772",
-      "Maturity": "07/28/2030"
-    },
-    {
-      "Name": "FGOLD 30YR GIANT",
-      "Ticker": "-",
-      "Identifier": "BBG00BM2S9J6",
-      "Weight": "0.002197",
-      "Market Value": "239591.89",
-      "Shares Held": "257833.79",
-      "Asset Category": "Financials",
-      "Coupon": "4",
-      "Maturity": "01/01/2046"
-    },
-    {
-      "Name": "FNMA 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG001CG9ST6",
-      "Weight": "0.002197",
-      "Market Value": "239554.42",
-      "Shares Held": "254451.14",
-      "Asset Category": "Financials",
-      "Coupon": "4",
-      "Maturity": "02/01/2041"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG0046J6284",
-      "Weight": "0.002197",
-      "Market Value": "239543.79",
-      "Shares Held": "261644.15",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.5",
-      "Maturity": "03/20/2043"
     }
   ]
 }

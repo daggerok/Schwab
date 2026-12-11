@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 8361,
+  "totalRows": 8365,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "PERALTA CALIF CMNTY COLLEGE DI",
+      "Ticker": "-",
+      "Identifier": "BBG024H1NLT5",
+      "Weight": "0.022789",
+      "Market Value": "942674.17",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.5",
+      "Maturity": "08/01/2051"
+    },
+    {
+      "Name": "INTERMOUNTAIN PWR AGY UTAH PWR",
+      "Ticker": "-",
+      "Identifier": "BBG0173024Q0",
+      "Weight": "0.022773",
+      "Market Value": "942037.26",
+      "Shares Held": "915000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2041"
+    },
+    {
+      "Name": "MICHIGAN ST BLDG AUTH REV",
+      "Ticker": "-",
+      "Identifier": "BBG01VS5K265",
+      "Weight": "0.022772",
+      "Market Value": "941971.78",
+      "Shares Held": "850000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "04/15/2034"
+    },
+    {
+      "Name": "DOWNEY CALIF UNI SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG01GNN04C5",
+      "Weight": "0.022769",
+      "Market Value": "941872.53",
+      "Shares Held": "1130000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "08/01/2052"
+    },
     {
       "Name": "WASHINGTON ST",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "07/01/2052"
-    },
-    {
-      "Name": "DALLAS TEX INDPT SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG01CD9NH69",
-      "Weight": "0.019625",
-      "Market Value": "811793.3",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/15/2053"
-    },
-    {
-      "Name": "METROPOLITAN TRANSN AUTH N Y R",
-      "Ticker": "-",
-      "Identifier": "BBG01XBJ5480",
-      "Weight": "0.019603",
-      "Market Value": "810909.83",
-      "Shares Held": "745000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/15/2033"
-    },
-    {
-      "Name": "CENTRAL FLA EXPWY AUTH SR LIEN",
-      "Ticker": "-",
-      "Identifier": "BBG00MKGTZJ4",
-      "Weight": "0.019599",
-      "Market Value": "810743.04",
-      "Shares Held": "800000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2043"
-    },
-    {
-      "Name": "MONTGOMERY TEX INDPT SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG01G6YK0T8",
-      "Weight": "0.019599",
-      "Market Value": "810718.9",
-      "Shares Held": "1010000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/15/2053"
     }
   ]
 }

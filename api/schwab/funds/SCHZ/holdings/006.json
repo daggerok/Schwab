@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 12786,
+  "totalRows": 12791,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG01TQ7B2Z6",
+      "Weight": "0.010434",
+      "Market Value": "1137848.99",
+      "Shares Held": "1193836.44",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "08/20/2055"
+    },
+    {
+      "Name": "PERU (REPUBLIC OF)",
+      "Ticker": "-",
+      "Identifier": "BBG00008FJV9",
+      "Weight": "0.010398",
+      "Market Value": "1133901.22",
+      "Shares Held": "980000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "8.75",
+      "Maturity": "11/21/2033"
+    },
+    {
+      "Name": "FHLMC 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG01NXWL9Z0",
+      "Weight": "0.010398",
+      "Market Value": "1133880.31",
+      "Shares Held": "1129676.58",
+      "Asset Category": "Financials",
+      "Coupon": "6",
+      "Maturity": "07/01/2054"
+    },
+    {
+      "Name": "BANK OF AMERICA CORP",
+      "Ticker": "-",
+      "Identifier": "BBG01RVZG688",
+      "Weight": "0.010394",
+      "Market Value": "1133417.87",
+      "Shares Held": "1160000",
+      "Asset Category": "Financials",
+      "Coupon": "5.511",
+      "Maturity": "01/24/2036"
+    },
     {
       "Name": "FNMA 30YR UMBS",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.22",
       "Maturity": "12/25/2030"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG01K1HL7P9",
-      "Weight": "0.008865",
-      "Market Value": "966744.1",
-      "Shares Held": "937882.68",
-      "Asset Category": "Financials",
-      "Coupon": "7",
-      "Maturity": "01/01/2054"
-    },
-    {
-      "Name": "COMCAST CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG01715FDZ7",
-      "Weight": "0.008861",
-      "Market Value": "966339.31",
-      "Shares Held": "1933000",
-      "Asset Category": "Communication Services",
-      "Coupon": "2.937",
-      "Maturity": "11/01/2056"
-    },
-    {
-      "Name": "AMAZON.COM INC",
-      "Ticker": "-",
-      "Identifier": "BBG01YLDX283",
-      "Weight": "0.008861",
-      "Market Value": "966329.16",
-      "Shares Held": "1130000",
-      "Asset Category": "Consumer Discretionary",
-      "Coupon": "5.45",
-      "Maturity": "11/20/2055"
-    },
-    {
-      "Name": "ONTARIO (PROVINCE OF)",
-      "Ticker": "-",
-      "Identifier": "BBG021HMPZ03",
-      "Weight": "0.008859",
-      "Market Value": "966089.18",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.05",
-      "Maturity": "04/16/2031"
     }
   ]
 }
