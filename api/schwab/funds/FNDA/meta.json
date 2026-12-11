@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/fnda",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/fnda",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDA/FNDA_FundHoldings_2026-12-09.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDA/FNDA_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDA/FNDA_NAV_History.CSV",
@@ -33,26 +33,26 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$35.23",
-    "value": 35.23,
-    "asOfDate": "Dec 09 2026"
+    "display": "$34.19",
+    "value": 34.19,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$34.31",
-    "value": 34.31,
+    "display": "$34.18",
+    "value": 34.18,
     "asOfDate": "Dec 10 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
     "display": "0.00%",
     "value": 0,
-    "asOfDate": "Dec 09 2026",
+    "asOfDate": "Dec 10 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$8.71 B",
-    "value": 8713956684.9,
-    "asOfDate": "Dec 09 2026",
+    "display": "$8.46 B",
+    "value": 8457041981.18,
+    "asOfDate": "Dec 10 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
@@ -69,7 +69,7 @@
     "distributionRate": 1.23,
     "secYield": 1.25,
     "secYieldText": "1.25%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 08 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 09 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -80,8 +80,8 @@
       "mo1Text": "-1.28%",
       "mo3": -3.74,
       "mo3Text": "-3.74%",
-      "qtd": -1.37,
-      "qtdText": "-1.37%",
+      "qtd": -1.74,
+      "qtdText": "-1.74%",
       "ytd": 13.64,
       "ytdText": "13.64%",
       "yr1": 13.85,

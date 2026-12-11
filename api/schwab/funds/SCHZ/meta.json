@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schz",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schz",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHZ/SCHZ_FundHoldings_2026-12-09.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHZ/SCHZ_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHZ/SCHZ_NAV_History.CSV",
@@ -33,30 +33,30 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$22.40",
-    "value": 22.4,
-    "asOfDate": "Dec 09 2026"
+    "display": "$22.44",
+    "value": 22.44,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$22.45",
-    "value": 22.445,
+    "display": "$22.44",
+    "value": 22.44,
     "asOfDate": "Dec 10 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
     "display": "0.01%",
     "value": 0.01,
-    "asOfDate": "Dec 09 2026",
+    "asOfDate": "Dec 10 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$10.83 B",
-    "value": 10826682657.27,
-    "asOfDate": "Dec 09 2026",
+    "display": "$10.91 B",
+    "value": 10905044667.49,
+    "asOfDate": "Dec 10 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 483400000,
+    "sharesOutstanding": 486000000,
     "portfolioTurnover": 37.91,
     "publishedTotalHoldings": 12756,
     "bidAskMidpoint": 22.4
@@ -67,9 +67,9 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "Distribution Yield (TTM) published on the official product page as of Oct 31 2026",
     "distributionRate": 4.27,
-    "secYield": 5.01,
-    "secYieldText": "5.01%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 08 2026"
+    "secYield": 5,
+    "secYieldText": "5.00%",
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 09 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -80,8 +80,8 @@
       "mo1Text": "0.12%",
       "mo3": -0.15,
       "mo3Text": "-0.15%",
-      "qtd": 2.7,
-      "qtdText": "2.70%",
+      "qtd": 2.67,
+      "qtdText": "2.67%",
       "ytd": -0.34,
       "ytdText": "-0.34%",
       "yr1": -0.63,
