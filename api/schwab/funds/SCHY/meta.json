@@ -8,12 +8,12 @@
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schy",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
     "productPageAsOf": "Dec 10 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHY/SCHY_FundHoldings_2026-12-09.CSV",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHY/SCHY_FundHoldings_2026-12-10.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHY/SCHY_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHY/SCHY_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCHY",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHY_FundHoldings_2026-12-09.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHY_FundHoldings_2026-12-10.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
@@ -58,7 +58,7 @@
   "fundFacts": {
     "sharesOutstanding": 84800000,
     "portfolioTurnover": 28.87,
-    "publishedTotalHoldings": 141,
+    "publishedTotalHoldings": 134,
     "bidAskMidpoint": 33.15
   },
   "yields": {
@@ -238,12 +238,12 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 141,
-    "asOfDate": "2026-12-09",
-    "asOf": "Dec 09 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (SCHY_FundHoldings_2026-12-09.CSV, via read-only rendering proxy)",
+    "totalRows": 134,
+    "asOfDate": "2026-12-10",
+    "asOf": "Dec 10 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (SCHY_FundHoldings_2026-12-10.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 141
+    "publishedTotalHoldings": 134
   },
   "history": {
     "pages": [
