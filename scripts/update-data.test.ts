@@ -1319,7 +1319,7 @@ describe('pipeline 4', () => {
       expect(readFileSync(historyPath, 'utf8')).toBe(published);
       expect(readFileSync(join(api, 'funds/SCHX/meta.json'), 'utf8')).not.toBe(meta);
       expect(calls.some((url) => url.includes('/v8/finance/chart/SCHX?') && url.includes(`period1=${last - 10 * 86_400}&`))).toBe(true);
-      const lines = warned.filter((line) => line.startsWith('[ chart    ] SCHX:'));
+      const lines = warned.filter((line) => line.startsWith('[ chart     ] SCHX:'));
       expect(lines).toHaveLength(1);
       expect(lines[0]).toContain('kept the published history');
     });
