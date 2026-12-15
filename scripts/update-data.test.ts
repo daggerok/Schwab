@@ -72,6 +72,7 @@ import {
   toIsoDate,
   toTextLines,
   useApiRoot,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 // ---------------------------------------------------------------------------
@@ -442,6 +443,7 @@ describe('controls', () => {
     for (const bad of ['bogus', '6mo', 'ytd', '0y', '5']) expect(() => resolveControls(configFile(), {}, {}, { HISTORY_RANGE: bad })).toThrow('HISTORY_RANGE');
     expect(resolveControls(configFile(), {}, {}, { HISTORY_RANGE: '5Y' }).HISTORY_RANGE).toBe('5Y');
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
