@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 18,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK ST DORM AUTH ST PERS",
+      "Ticker": "-",
+      "Identifier": "BBG01602V7P3",
+      "Weight": "0.006972",
+      "Market Value": "287909.13",
+      "Shares Held": "270000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2036"
+    },
+    {
+      "Name": "BATTERY PK CITY AUTH N Y REV",
+      "Ticker": "-",
+      "Identifier": "BBG01H8X0SR9",
+      "Weight": "0.006971",
+      "Market Value": "287879.26",
+      "Shares Held": "280000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/01/2027"
+    },
+    {
+      "Name": "UNIVERSITY COLO ENTERPRISE SYS",
+      "Ticker": "-",
+      "Identifier": "BBG01RG0LPN7",
+      "Weight": "0.006968",
+      "Market Value": "287747.49",
+      "Shares Held": "260000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/01/2036"
+    },
     {
       "Name": "LOS ANGELES CALIF CMNTY COLLEG",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "11/01/2038"
-    },
-    {
-      "Name": "ST LOUIS MO ARPT REV",
-      "Ticker": "-",
-      "Identifier": "BBG01N2RJXH5",
-      "Weight": "0.0065",
-      "Market Value": "268401.06",
-      "Shares Held": "265000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "07/01/2049"
-    },
-    {
-      "Name": "NEW JERSEY ST TURNPIKE AUTHORITY",
-      "Ticker": "-",
-      "Identifier": "BBG023PGTYQ4",
-      "Weight": "0.006498",
-      "Market Value": "268345.9",
-      "Shares Held": "265000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "01/01/2048"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG01QF28PN1",
-      "Weight": "0.006498",
-      "Market Value": "268326.44",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2031"
     }
   ]
 }

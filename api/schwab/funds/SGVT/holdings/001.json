@@ -2,7 +2,7 @@
   "ticker": "SGVT",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 236,
+  "totalRows": 259,
   "headers": [
     "Name",
     "Ticker",
@@ -27,6 +27,39 @@
       "Maturity": "12/16/2026"
     },
     {
+      "Name": "TRI-PARTY FICC JPMS",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "6.903791",
+      "Market Value": "79698280.18",
+      "Shares Held": "80000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.12",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY FICC JPMS",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "5.350438",
+      "Market Value": "61766167.14",
+      "Shares Held": "62000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.12",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY FICC WELLS",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "5.177843",
+      "Market Value": "59773710.14",
+      "Shares Held": "60000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
       "Name": "TRI-PARTY WELLS FARGO SECURITIES L",
       "Ticker": "-",
       "Identifier": "-",
@@ -38,6 +71,116 @@
       "Maturity": "12/16/2026"
     },
     {
+      "Name": "TRI-PARTY FICC WELLS",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "2.675219",
+      "Market Value": "30883083.57",
+      "Shares Held": "31000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY JP MORGAN SECURITIES LLC",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "2.330029",
+      "Market Value": "26898169.56",
+      "Shares Held": "27000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY GOLDMAN SACHS & CO LLC",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "2.157435",
+      "Market Value": "24905712.56",
+      "Shares Held": "25000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY JP MORGAN SECURITIES LLC",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "2.157435",
+      "Market Value": "24905712.56",
+      "Shares Held": "25000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY FICC BNY",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "1.98484",
+      "Market Value": "22913255.55",
+      "Shares Held": "23000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY JP MORGAN SECURITIES LLC",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "1.98484",
+      "Market Value": "22913255.55",
+      "Shares Held": "23000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY FICC BNY",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "1.725948",
+      "Market Value": "19924570.05",
+      "Shares Held": "20000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY FICC BOASI",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "1.553353",
+      "Market Value": "17932113.04",
+      "Shares Held": "18000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.14",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY FICC BOASI",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "1.467056",
+      "Market Value": "16935884.54",
+      "Shares Held": "17000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
+      "Name": "TRI-PARTY GOLDMAN SACHS & CO LLC",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "1.380758",
+      "Market Value": "15939656.04",
+      "Shares Held": "16000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.09",
+      "Maturity": "12/15/2026"
+    },
+    {
       "Name": "TRI-PARTY GOLDMAN SACHS & CO LLC",
       "Ticker": "-",
       "Identifier": "-",
@@ -49,14 +192,14 @@
       "Maturity": "12/16/2026"
     },
     {
-      "Name": "TRI-PARTY GOLDMAN SACHS & CO LLC",
+      "Name": "TRI-PARTY WELLS FARGO SECURITIES L",
       "Ticker": "-",
       "Identifier": "-",
       "Weight": "1.380758",
       "Market Value": "15939656.04",
       "Shares Held": "16000000",
       "Asset Category": "Fixed Income",
-      "Coupon": "4.09",
+      "Coupon": "4.13",
       "Maturity": "12/15/2026"
     },
     {
@@ -115,6 +258,17 @@
       "Maturity": "02/28/2027"
     },
     {
+      "Name": "TRI-PARTY FICC JPMS",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "1.121866",
+      "Market Value": "12950970.53",
+      "Shares Held": "13000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
       "Name": "TRI-PARTY GOLDMAN SACHS & CO LLC",
       "Ticker": "-",
       "Identifier": "-",
@@ -124,6 +278,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.22",
       "Maturity": "01/29/2027"
+    },
+    {
+      "Name": "TRI-PARTY GOLDMAN SACHS & CO LLC",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "1.035569",
+      "Market Value": "11954742.03",
+      "Shares Held": "12000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.15",
+      "Maturity": "12/21/2026"
     },
     {
       "Name": "TREASURY BILL",
@@ -148,6 +313,17 @@
       "Maturity": "12/17/2026"
     },
     {
+      "Name": "TRI-PARTY CITIGROUP GLOBAL MARKETS",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.690379",
+      "Market Value": "7969828.02",
+      "Shares Held": "8000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
       "Name": "TRI-PARTY FICC WELLS",
       "Ticker": "-",
       "Identifier": "-",
@@ -170,6 +346,17 @@
       "Maturity": "02/16/2027"
     },
     {
+      "Name": "TRI-PARTY BNP PARIBAS SA",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.604082",
+      "Market Value": "6973599.52",
+      "Shares Held": "7000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
       "Name": "TREASURY FLOATING RATE NOTE",
       "Ticker": "-",
       "Identifier": "BBG01Y0MGWC4",
@@ -190,6 +377,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.285",
       "Maturity": "05/26/2028"
+    },
+    {
+      "Name": "TRI-PARTY SMBC NIKKO SECURITIES AM",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.517784",
+      "Market Value": "5977371.01",
+      "Shares Held": "6000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.12",
+      "Maturity": "12/15/2026"
     },
     {
       "Name": "TRI-PARTY WELLS FARGO BANK NA",
@@ -412,6 +610,17 @@
       "Maturity": "07/21/2028"
     },
     {
+      "Name": "TRI-PARTY SMBC NIKKO SECURITIES AM",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.34519",
+      "Market Value": "3984914.01",
+      "Shares Held": "4000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
       "Name": "TRI-PARTY WELLS FARGO BANK NA",
       "Ticker": "-",
       "Identifier": "-",
@@ -566,6 +775,17 @@
       "Maturity": "02/17/2028"
     },
     {
+      "Name": "TRI-PARTY CREDIT AGRICOLE CIB NEW",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.258892",
+      "Market Value": "2988685.51",
+      "Shares Held": "3000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
       "Name": "FFCB FLOAT",
       "Ticker": "-",
       "Identifier": "BBG0204S6T74",
@@ -641,6 +861,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.4603",
       "Maturity": "07/31/2027"
+    },
+    {
+      "Name": "FHLB",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.224828",
+      "Market Value": "2595445.41",
+      "Shares Held": "2605000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.93",
+      "Maturity": "01/14/2028"
     },
     {
       "Name": "FHLB FLOAT",
@@ -1103,6 +1334,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.255",
       "Maturity": "06/08/2028"
+    },
+    {
+      "Name": "TRI-PARTY BARCLAYS BANK PLC",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.129772",
+      "Market Value": "1498106.51",
+      "Shares Held": "1503778",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.12",
+      "Maturity": "12/15/2026"
     },
     {
       "Name": "TREASURY FLOATING RATE NOTE",
@@ -1688,6 +1930,17 @@
       "Maturity": "05/08/2028"
     },
     {
+      "Name": "TRI-PARTY BARCLAYS BANK PLC",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.086297",
+      "Market Value": "996228.5",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.13",
+      "Maturity": "12/15/2026"
+    },
+    {
       "Name": "FHLMC",
       "Ticker": "-",
       "Identifier": "BBG01YKGCLG9",
@@ -1701,7 +1954,7 @@
     {
       "Name": "FHLMC",
       "Ticker": "-",
-      "Identifier": "BBG01YLTLCX1",
+      "Identifier": "BBG01YLGJHY0",
       "Weight": "0.086291",
       "Market Value": "996160.43",
       "Shares Held": "1000000",
@@ -1712,7 +1965,7 @@
     {
       "Name": "FHLMC",
       "Ticker": "-",
-      "Identifier": "BBG01YLGJHY0",
+      "Identifier": "BBG01YLTLCX1",
       "Weight": "0.086291",
       "Market Value": "996160.43",
       "Shares Held": "1000000",
@@ -2511,105 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.26",
       "Maturity": "11/19/2027"
-    },
-    {
-      "Name": "FHLB",
-      "Ticker": "-",
-      "Identifier": "BBG00Z3Y8KJ1",
-      "Weight": "0.008581",
-      "Market Value": "99064.18",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0.83",
-      "Maturity": "02/10/2027"
-    },
-    {
-      "Name": "TREASURY NOTE",
-      "Ticker": "-",
-      "Identifier": "BBG00SMNNGR3",
-      "Weight": "0.008538",
-      "Market Value": "98569.51",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0.625",
-      "Maturity": "03/31/2027"
-    },
-    {
-      "Name": "FFCB",
-      "Ticker": "-",
-      "Identifier": "BBG01ZNPGGD3",
-      "Weight": "0.008521",
-      "Market Value": "98364.42",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0",
-      "Maturity": "03/31/2027"
-    },
-    {
-      "Name": "TREASURY NOTE",
-      "Ticker": "-",
-      "Identifier": "BBG00TFVYW30",
-      "Weight": "0.008504",
-      "Market Value": "98172.34",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0.5",
-      "Maturity": "04/30/2027"
-    },
-    {
-      "Name": "FFCB FLOAT",
-      "Ticker": "-",
-      "Identifier": "BBG01VXRPBB0",
-      "Weight": "0.004316",
-      "Market Value": "49820.22",
-      "Shares Held": "50000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.265",
-      "Maturity": "07/09/2027"
-    },
-    {
-      "Name": "FHLB FLOAT",
-      "Ticker": "-",
-      "Identifier": "BBG01VKY6PR2",
-      "Weight": "0.004315",
-      "Market Value": "49818.68",
-      "Shares Held": "50000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.245",
-      "Maturity": "06/17/2027"
-    },
-    {
-      "Name": "FEDERAL HOME LOAN MORTGAGE CORPORA",
-      "Ticker": "-",
-      "Identifier": "BBG01VYKGKS6",
-      "Weight": "0.004315",
-      "Market Value": "49813.28",
-      "Shares Held": "50000",
-      "Asset Category": "Financials",
-      "Coupon": "4.23",
-      "Maturity": "01/08/2027"
-    },
-    {
-      "Name": "FFCB FLOAT",
-      "Ticker": "-",
-      "Identifier": "BBG01WT1HW41",
-      "Weight": "0.004315",
-      "Market Value": "49813.19",
-      "Shares Held": "50000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.29",
-      "Maturity": "08/25/2027"
-    },
-    {
-      "Name": "US DOLLAR",
-      "Ticker": "USD",
-      "Identifier": "-",
-      "Weight": "0",
-      "Market Value": "0.57",
-      "Shares Held": "0.57",
-      "Asset Category": "-",
-      "Coupon": "-",
-      "Maturity": "-"
     }
   ]
 }

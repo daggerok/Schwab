@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -1235,6 +1235,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "04/01/2034"
+    },
+    {
+      "Name": "SALT LAKE CNTY UTAH",
+      "Ticker": "-",
+      "Identifier": "BBG027541C73",
+      "Weight": "0.026208",
+      "Market Value": "1082263.46",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/01/2033"
     },
     {
       "Name": "PENNSYLVANIA ST TPK COMMN TPK",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "06/15/2042"
-    },
-    {
-      "Name": "MASSACHUSETTS (COMMONWEALTH OF)",
-      "Ticker": "-",
-      "Identifier": "BBG022XF9C89",
-      "Weight": "0.025039",
-      "Market Value": "1034020.24",
-      "Shares Held": "985000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/01/2043"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 29,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "WILDWOOD UTIL DEPENDENT DIST F",
+      "Ticker": "-",
+      "Identifier": "BBG012YNJ194",
+      "Weight": "0.002697",
+      "Market Value": "111355.79",
+      "Shares Held": "115000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2052"
+    },
+    {
+      "Name": "WISCONSIN ST TRANSN REV",
+      "Ticker": "-",
+      "Identifier": "BBG02246RGF4",
+      "Weight": "0.002692",
+      "Market Value": "111176.4",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2037"
+    },
+    {
+      "Name": "UTILITY DEBT SECURITIZATION AU",
+      "Ticker": "-",
+      "Identifier": "BBG01YVZV310",
+      "Weight": "0.002692",
+      "Market Value": "111175.22",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/15/2037"
+    },
     {
       "Name": "OHIO ST WTR DEV AUTH WTR POLLU",
       "Ticker": "-",
@@ -1745,7 +1778,7 @@
     {
       "Name": "NEW YORK N Y CITY MUN WTR FIN",
       "Ticker": "-",
-      "Identifier": "BBG00XG70389",
+      "Identifier": "BBG00ZGHD4C1",
       "Weight": "0.002554",
       "Market Value": "105469.86",
       "Shares Held": "100000",
@@ -1756,7 +1789,7 @@
     {
       "Name": "NEW YORK N Y CITY MUN WTR FIN",
       "Ticker": "-",
-      "Identifier": "BBG00ZGHD4C1",
+      "Identifier": "BBG00XG70389",
       "Weight": "0.002554",
       "Market Value": "105469.86",
       "Shares Held": "100000",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "10/01/2030"
-    },
-    {
-      "Name": "PENNSYLVANIA ST TPK COMMN TPK",
-      "Ticker": "-",
-      "Identifier": "BBG01Q3PLC39",
-      "Weight": "0.002488",
-      "Market Value": "102739.97",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2043"
-    },
-    {
-      "Name": "MASSACHUSETTS ST",
-      "Ticker": "-",
-      "Identifier": "BBG01BQJ5HC8",
-      "Weight": "0.002487",
-      "Market Value": "102708.4",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2044"
-    },
-    {
-      "Name": "SAN JOSE CALIF FING AUTH WASTE",
-      "Ticker": "-",
-      "Identifier": "BBG01BV236K6",
-      "Weight": "0.002486",
-      "Market Value": "102652.23",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2047"
     }
   ]
 }

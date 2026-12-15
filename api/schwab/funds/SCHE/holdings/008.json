@@ -2,7 +2,7 @@
   "ticker": "SCHE",
   "page": 8,
   "pageSize": 250,
-  "totalRows": 2232,
+  "totalRows": 2233,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "REMEGEN A",
+      "Ticker": "-",
+      "Identifier": "BBG016HSTVH7",
+      "Weight": "0.002801",
+      "Market Value": "326377.96",
+      "Shares Held": "23187",
+      "Asset Category": "Health Care"
+    },
     {
       "Name": "SHANGHAI MECHANICAL & ELECTRICAL I",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "194247.47",
       "Shares Held": "193200",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "JIANGSU PACIFIC QUARTZ LTD A",
-      "Ticker": "-",
-      "Identifier": "BBG01BWN6RJ2",
-      "Weight": "0.001666",
-      "Market Value": "194101",
-      "Shares Held": "42600",
-      "Asset Category": "Information Technology"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 31,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NORTHEAST OHIO REGL SWR DIST W 2019",
+      "Ticker": "-",
+      "Identifier": "BBG00Q3CSVK1",
+      "Weight": "0.00219",
+      "Market Value": "90442.2",
+      "Shares Held": "110000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "11/15/2039"
+    },
+    {
+      "Name": "HILLSBOROUGH CNTY FLA CAP IMPT",
+      "Ticker": "-",
+      "Identifier": "BBG01103NCK5",
+      "Weight": "0.002188",
+      "Market Value": "90338.34",
+      "Shares Held": "160000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.25",
+      "Maturity": "08/01/2051"
+    },
+    {
+      "Name": "JEFFERSON GA PUB BLDG AUTH REV",
+      "Ticker": "-",
+      "Identifier": "BBG01T059CK5",
+      "Weight": "0.002185",
+      "Market Value": "90230.37",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.5",
+      "Maturity": "02/01/2055"
+    },
     {
       "Name": "SAN DIEGO CALIF UNI SCH DIST",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "02/01/2036"
-    },
-    {
-      "Name": "COMAL TEX INDPT SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG014GJDWZ8",
-      "Weight": "0.001583",
-      "Market Value": "65357.33",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2.625",
-      "Maturity": "02/01/2047"
-    },
-    {
-      "Name": "DOUGLAS CNTY WASH PUB UTIL DIS",
-      "Ticker": "-",
-      "Identifier": "BBG017Y64HB8",
-      "Weight": "0.001577",
-      "Market Value": "65128.25",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "09/01/2052"
-    },
-    {
-      "Name": "SAN FRANCISCO CALIF CITY & CNT",
-      "Ticker": "-",
-      "Identifier": "BBG00ZXZ91Y9",
-      "Weight": "0.001576",
-      "Market Value": "65077.22",
-      "Shares Held": "60000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/01/2031"
     }
   ]
 }

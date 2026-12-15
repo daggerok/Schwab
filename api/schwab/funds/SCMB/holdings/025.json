@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 25,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "SAN FRANCISCO CALIF MUN TRANSN",
+      "Ticker": "-",
+      "Identifier": "BBG00GSSP5P6",
+      "Weight": "0.004177",
+      "Market Value": "172495.6",
+      "Shares Held": "200000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "03/01/2046"
+    },
+    {
+      "Name": "GEORGIA ST PORTS AUTH REV",
+      "Ticker": "-",
+      "Identifier": "BBG0133BRMW1",
+      "Weight": "0.004177",
+      "Market Value": "172486.89",
+      "Shares Held": "285000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.625",
+      "Maturity": "07/01/2051"
+    },
+    {
+      "Name": "VIRGINIA ST RES AUTH CLEAN WTR",
+      "Ticker": "-",
+      "Identifier": "BBG01VKZF8H8",
+      "Weight": "0.004171",
+      "Market Value": "172248.7",
+      "Shares Held": "165000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2028"
+    },
     {
       "Name": "CALIFORNIA ST",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "09/01/2042"
-    },
-    {
-      "Name": "LOS ANGELES CALIF DEPT ARPTS R",
-      "Ticker": "-",
-      "Identifier": "BBG00RZFDP80",
-      "Weight": "0.00378",
-      "Market Value": "156083.24",
-      "Shares Held": "150000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/15/2039"
-    },
-    {
-      "Name": "TEXAS WTR DEV BRD REV",
-      "Ticker": "-",
-      "Identifier": "BBG01X9ZYYW2",
-      "Weight": "0.003778",
-      "Market Value": "156007.15",
-      "Shares Held": "160000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.5",
-      "Maturity": "10/15/2045"
-    },
-    {
-      "Name": "EL PASO TEX INDPT SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG00N5J0WG4",
-      "Weight": "0.003778",
-      "Market Value": "156005.08",
-      "Shares Held": "170000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "08/15/2043"
     }
   ]
 }

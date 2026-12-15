@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 30,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "PENNSYLVANIA ST TPK COMMN TPK",
+      "Ticker": "-",
+      "Identifier": "BBG01Q3PLC39",
+      "Weight": "0.002488",
+      "Market Value": "102739.97",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2043"
+    },
+    {
+      "Name": "MASSACHUSETTS ST",
+      "Ticker": "-",
+      "Identifier": "BBG01BQJ5HC8",
+      "Weight": "0.002487",
+      "Market Value": "102708.4",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/01/2044"
+    },
+    {
+      "Name": "SAN JOSE CALIF FING AUTH WASTE",
+      "Ticker": "-",
+      "Identifier": "BBG01BV236K6",
+      "Weight": "0.002486",
+      "Market Value": "102652.23",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/01/2047"
+    },
     {
       "Name": "MARYLAND ST",
       "Ticker": "-",
@@ -1734,7 +1767,7 @@
     {
       "Name": "MASSACHUSETTS ST",
       "Ticker": "-",
-      "Identifier": "BBG00BH8MX84",
+      "Identifier": "BBG00DLV3FP5",
       "Weight": "0.002361",
       "Market Value": "97490.35",
       "Shares Held": "100000",
@@ -1745,7 +1778,7 @@
     {
       "Name": "MASSACHUSETTS ST",
       "Ticker": "-",
-      "Identifier": "BBG00DLV3FP5",
+      "Identifier": "BBG00BH8MX84",
       "Weight": "0.002361",
       "Market Value": "97490.35",
       "Shares Held": "100000",
@@ -2537,7 +2570,7 @@
     {
       "Name": "UNIVERSITY CALIF REVS",
       "Ticker": "-",
-      "Identifier": "BBG01NWPS3S0",
+      "Identifier": "BBG01NWPWMW8",
       "Weight": "0.002219",
       "Market Value": "91655.05",
       "Shares Held": "85000",
@@ -2548,7 +2581,7 @@
     {
       "Name": "UNIVERSITY CALIF REVS",
       "Ticker": "-",
-      "Identifier": "BBG01NWPWMW8",
+      "Identifier": "BBG01NWPS3S0",
       "Weight": "0.002219",
       "Market Value": "91655.05",
       "Shares Held": "85000",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "02/01/2052"
-    },
-    {
-      "Name": "NORTHEAST OHIO REGL SWR DIST W 2019",
-      "Ticker": "-",
-      "Identifier": "BBG00Q3CSVK1",
-      "Weight": "0.00219",
-      "Market Value": "90442.2",
-      "Shares Held": "110000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "11/15/2039"
-    },
-    {
-      "Name": "HILLSBOROUGH CNTY FLA CAP IMPT",
-      "Ticker": "-",
-      "Identifier": "BBG01103NCK5",
-      "Weight": "0.002188",
-      "Market Value": "90338.34",
-      "Shares Held": "160000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2.25",
-      "Maturity": "08/01/2051"
-    },
-    {
-      "Name": "JEFFERSON GA PUB BLDG AUTH REV",
-      "Ticker": "-",
-      "Identifier": "BBG01T059CK5",
-      "Weight": "0.002185",
-      "Market Value": "90230.37",
-      "Shares Held": "100000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.5",
-      "Maturity": "02/01/2055"
     }
   ]
 }

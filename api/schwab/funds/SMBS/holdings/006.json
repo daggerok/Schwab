@@ -2,7 +2,7 @@
   "ticker": "SMBS",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 4387,
+  "totalRows": 4388,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FNMA 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG00Z6F18K1",
+      "Weight": "0.024744",
+      "Market Value": "1627525.05",
+      "Shares Held": "2056715.96",
+      "Asset Category": "Financials",
+      "Coupon": "2",
+      "Maturity": "02/01/2051"
+    },
     {
       "Name": "FNMA 30YR UMBS",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "1.5",
       "Maturity": "11/01/2041"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS MIRROR",
-      "Ticker": "-",
-      "Identifier": "BBG00NRF8560",
-      "Weight": "0.020177",
-      "Market Value": "1327133.57",
-      "Shares Held": "1340625.97",
-      "Asset Category": "Financials",
-      "Coupon": "5",
-      "Maturity": "03/01/2049"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SMBS",
   "page": 16,
   "pageSize": 250,
-  "totalRows": 4387,
+  "totalRows": 4388,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FNMA 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG002291P51",
+      "Weight": "0.00143",
+      "Market Value": "94075.55",
+      "Shares Held": "95911.47",
+      "Asset Category": "Financials",
+      "Coupon": "4.5",
+      "Maturity": "08/01/2041"
+    },
     {
       "Name": "FNMA 30YR",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "3.5",
       "Maturity": "06/01/2052"
-    },
-    {
-      "Name": "FNMA 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG00XZXJWK3",
-      "Weight": "0.001008",
-      "Market Value": "66279.03",
-      "Shares Held": "76798.46",
-      "Asset Category": "Financials",
-      "Coupon": "3",
-      "Maturity": "06/01/2050"
     }
   ]
 }

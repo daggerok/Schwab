@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 21,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CENTRAL FLA EXPWY AUTH SR LIEN",
+      "Ticker": "-",
+      "Identifier": "BBG00ZXPYFS9",
+      "Weight": "0.005851",
+      "Market Value": "241620.16",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "07/01/2037"
+    },
+    {
+      "Name": "INDIANAPOLIS IND LOC PUB IMPT BD B",
+      "Ticker": "-",
+      "Identifier": "BBG00124PS07",
+      "Weight": "0.005851",
+      "Market Value": "241608.46",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "0",
+      "Maturity": "02/01/2028"
+    },
+    {
+      "Name": "HUMBLE TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG01LD4GCN0",
+      "Weight": "0.005847",
+      "Market Value": "241472.78",
+      "Shares Held": "295000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "02/15/2054"
+    },
     {
       "Name": "NEW JERSEY ST EDL FACS AUTH RE",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "11/01/2035"
-    },
-    {
-      "Name": "NEW YORK CITY MUNICIPAL WATER FINA",
-      "Ticker": "-",
-      "Identifier": "BBG01ZRHR7Q1",
-      "Weight": "0.005357",
-      "Market Value": "221232.35",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.5",
-      "Maturity": "06/15/2051"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG00LDN85K6",
-      "Weight": "0.005356",
-      "Market Value": "221197.89",
-      "Shares Held": "215000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/15/2034"
-    },
-    {
-      "Name": "LONG IS PWR AUTH N Y ELEC SYS",
-      "Ticker": "-",
-      "Identifier": "BBG01P1Z97J9",
-      "Weight": "0.005353",
-      "Market Value": "221064.53",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "09/01/2036"
     }
   ]
 }

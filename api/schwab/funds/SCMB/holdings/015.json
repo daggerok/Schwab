@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 15,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK N Y",
+      "Ticker": "-",
+      "Identifier": "BBG00HNGFZY0",
+      "Weight": "0.009307",
+      "Market Value": "384330.21",
+      "Shares Held": "415000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "10/01/2034"
+    },
+    {
+      "Name": "DESERT SANDS CALIF UNI SCH DIS",
+      "Ticker": "-",
+      "Identifier": "BBG01SSQHLJ4",
+      "Weight": "0.009306",
+      "Market Value": "384312.63",
+      "Shares Held": "445000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "08/01/2050"
+    },
+    {
+      "Name": "GEORGIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG00L4QQ2Q0",
+      "Weight": "0.009306",
+      "Market Value": "384278.16",
+      "Shares Held": "370000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2028"
+    },
     {
       "Name": "ARIZONA ST TRANSN BRD HWY REV",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "02/01/2044"
-    },
-    {
-      "Name": "NEW YORK ST URBAN DEV CORP REV",
-      "Ticker": "-",
-      "Identifier": "BBG00YGKSSH3",
-      "Weight": "0.008348",
-      "Market Value": "344736.04",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "03/15/2047"
-    },
-    {
-      "Name": "MICHIGAN (STATE OF)",
-      "Ticker": "-",
-      "Identifier": "BBG024G2YNK7",
-      "Weight": "0.008343",
-      "Market Value": "344523.81",
-      "Shares Held": "305000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/15/2036"
-    },
-    {
-      "Name": "JUDSON TEX INDPT SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG01KYN5W00",
-      "Weight": "0.008341",
-      "Market Value": "344428.65",
-      "Shares Held": "350000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "02/01/2053"
     }
   ]
 }

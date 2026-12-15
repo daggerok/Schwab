@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 8,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "BAY AREA CA TOLL AUTH TOLL BRIDGE",
+      "Ticker": "-",
+      "Identifier": "BBG00FVVD0M4",
+      "Weight": "0.017687",
+      "Market Value": "730394.54",
+      "Shares Held": "720000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "04/01/2056"
+    },
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG01L8G4G53",
+      "Weight": "0.017663",
+      "Market Value": "729408.04",
+      "Shares Held": "720000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/01/2045"
+    },
+    {
+      "Name": "CALIFORNIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG01M681MH8",
+      "Weight": "0.017641",
+      "Market Value": "728515.81",
+      "Shares Held": "700000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "09/01/2034"
+    },
     {
       "Name": "CALIFORNIA ST UNIV REV",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "01/01/2037"
-    },
-    {
-      "Name": "ONTARIO CALIF PUB FING AUTH",
-      "Ticker": "-",
-      "Identifier": "BBG022WN43N1",
-      "Weight": "0.015727",
-      "Market Value": "649474.76",
-      "Shares Held": "650000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/01/2056"
-    },
-    {
-      "Name": "VIRGINIA COLLEGE BLDG AUTH VA",
-      "Ticker": "-",
-      "Identifier": "BBG0179F24P2",
-      "Weight": "0.015714",
-      "Market Value": "648925.05",
-      "Shares Held": "620000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "02/01/2029"
-    },
-    {
-      "Name": "PENNSYLVANIA ST TPK COMMN TPK",
-      "Ticker": "-",
-      "Identifier": "BBG008KSHX43",
-      "Weight": "0.015714",
-      "Market Value": "648901.19",
-      "Shares Held": "725000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "12/01/2041"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 26,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "LOS ANGELES CALIF DEPT ARPTS R",
+      "Ticker": "-",
+      "Identifier": "BBG00RZFDP80",
+      "Weight": "0.00378",
+      "Market Value": "156083.24",
+      "Shares Held": "150000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/15/2039"
+    },
+    {
+      "Name": "TEXAS WTR DEV BRD REV",
+      "Ticker": "-",
+      "Identifier": "BBG01X9ZYYW2",
+      "Weight": "0.003778",
+      "Market Value": "156007.15",
+      "Shares Held": "160000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.5",
+      "Maturity": "10/15/2045"
+    },
+    {
+      "Name": "EL PASO TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG00N5J0WG4",
+      "Weight": "0.003778",
+      "Market Value": "156005.08",
+      "Shares Held": "170000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "08/15/2043"
+    },
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
@@ -744,7 +777,7 @@
     {
       "Name": "CONNECTICUT ST SPL TAX OBLIG R",
       "Ticker": "-",
-      "Identifier": "BBG01JNF3K46",
+      "Identifier": "BBG01YRFR9L9",
       "Weight": "0.0037",
       "Market Value": "152804.87",
       "Shares Held": "150000",
@@ -755,7 +788,7 @@
     {
       "Name": "CONNECTICUT ST SPL TAX OBLIG R",
       "Ticker": "-",
-      "Identifier": "BBG01YRFR9L9",
+      "Identifier": "BBG01JNF3K46",
       "Weight": "0.0037",
       "Market Value": "152804.87",
       "Shares Held": "150000",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "07/15/2037"
-    },
-    {
-      "Name": "NEW YORK N Y",
-      "Ticker": "-",
-      "Identifier": "BBG00ZFBJXR9",
-      "Weight": "0.003427",
-      "Market Value": "141519.65",
-      "Shares Held": "135000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/01/2036"
-    },
-    {
-      "Name": "MONTGOMERY CNTY MD",
-      "Ticker": "-",
-      "Identifier": "BBG01PXNS8L5",
-      "Weight": "0.003426",
-      "Market Value": "141459.29",
-      "Shares Held": "130000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2031"
-    },
-    {
-      "Name": "LOWER COLO RIV AUTH TEX TRANSM",
-      "Ticker": "-",
-      "Identifier": "BBG00XML0T39",
-      "Weight": "0.00342",
-      "Market Value": "141243.52",
-      "Shares Held": "140000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/15/2045"
     }
   ]
 }

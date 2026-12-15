@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "MASSACHUSETTS (COMMONWEALTH OF)",
+      "Ticker": "-",
+      "Identifier": "BBG022XF9C89",
+      "Weight": "0.025039",
+      "Market Value": "1034020.24",
+      "Shares Held": "985000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/01/2043"
+    },
     {
       "Name": "ALLEGHENY CNTY PA SAN AUTH",
       "Ticker": "-",
@@ -157,6 +168,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "02/15/2028"
+    },
+    {
+      "Name": "SALT LAKE CNTY UTAH",
+      "Ticker": "-",
+      "Identifier": "BBG027541CY3",
+      "Weight": "0.024932",
+      "Market Value": "1029598.05",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.5",
+      "Maturity": "02/01/2056"
     },
     {
       "Name": "ARAPAHOE CNTY COLO SCH DIST NO",
@@ -612,7 +634,7 @@
     {
       "Name": "NEW YORK N Y",
       "Ticker": "-",
-      "Identifier": "BBG01P7FLTZ7",
+      "Identifier": "BBG0194FYXF5",
       "Weight": "0.024729",
       "Market Value": "1021213.76",
       "Shares Held": "1000000",
@@ -623,7 +645,7 @@
     {
       "Name": "NEW YORK N Y",
       "Ticker": "-",
-      "Identifier": "BBG0194FYXF5",
+      "Identifier": "BBG01P7FLTZ7",
       "Weight": "0.024729",
       "Market Value": "1021213.76",
       "Shares Held": "1000000",
@@ -2742,28 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "07/01/2041"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG01LWTK3F8",
-      "Weight": "0.022768",
-      "Market Value": "940212.08",
-      "Shares Held": "1115000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "03/15/2047"
-    },
-    {
-      "Name": "NEW YORK N Y CITY MUN WTR FIN",
-      "Ticker": "-",
-      "Identifier": "BBG00PKG30N7",
-      "Weight": "0.022756",
-      "Market Value": "939705.29",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "06/15/2040"
     }
   ]
 }

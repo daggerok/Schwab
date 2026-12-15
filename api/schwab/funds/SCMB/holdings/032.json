@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 32,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "COMAL TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG014GJDWZ8",
+      "Weight": "0.001583",
+      "Market Value": "65357.33",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.625",
+      "Maturity": "02/01/2047"
+    },
+    {
+      "Name": "DOUGLAS CNTY WASH PUB UTIL DIS",
+      "Ticker": "-",
+      "Identifier": "BBG017Y64HB8",
+      "Weight": "0.001577",
+      "Market Value": "65128.25",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "09/01/2052"
+    },
+    {
+      "Name": "SAN FRANCISCO CALIF CITY & CNT",
+      "Ticker": "-",
+      "Identifier": "BBG00ZXZ91Y9",
+      "Weight": "0.001576",
+      "Market Value": "65077.22",
+      "Shares Held": "60000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/01/2031"
+    },
     {
       "Name": "AMERICAN MUN PWR OHIO INC REV",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "03/01/2034"
-    },
-    {
-      "Name": "KING CNTY WASH SCH DIST NO 403",
-      "Ticker": "-",
-      "Identifier": "BBG01FDS9RY3",
-      "Weight": "0.000999",
-      "Market Value": "41264.25",
-      "Shares Held": "45000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "12/01/2040"
-    },
-    {
-      "Name": "NEW YORK N Y",
-      "Ticker": "-",
-      "Identifier": "BBG01HR07539",
-      "Weight": "0.000996",
-      "Market Value": "41133.69",
-      "Shares Held": "40000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/01/2042"
-    },
-    {
-      "Name": "NORTH TEX TWY AUTH REV",
-      "Ticker": "-",
-      "Identifier": "BBG0266P9WN7",
-      "Weight": "0.000995",
-      "Market Value": "41077.24",
-      "Shares Held": "40000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "01/01/2043"
     }
   ]
 }

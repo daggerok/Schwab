@@ -40,7 +40,7 @@
   "marketPrice": {
     "display": "$100.65",
     "value": 100.65,
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
@@ -59,7 +59,7 @@
     "sharesOutstanding": 11470000,
     "portfolioTurnover": null,
     "publishedTotalHoldings": null,
-    "bidAskMidpoint": 100.63
+    "bidAskMidpoint": 100.64
   },
   "yields": {
     "dividendYield": 3.36,
@@ -231,10 +231,11 @@
   },
   "holdings": {
     "pages": [
-      "holdings/001.json"
+      "holdings/001.json",
+      "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 236,
+    "totalRows": 259,
     "asOfDate": "2026-12-14",
     "asOf": "Dec 14 2026",
     "source": "schwabassetmanagement.com full holdings CSV export (SGVT_FundHoldings_2026-12-14.CSV, via read-only rendering proxy)",
@@ -245,8 +246,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 379,
-    "asOf": "Dec 14 2026",
+    "totalRows": 380,
+    "asOf": "Dec 15 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

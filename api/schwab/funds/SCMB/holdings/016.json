@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 16,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK ST URBAN DEV CORP REV",
+      "Ticker": "-",
+      "Identifier": "BBG00YGKSSH3",
+      "Weight": "0.008348",
+      "Market Value": "344736.04",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "03/15/2047"
+    },
+    {
+      "Name": "MICHIGAN (STATE OF)",
+      "Ticker": "-",
+      "Identifier": "BBG024G2YNK7",
+      "Weight": "0.008343",
+      "Market Value": "344523.81",
+      "Shares Held": "305000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/15/2036"
+    },
+    {
+      "Name": "JUDSON TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG01KYN5W00",
+      "Weight": "0.008341",
+      "Market Value": "344428.65",
+      "Shares Held": "350000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/01/2053"
+    },
     {
       "Name": "CALIFORNIA ST",
       "Ticker": "-",
@@ -1503,7 +1536,7 @@
     {
       "Name": "CALIFORNIA ST",
       "Ticker": "-",
-      "Identifier": "BBG00HLD2089",
+      "Identifier": "BBG00QRXP324",
       "Weight": "0.007964",
       "Market Value": "328873.38",
       "Shares Held": "320000",
@@ -1514,7 +1547,7 @@
     {
       "Name": "CALIFORNIA ST",
       "Ticker": "-",
-      "Identifier": "BBG00QRXP324",
+      "Identifier": "BBG00HLD2089",
       "Weight": "0.007964",
       "Market Value": "328873.38",
       "Shares Held": "320000",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "07/01/2034"
-    },
-    {
-      "Name": "NORTHERN CALIF SANTN AGYS FING",
-      "Ticker": "-",
-      "Identifier": "BBG01N52P484",
-      "Weight": "0.007657",
-      "Market Value": "316181.9",
-      "Shares Held": "280000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2035"
-    },
-    {
-      "Name": "INTERMOUNTAIN PWR AGY UTAH PWR",
-      "Ticker": "-",
-      "Identifier": "BBG01HDMJ8J0",
-      "Weight": "0.007653",
-      "Market Value": "316015.63",
-      "Shares Held": "300000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2038"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG01PK1GG50",
-      "Weight": "0.007652",
-      "Market Value": "316008.67",
-      "Shares Held": "310000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/01/2044"
     }
   ]
 }

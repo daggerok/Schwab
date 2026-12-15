@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 14,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "EAST MONTGOMERY CNTY IMPT DIST",
+      "Ticker": "-",
+      "Identifier": "BBG01QXLLKH2",
+      "Weight": "0.010159",
+      "Market Value": "419521.2",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.25",
+      "Maturity": "08/15/2054"
+    },
+    {
+      "Name": "PENNSYLVANIA ST TPK COMMN TPK",
+      "Ticker": "-",
+      "Identifier": "BBG01SH2QK01",
+      "Weight": "0.010152",
+      "Market Value": "419252.84",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.125",
+      "Maturity": "12/01/2050"
+    },
+    {
+      "Name": "ILLINOIS ST SALES TAX REV",
+      "Ticker": "-",
+      "Identifier": "BBG01KXPVHL7",
+      "Weight": "0.010144",
+      "Market Value": "418903.22",
+      "Shares Held": "400000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2037"
+    },
     {
       "Name": "NEW YORK ST URBAN DEV CORP REV",
       "Ticker": "-",
@@ -1635,17 +1668,6 @@
     {
       "Name": "NORTH TEX TWY AUTH REV",
       "Ticker": "-",
-      "Identifier": "BBG0266PCNF2",
-      "Weight": "0.009649",
-      "Market Value": "398441.85",
-      "Shares Held": "395000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "01/01/2032"
-    },
-    {
-      "Name": "NORTH TEX TWY AUTH REV",
-      "Ticker": "-",
       "Identifier": "BBG0266PCCK0",
       "Weight": "0.009649",
       "Market Value": "398441.85",
@@ -1653,6 +1675,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "01/01/2034"
+    },
+    {
+      "Name": "NORTH TEX TWY AUTH REV",
+      "Ticker": "-",
+      "Identifier": "BBG0266PCNF2",
+      "Weight": "0.009649",
+      "Market Value": "398441.85",
+      "Shares Held": "395000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/01/2032"
     },
     {
       "Name": "DISTRICT COLUMBIA INCOME TAX R",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "01/01/2048"
-    },
-    {
-      "Name": "NEW YORK N Y",
-      "Ticker": "-",
-      "Identifier": "BBG00HNGFZY0",
-      "Weight": "0.009307",
-      "Market Value": "384330.21",
-      "Shares Held": "415000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "10/01/2034"
-    },
-    {
-      "Name": "DESERT SANDS CALIF UNI SCH DIS",
-      "Ticker": "-",
-      "Identifier": "BBG01SSQHLJ4",
-      "Weight": "0.009306",
-      "Market Value": "384312.63",
-      "Shares Held": "445000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "08/01/2050"
-    },
-    {
-      "Name": "GEORGIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG00L4QQ2Q0",
-      "Weight": "0.009306",
-      "Market Value": "384278.16",
-      "Shares Held": "370000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2028"
     }
   ]
 }

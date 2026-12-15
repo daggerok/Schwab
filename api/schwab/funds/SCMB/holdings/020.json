@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 20,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "SAN FRANCISCO CALIF CITY & CNT",
+      "Ticker": "-",
+      "Identifier": "BBG01MQCDZD9",
+      "Weight": "0.00617",
+      "Market Value": "254787.27",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2027"
+    },
+    {
+      "Name": "NORTH CAROLINA TPK AUTH TRIANG",
+      "Ticker": "-",
+      "Identifier": "BBG00QYLYKX0",
+      "Weight": "0.00617",
+      "Market Value": "254781.28",
+      "Shares Held": "320000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "01/01/2055"
+    },
+    {
+      "Name": "MASSACHUSETTS ST",
+      "Ticker": "-",
+      "Identifier": "BBG00GXGF960",
+      "Weight": "0.006168",
+      "Market Value": "254730.46",
+      "Shares Held": "295000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.25",
+      "Maturity": "02/01/2039"
+    },
     {
       "Name": "DISTRICT COLUMBIA INCOME TAX R",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "12/01/2055"
-    },
-    {
-      "Name": "CENTRAL FLA EXPWY AUTH SR LIEN",
-      "Ticker": "-",
-      "Identifier": "BBG00ZXPYFS9",
-      "Weight": "0.005851",
-      "Market Value": "241620.16",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "07/01/2037"
-    },
-    {
-      "Name": "INDIANAPOLIS IND LOC PUB IMPT BD B",
-      "Ticker": "-",
-      "Identifier": "BBG00124PS07",
-      "Weight": "0.005851",
-      "Market Value": "241608.46",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0",
-      "Maturity": "02/01/2028"
-    },
-    {
-      "Name": "HUMBLE TEX INDPT SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG01LD4GCN0",
-      "Weight": "0.005847",
-      "Market Value": "241472.78",
-      "Shares Held": "295000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/15/2054"
     }
   ]
 }

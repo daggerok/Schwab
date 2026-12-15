@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 24,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ILLINOIS ST",
+      "Ticker": "-",
+      "Identifier": "BBG00QQ8CM04",
+      "Weight": "0.004611",
+      "Market Value": "190410.23",
+      "Shares Held": "200000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "11/01/2036"
+    },
+    {
+      "Name": "LOS ANGELES CALIF DEPT WTR & P",
+      "Ticker": "-",
+      "Identifier": "BBG01QVW9ZZ1",
+      "Weight": "0.004609",
+      "Market Value": "190333.57",
+      "Shares Held": "200000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2054"
+    },
+    {
+      "Name": "NEW YORK ST ENVIRONMENTAL FACS",
+      "Ticker": "-",
+      "Identifier": "BBG01VXTX4M1",
+      "Weight": "0.004608",
+      "Market Value": "190279.93",
+      "Shares Held": "190000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2055"
+    },
     {
       "Name": "LOS ANGELES CALIF DEPT ARPTS R",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "12/01/2051"
-    },
-    {
-      "Name": "SAN FRANCISCO CALIF MUN TRANSN",
-      "Ticker": "-",
-      "Identifier": "BBG00GSSP5P6",
-      "Weight": "0.004177",
-      "Market Value": "172495.6",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "03/01/2046"
-    },
-    {
-      "Name": "GEORGIA ST PORTS AUTH REV",
-      "Ticker": "-",
-      "Identifier": "BBG0133BRMW1",
-      "Weight": "0.004177",
-      "Market Value": "172486.89",
-      "Shares Held": "285000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2.625",
-      "Maturity": "07/01/2051"
-    },
-    {
-      "Name": "VIRGINIA ST RES AUTH CLEAN WTR",
-      "Ticker": "-",
-      "Identifier": "BBG01VKZF8H8",
-      "Weight": "0.004171",
-      "Market Value": "172248.7",
-      "Shares Held": "165000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/01/2028"
     }
   ]
 }

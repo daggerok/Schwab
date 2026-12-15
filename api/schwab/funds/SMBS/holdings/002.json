@@ -2,7 +2,7 @@
   "ticker": "SMBS",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 4387,
+  "totalRows": 4388,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG01Y5W2G28",
+      "Weight": "0.082033",
+      "Market Value": "5395562.99",
+      "Shares Held": "5794752.48",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.5",
+      "Maturity": "02/20/2056"
+    },
     {
       "Name": "GNMA2 30YR",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "2.5",
       "Maturity": "11/01/2051"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG01L75X8V5",
-      "Weight": "0.054931",
-      "Market Value": "3612971.22",
-      "Shares Held": "3612264.01",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.5",
-      "Maturity": "05/20/2054"
     }
   ]
 }

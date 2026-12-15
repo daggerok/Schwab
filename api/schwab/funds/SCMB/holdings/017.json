@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 17,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NORTHERN CALIF SANTN AGYS FING",
+      "Ticker": "-",
+      "Identifier": "BBG01N52P484",
+      "Weight": "0.007657",
+      "Market Value": "316181.9",
+      "Shares Held": "280000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2035"
+    },
+    {
+      "Name": "INTERMOUNTAIN PWR AGY UTAH PWR",
+      "Ticker": "-",
+      "Identifier": "BBG01HDMJ8J0",
+      "Weight": "0.007653",
+      "Market Value": "316015.63",
+      "Shares Held": "300000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2038"
+    },
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG01PK1GG50",
+      "Weight": "0.007652",
+      "Market Value": "316008.67",
+      "Shares Held": "310000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/01/2044"
+    },
     {
       "Name": "REGIONAL TRANSN DIST COLO SALE",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "11/15/2035"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG01602V7P3",
-      "Weight": "0.006972",
-      "Market Value": "287909.13",
-      "Shares Held": "270000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2036"
-    },
-    {
-      "Name": "BATTERY PK CITY AUTH N Y REV",
-      "Ticker": "-",
-      "Identifier": "BBG01H8X0SR9",
-      "Weight": "0.006971",
-      "Market Value": "287879.26",
-      "Shares Held": "280000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2027"
-    },
-    {
-      "Name": "UNIVERSITY COLO ENTERPRISE SYS",
-      "Ticker": "-",
-      "Identifier": "BBG01RG0LPN7",
-      "Weight": "0.006968",
-      "Market Value": "287747.49",
-      "Shares Held": "260000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/01/2036"
     }
   ]
 }

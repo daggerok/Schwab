@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,28 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CALIFORNIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG024S97Y43",
+      "Weight": "0.019609",
+      "Market Value": "809760.31",
+      "Shares Held": "725000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "08/01/2034"
+    },
+    {
+      "Name": "GREAT LAKES WTR AUTH MICH SEW",
+      "Ticker": "-",
+      "Identifier": "BBG01VLBLTZ7",
+      "Weight": "0.0196",
+      "Market Value": "809406.56",
+      "Shares Held": "740000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2034"
+    },
     {
       "Name": "METROPOLITAN TRANSN AUTH N Y R",
       "Ticker": "-",
@@ -388,6 +410,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "05/01/2038"
+    },
+    {
+      "Name": "MARICOPA CNTY ARIZ SCH DIST NO",
+      "Ticker": "-",
+      "Identifier": "BBG0275401P8",
+      "Weight": "0.019341",
+      "Market Value": "798712.42",
+      "Shares Held": "750000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2030"
     },
     {
       "Name": "CONNECTICUT ST",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "03/15/2045"
-    },
-    {
-      "Name": "BAY AREA CA TOLL AUTH TOLL BRIDGE",
-      "Ticker": "-",
-      "Identifier": "BBG00FVVD0M4",
-      "Weight": "0.017687",
-      "Market Value": "730394.54",
-      "Shares Held": "720000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "04/01/2056"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG01L8G4G53",
-      "Weight": "0.017663",
-      "Market Value": "729408.04",
-      "Shares Held": "720000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "02/01/2045"
-    },
-    {
-      "Name": "CALIFORNIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG01M681MH8",
-      "Weight": "0.017641",
-      "Market Value": "728515.81",
-      "Shares Held": "700000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "09/01/2034"
     }
   ]
 }

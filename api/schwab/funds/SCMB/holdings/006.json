@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 8365,
+  "totalRows": 8368,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,28 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK ST DORM AUTH ST PERS",
+      "Ticker": "-",
+      "Identifier": "BBG01LWTK3F8",
+      "Weight": "0.022768",
+      "Market Value": "940212.08",
+      "Shares Held": "1115000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "03/15/2047"
+    },
+    {
+      "Name": "NEW YORK N Y CITY MUN WTR FIN",
+      "Ticker": "-",
+      "Identifier": "BBG00PKG30N7",
+      "Weight": "0.022756",
+      "Market Value": "939705.29",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "06/15/2040"
+    },
     {
       "Name": "PERALTA CALIF CMNTY COLLEGE DI",
       "Ticker": "-",
@@ -2742,28 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "06/15/2047"
-    },
-    {
-      "Name": "CALIFORNIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG024S97Y43",
-      "Weight": "0.019609",
-      "Market Value": "809760.31",
-      "Shares Held": "725000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/01/2034"
-    },
-    {
-      "Name": "GREAT LAKES WTR AUTH MICH SEW",
-      "Ticker": "-",
-      "Identifier": "BBG01VLBLTZ7",
-      "Weight": "0.0196",
-      "Market Value": "809406.56",
-      "Shares Held": "740000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2034"
     }
   ]
 }
