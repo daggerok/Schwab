@@ -2,7 +2,7 @@
   "ticker": "SCUS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 587,
+  "totalRows": 589,
   "headers": [
     "Date",
     "Close",
@@ -3531,6 +3531,18 @@
       "Close": "25.040000915527344",
       "Adj Close": "25.04",
       "Volume": "72700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "25.049999237060547",
+      "Adj Close": "25.05",
+      "Volume": "161800"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "25.046899795532227",
+      "Adj Close": "25.05",
+      "Volume": "21958"
     }
   ]
 }

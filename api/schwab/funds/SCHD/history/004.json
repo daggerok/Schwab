@@ -2,7 +2,7 @@
   "ticker": "SCHD",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3809,
+  "totalRows": 3811,
   "headers": [
     "Date",
     "Close",
@@ -4863,6 +4863,18 @@
       "Close": "33.630001068115234",
       "Adj Close": "33.63",
       "Volume": "41568300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "33.040000915527344",
+      "Adj Close": "33.04",
+      "Volume": "36655900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "32.845001220703125",
+      "Adj Close": "32.85",
+      "Volume": "5253940"
     }
   ]
 }
