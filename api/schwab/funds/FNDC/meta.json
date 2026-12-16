@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/fndc",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/fndc",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDC/FNDC_FundHoldings_2026-12-14.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDC/FNDC_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDC/FNDC_NAV_History.CSV",
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$46.32",
-    "value": 46.32,
-    "asOfDate": "Dec 14 2026"
+    "display": "$45.93",
+    "value": 45.93,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
     "display": "$45.61",
@@ -46,13 +46,13 @@
   "premiumDiscount": {
     "display": "-0.75%",
     "value": -0.75,
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$2.92 B",
-    "value": 2922610789.11,
-    "asOfDate": "Dec 14 2026",
+    "display": "$2.90 B",
+    "value": 2898402363.48,
+    "asOfDate": "Dec 15 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
@@ -67,9 +67,9 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "Distribution Yield (TTM) published on the official product page as of Nov 30 2026",
     "distributionRate": 3.78,
-    "secYield": 2.35,
-    "secYieldText": "2.35%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 11 2026"
+    "secYield": 2.34,
+    "secYieldText": "2.34%",
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 14 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -80,8 +80,8 @@
       "mo1Text": "-3.09%",
       "mo3": -7.35,
       "mo3Text": "-7.35%",
-      "qtd": -6.2,
-      "qtdText": "-6.20%",
+      "qtd": -5.46,
+      "qtdText": "-5.46%",
       "ytd": 7.1,
       "ytdText": "7.10%",
       "yr1": 9.44,
@@ -263,8 +263,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3354,
-    "asOf": "Dec 15 2026",
+    "totalRows": 3353,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

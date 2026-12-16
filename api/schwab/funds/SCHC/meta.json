@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schc",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schc",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_FundHoldings_2026-12-14.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_NAV_History.CSV",
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$44.81",
-    "value": 44.81,
-    "asOfDate": "Dec 14 2026"
+    "display": "$44.59",
+    "value": 44.59,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
     "display": "$44.31",
@@ -46,13 +46,13 @@
   "premiumDiscount": {
     "display": "-0.57%",
     "value": -0.57,
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$5.26 B",
-    "value": 5260181727.2,
-    "asOfDate": "Dec 14 2026",
+    "display": "$5.24 B",
+    "value": 5235103157,
+    "asOfDate": "Dec 15 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
@@ -69,7 +69,7 @@
     "distributionRate": 3.63,
     "secYield": 2.63,
     "secYieldText": "2.63%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 11 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 14 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -80,8 +80,8 @@
       "mo1Text": "-3.42%",
       "mo3": -9.82,
       "mo3Text": "-9.82%",
-      "qtd": -8.63,
-      "qtdText": "-8.63%",
+      "qtd": -8.14,
+      "qtdText": "-8.14%",
       "ytd": 1.78,
       "ytdText": "1.78%",
       "yr1": 4.24,
@@ -259,8 +259,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4256,
-    "asOf": "Dec 15 2026",
+    "totalRows": 4255,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

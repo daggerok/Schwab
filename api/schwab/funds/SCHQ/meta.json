@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schq",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schq",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHQ/SCHQ_FundHoldings_2026-12-14.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHQ/SCHQ_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHQ/SCHQ_NAV_History.CSV",
@@ -35,7 +35,7 @@
   "nav": {
     "display": "$29.96",
     "value": 29.96,
-    "asOfDate": "Dec 14 2026"
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
     "display": "$29.95",
@@ -46,13 +46,13 @@
   "premiumDiscount": {
     "display": "0.01%",
     "value": 0.01,
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
     "display": "$1.01 B",
-    "value": 1006506944.18,
-    "asOfDate": "Dec 14 2026",
+    "value": 1006684873.1,
+    "asOfDate": "Dec 15 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
@@ -67,9 +67,9 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "Distribution Yield (TTM) published on the official product page as of Nov 30 2026",
     "distributionRate": 4.96,
-    "secYield": 5.34,
-    "secYieldText": "5.34%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 11 2026"
+    "secYield": 5.3,
+    "secYieldText": "5.30%",
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 14 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -80,8 +80,8 @@
       "mo1Text": "0.01%",
       "mo3": -0.06,
       "mo3Text": "-0.06%",
-      "qtd": 6.56,
-      "qtdText": "6.56%",
+      "qtd": 6.59,
+      "qtdText": "6.59%",
       "ytd": -2.48,
       "ytdText": "-2.48%",
       "yr1": -4.54,
@@ -519,8 +519,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1804,
-    "asOf": "Dec 15 2026",
+    "totalRows": 1803,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
