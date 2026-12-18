@@ -2,7 +2,7 @@
   "ticker": "SCHX",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 750,
+  "totalRows": 751,
   "headers": [
     "Name",
     "Ticker",
@@ -345,6 +345,15 @@
       "Market Value": "39327603.15",
       "Shares Held": "540341",
       "Asset Category": "Utilities"
+    },
+    {
+      "Name": "SYSCO HOLDINGS CORP",
+      "Ticker": "2688486D",
+      "Identifier": "BBG027GCL5D9",
+      "Weight": "0.054919",
+      "Market Value": "39225749.56",
+      "Shares Held": "516841",
+      "Asset Category": "-"
     },
     {
       "Name": "OCCIDENTAL PETROLEUM",
@@ -2253,15 +2262,6 @@
       "Market Value": "16672701.1",
       "Shares Held": "51552",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "WESCO INTERNATIONAL",
-      "Ticker": "WCC",
-      "Identifier": "BBG000D0FQ55",
-      "Weight": "0.023237",
-      "Market Value": "16596980.19",
-      "Shares Held": "52694",
-      "Asset Category": "Industrials"
     }
   ]
 }

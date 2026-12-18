@@ -2,7 +2,7 @@
   "ticker": "SCHK",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 995,
+  "totalRows": 996,
   "headers": [
     "Name",
     "Ticker",
@@ -309,6 +309,15 @@
       "Market Value": "2977774.55",
       "Shares Held": "40913",
       "Asset Category": "Utilities"
+    },
+    {
+      "Name": "SYSCO HOLDINGS CORP",
+      "Ticker": "2688486D",
+      "Identifier": "BBG027GCL5D9",
+      "Weight": "0.053956",
+      "Market Value": "2969330.06",
+      "Shares Held": "39124",
+      "Asset Category": "-"
     },
     {
       "Name": "INTERACTIVE BROKERS GROUP INC CLAS",
@@ -2252,15 +2261,6 @@
       "Weight": "0.022926",
       "Market Value": "1261660.36",
       "Shares Held": "7001",
-      "Asset Category": "Industrials"
-    },
-    {
-      "Name": "CACI INTERNATIONAL INC CLASS A",
-      "Ticker": "CACI",
-      "Identifier": "BBG000KQYD03",
-      "Weight": "0.022898",
-      "Market Value": "1260127.11",
-      "Shares Held": "1807",
       "Asset Category": "Industrials"
     }
   ]

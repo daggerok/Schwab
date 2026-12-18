@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 16,
   "pageSize": 250,
-  "totalRows": 8376,
+  "totalRows": 8436,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "PENNSYLVANIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG01KCFCWJ3",
+      "Weight": "0.008375",
+      "Market Value": "350085.78",
+      "Shares Held": "320000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "09/01/2032"
+    },
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG0196TXR94",
+      "Weight": "0.008373",
+      "Market Value": "350019.57",
+      "Shares Held": "330000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/01/2029"
+    },
+    {
+      "Name": "TEXAS WTR DEV BRD REV",
+      "Ticker": "-",
+      "Identifier": "BBG01PR5NQ54",
+      "Weight": "0.008372",
+      "Market Value": "349936.87",
+      "Shares Held": "325000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/15/2039"
+    },
+    {
+      "Name": "TRIBOROUGH BRDG & TUNL AUTH NY",
+      "Ticker": "-",
+      "Identifier": "BBG00J5SDYP5",
+      "Weight": "0.008367",
+      "Market Value": "349730.74",
+      "Shares Held": "335000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/15/2028"
+    },
     {
       "Name": "SALT RIV PROJ AGRIC IMPT & PWR",
       "Ticker": "-",
@@ -2348,6 +2392,17 @@
       "Maturity": "11/15/2034"
     },
     {
+      "Name": "CALIFORNIA (STATE OF)",
+      "Ticker": "-",
+      "Identifier": "BBG01T6J3QC3",
+      "Weight": "0.007754",
+      "Market Value": "324123.39",
+      "Shares Held": "365000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.125",
+      "Maturity": "03/01/2049"
+    },
+    {
       "Name": "TEXAS WATER DEV BRD",
       "Ticker": "-",
       "Identifier": "BBG012S3CVJ5",
@@ -2709,61 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "11/15/2048"
-    },
-    {
-      "Name": "NEW YORK N Y",
-      "Ticker": "-",
-      "Identifier": "BBG01HR074X9",
-      "Weight": "0.007679",
-      "Market Value": "321004.22",
-      "Shares Held": "300000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/01/2036"
-    },
-    {
-      "Name": "MASSACHUSETTS ST",
-      "Ticker": "-",
-      "Identifier": "BBG00BH8MXC9",
-      "Weight": "0.007673",
-      "Market Value": "320729.57",
-      "Shares Held": "380000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.25",
-      "Maturity": "09/01/2040"
-    },
-    {
-      "Name": "CALIFORNIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG00ZMH4M70",
-      "Weight": "0.00767",
-      "Market Value": "320594.06",
-      "Shares Held": "300000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2029"
-    },
-    {
-      "Name": "METROPOLITAN GOVT NASHVILLE &",
-      "Ticker": "-",
-      "Identifier": "BBG01NQ8Q263",
-      "Weight": "0.007661",
-      "Market Value": "320247.23",
-      "Shares Held": "400000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "10/01/2054"
-    },
-    {
-      "Name": "PENNSYLVANIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG00DKL69X0",
-      "Weight": "0.00766",
-      "Market Value": "320183.85",
-      "Shares Held": "350000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "09/15/2033"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHV",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 565,
+  "totalRows": 566,
   "headers": [
     "Name",
     "Ticker",
@@ -1670,6 +1670,15 @@
       "Asset Category": "Financials"
     },
     {
+      "Name": "SYSCO HOLDINGS CORP",
+      "Ticker": "2688486D",
+      "Identifier": "BBG027GCL5D9",
+      "Weight": "0.124727",
+      "Market Value": "18808412.62",
+      "Shares Held": "247702",
+      "Asset Category": "-"
+    },
+    {
       "Name": "PUBLIC SERVICE ENTERPRISE GROUP",
       "Ticker": "PEG",
       "Identifier": "BBG000BQZP41",
@@ -2253,15 +2262,6 @@
       "Market Value": "12984405.44",
       "Shares Held": "29351",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "HERSHEY FOODS",
-      "Ticker": "HSY",
-      "Identifier": "BBG000BLHVZ5",
-      "Weight": "0.084985",
-      "Market Value": "12815394.58",
-      "Shares Held": "75820",
-      "Asset Category": "Consumer Staples"
     }
   ]
 }

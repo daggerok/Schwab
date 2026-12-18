@@ -2,7 +2,7 @@
   "ticker": "SCHB",
   "page": 9,
   "pageSize": 250,
-  "totalRows": 2388,
+  "totalRows": 2389,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "FUELCELL ENERGY INC",
+      "Ticker": "FCEL",
+      "Identifier": "BBG000HQ1QG7",
+      "Weight": "0.000896",
+      "Market Value": "384855.42",
+      "Shares Held": "51311",
+      "Asset Category": "Industrials"
+    },
     {
       "Name": "RUM GROUP CLASS A",
       "Ticker": "RUM",
@@ -2253,15 +2262,6 @@
       "Market Value": "179388.67",
       "Shares Held": "4644",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "SPYGLASS PHARMA INC SHS",
-      "Ticker": "SGP",
-      "Identifier": "BBG0202B8ZW9",
-      "Weight": "0.000417",
-      "Market Value": "179081.54",
-      "Shares Held": "5700",
-      "Asset Category": "Health Care"
     }
   ]
 }

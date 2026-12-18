@@ -2,7 +2,7 @@
   "ticker": "SCHX",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 750,
+  "totalRows": 751,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "WESCO INTERNATIONAL",
+      "Ticker": "WCC",
+      "Identifier": "BBG000D0FQ55",
+      "Weight": "0.023237",
+      "Market Value": "16596980.19",
+      "Shares Held": "52694",
+      "Asset Category": "Industrials"
+    },
     {
       "Name": "CACI INTERNATIONAL INC CLASS A",
       "Ticker": "CACI",
@@ -2253,15 +2262,6 @@
       "Market Value": "898253.3",
       "Shares Held": "20000",
       "Asset Category": "Financials"
-    },
-    {
-      "Name": "S&P500 EMINI MAR 27",
-      "Ticker": "ESH7",
-      "Identifier": "BBG01HZQ8GK9",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "16150",
-      "Asset Category": "-"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SMBS",
   "page": 9,
   "pageSize": 250,
-  "totalRows": 4388,
+  "totalRows": 4398,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,94 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FNMA 30YR UMBS",
+      "Ticker": "-",
+      "Identifier": "BBG00YZC1KY7",
+      "Weight": "0.012901",
+      "Market Value": "847359.44",
+      "Shares Held": "1068688.99",
+      "Asset Category": "Financials",
+      "Coupon": "2",
+      "Maturity": "02/01/2051"
+    },
+    {
+      "Name": "FHLMC 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG01ST7Z1V5",
+      "Weight": "0.012897",
+      "Market Value": "847143.16",
+      "Shares Held": "836275.4",
+      "Asset Category": "Financials",
+      "Coupon": "6",
+      "Maturity": "03/01/2055"
+    },
+    {
+      "Name": "FHLMC 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG01KYQSRL6",
+      "Weight": "0.012873",
+      "Market Value": "845541.41",
+      "Shares Held": "873313.63",
+      "Asset Category": "Financials",
+      "Coupon": "5",
+      "Maturity": "07/01/2053"
+    },
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG00TGXYJ16",
+      "Weight": "0.012866",
+      "Market Value": "845110.73",
+      "Shares Held": "914266.64",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "08/20/2050"
+    },
+    {
+      "Name": "FHLMC 30YR UMBS",
+      "Ticker": "-",
+      "Identifier": "BBG01KDVKZ10",
+      "Weight": "0.012841",
+      "Market Value": "843443.54",
+      "Shares Held": "818937.83",
+      "Asset Category": "Financials",
+      "Coupon": "6.5",
+      "Maturity": "12/01/2053"
+    },
+    {
+      "Name": "FNMA 30YR UMBS",
+      "Ticker": "-",
+      "Identifier": "BBG0149H0084",
+      "Weight": "0.012823",
+      "Market Value": "842269.87",
+      "Shares Held": "1022774.91",
+      "Asset Category": "Financials",
+      "Coupon": "2.5",
+      "Maturity": "01/01/2052"
+    },
+    {
+      "Name": "FNMA 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG00L8W7GG4",
+      "Weight": "0.0128",
+      "Market Value": "840738.39",
+      "Shares Held": "912187.06",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "08/01/2048"
+    },
+    {
+      "Name": "FHLMC 15YR UMBS",
+      "Ticker": "-",
+      "Identifier": "BBG01XXJK6J2",
+      "Weight": "0.012796",
+      "Market Value": "840481.47",
+      "Shares Held": "878218.72",
+      "Asset Category": "Financials",
+      "Coupon": "4",
+      "Maturity": "12/01/2040"
+    },
     {
       "Name": "FNMA 30YR UMBS",
       "Ticker": "-",
@@ -2676,94 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4",
       "Maturity": "07/01/2044"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG01F5WSPG6",
-      "Weight": "0.009809",
-      "Market Value": "644319.41",
-      "Shares Held": "647369.44",
-      "Asset Category": "Financials",
-      "Coupon": "5.5",
-      "Maturity": "02/01/2053"
-    },
-    {
-      "Name": "FHLMC 20YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG01C5HPM76",
-      "Weight": "0.009787",
-      "Market Value": "642855.04",
-      "Shares Held": "681618.09",
-      "Asset Category": "Financials",
-      "Coupon": "4",
-      "Maturity": "11/01/2042"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG01L142483",
-      "Weight": "0.009786",
-      "Market Value": "642753.15",
-      "Shares Held": "620053.84",
-      "Asset Category": "Financials",
-      "Coupon": "6.5",
-      "Maturity": "02/01/2054"
-    },
-    {
-      "Name": "FNMA 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG01HT5HYR6",
-      "Weight": "0.009783",
-      "Market Value": "642585.31",
-      "Shares Held": "665063.54",
-      "Asset Category": "Financials",
-      "Coupon": "5",
-      "Maturity": "07/01/2053"
-    },
-    {
-      "Name": "FNMA 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG00GTPT880",
-      "Weight": "0.009776",
-      "Market Value": "642130.19",
-      "Shares Held": "673195.43",
-      "Asset Category": "Financials",
-      "Coupon": "4.5",
-      "Maturity": "06/01/2047"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG00F5G3Z86",
-      "Weight": "0.009769",
-      "Market Value": "641691.34",
-      "Shares Held": "748455.3",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2.5",
-      "Maturity": "11/20/2046"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG0188N7460",
-      "Weight": "0.009745",
-      "Market Value": "640079.69",
-      "Shares Held": "700477.35",
-      "Asset Category": "Financials",
-      "Coupon": "4",
-      "Maturity": "06/01/2052"
-    },
-    {
-      "Name": "FNMA 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG00PZR86N9",
-      "Weight": "0.009734",
-      "Market Value": "639363.11",
-      "Shares Held": "726718.34",
-      "Asset Category": "Financials",
-      "Coupon": "3",
-      "Maturity": "11/01/2046"
     }
   ]
 }

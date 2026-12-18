@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 11,
   "pageSize": 250,
-  "totalRows": 8376,
+  "totalRows": 8436,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "DOUGLAS CNTY COLO SCH DIST NO",
+      "Ticker": "-",
+      "Identifier": "BBG01R3LWY90",
+      "Weight": "0.012696",
+      "Market Value": "530696.22",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/15/2041"
+    },
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
@@ -1943,7 +1954,7 @@
     {
       "Name": "MASSACHUSETTS ST",
       "Ticker": "-",
-      "Identifier": "BBG00D7HMZM0",
+      "Identifier": "BBG00GXGFCM5",
       "Weight": "0.0122",
       "Market Value": "509964.89",
       "Shares Held": "500000",
@@ -1954,7 +1965,7 @@
     {
       "Name": "MASSACHUSETTS ST",
       "Ticker": "-",
-      "Identifier": "BBG00GXGFCM5",
+      "Identifier": "BBG00D7HMZM0",
       "Weight": "0.0122",
       "Market Value": "509964.89",
       "Shares Held": "500000",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "06/15/2028"
-    },
-    {
-      "Name": "ORLANDO FLA CONTRACT TOURIST D",
-      "Ticker": "-",
-      "Identifier": "BBG01WF5XPN3",
-      "Weight": "0.012071",
-      "Market Value": "504567.33",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.5",
-      "Maturity": "11/01/2055"
     }
   ]
 }

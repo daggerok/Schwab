@@ -2,7 +2,7 @@
   "ticker": "FNDB",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 1602,
+  "totalRows": 1603,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "MONRO",
+      "Ticker": "MNRO",
+      "Identifier": "BBG000C0C911",
+      "Weight": "0.002541",
+      "Market Value": "37746.15",
+      "Shares Held": "5112",
+      "Asset Category": "Consumer Discretionary"
+    },
     {
       "Name": "SHENANDOAH TELECOMMUNICATIONS",
       "Ticker": "SHEN",

@@ -2,7 +2,7 @@
   "ticker": "SCHB",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 2388,
+  "totalRows": 2389,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "LIBERTY LIVE HOLDINGS INC SERIES C",
+      "Ticker": "LLYVK",
+      "Identifier": "BBG01YYX7Z72",
+      "Weight": "0.010838",
+      "Market Value": "4655662.56",
+      "Shares Held": "41920",
+      "Asset Category": "Communication Services"
+    },
     {
       "Name": "DARLING INGREDIENTS",
       "Ticker": "DAR",
@@ -140,7 +149,7 @@
       "Asset Category": "Consumer Discretionary"
     },
     {
-      "Name": "SILICON LABORATORIES",
+      "Name": "SILICON LABORATORIES INC",
       "Ticker": "SLAB",
       "Identifier": "BBG000BB9N93",
       "Weight": "0.01053",
@@ -2253,15 +2262,6 @@
       "Market Value": "2843645.24",
       "Shares Held": "159014",
       "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "RADNET",
-      "Ticker": "RDNT",
-      "Identifier": "BBG000CXTKD3",
-      "Weight": "0.006607",
-      "Market Value": "2838160.5",
-      "Shares Held": "43794",
-      "Asset Category": "Health Care"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 15,
   "pageSize": 250,
-  "totalRows": 8376,
+  "totalRows": 8436,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ILLINOIS ST SALES TAX REV",
+      "Ticker": "-",
+      "Identifier": "BBG01KXPX9D2",
+      "Weight": "0.00929",
+      "Market Value": "388336.75",
+      "Shares Held": "390000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2043"
+    },
+    {
+      "Name": "NEW YORK ST DORM AUTH SALES TA",
+      "Ticker": "-",
+      "Identifier": "BBG024PWPK27",
+      "Weight": "0.009288",
+      "Market Value": "388245.46",
+      "Shares Held": "400000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2061"
+    },
+    {
+      "Name": "PENNSYLVANIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG01ZJ9H6B7",
+      "Weight": "0.009286",
+      "Market Value": "388151.1",
+      "Shares Held": "350000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "04/01/2036"
+    },
+    {
+      "Name": "NEW JERSEY ST TRANSN TR FD AUT",
+      "Ticker": "-",
+      "Identifier": "BBG00QDMH484",
+      "Weight": "0.009283",
+      "Market Value": "388043.17",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.5",
+      "Maturity": "06/15/2046"
+    },
     {
       "Name": "PENNSYLVANIA ST UNIV",
       "Ticker": "-",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "02/15/2044"
-    },
-    {
-      "Name": "PENNSYLVANIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG01KCFCWJ3",
-      "Weight": "0.008375",
-      "Market Value": "350085.78",
-      "Shares Held": "320000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "09/01/2032"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG0196TXR94",
-      "Weight": "0.008373",
-      "Market Value": "350019.57",
-      "Shares Held": "330000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2029"
-    },
-    {
-      "Name": "TEXAS WTR DEV BRD REV",
-      "Ticker": "-",
-      "Identifier": "BBG01PR5NQ54",
-      "Weight": "0.008372",
-      "Market Value": "349936.87",
-      "Shares Held": "325000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/15/2039"
-    },
-    {
-      "Name": "TRIBOROUGH BRDG & TUNL AUTH NY",
-      "Ticker": "-",
-      "Identifier": "BBG00J5SDYP5",
-      "Weight": "0.008367",
-      "Market Value": "349730.74",
-      "Shares Held": "335000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/15/2028"
     }
   ]
 }

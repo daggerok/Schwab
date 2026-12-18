@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 8376,
+  "totalRows": 8436,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "JUDSON TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG01KWP1TV4",
+      "Weight": "0.01952",
+      "Market Value": "815949.75",
+      "Shares Held": "810000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/01/2049"
+    },
     {
       "Name": "NEW JERSEY ST TRANSN TR FD AUT",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "07/01/2044"
-    },
-    {
-      "Name": "NORTH TEXAS TOLLWAY AUTHORITY",
-      "Ticker": "-",
-      "Identifier": "BBG01XQCVN79",
-      "Weight": "0.017603",
-      "Market Value": "735835.42",
-      "Shares Held": "715000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "01/01/2028"
     }
   ]
 }

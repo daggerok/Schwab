@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 9,
   "pageSize": 250,
-  "totalRows": 2324,
+  "totalRows": 2325,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "CHUBU STEEL PLATE",
+      "Ticker": "-",
+      "Identifier": "BBG000BD4Y27",
+      "Weight": "0.009653",
+      "Market Value": "507637.42",
+      "Shares Held": "40774",
+      "Asset Category": "Materials"
+    },
     {
       "Name": "CAFE24 CORP",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "307779.51",
       "Shares Held": "96782",
       "Asset Category": "Materials"
-    },
-    {
-      "Name": "DAIKOKUTEN BUSSAN LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000C4FC13",
-      "Weight": "0.005775",
-      "Market Value": "303683.96",
-      "Shares Held": "13561",
-      "Asset Category": "Consumer Staples"
     }
   ]
 }

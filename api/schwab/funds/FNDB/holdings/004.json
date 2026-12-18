@@ -2,7 +2,7 @@
   "ticker": "FNDB",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 1602,
+  "totalRows": 1603,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "VIASAT INC",
+      "Ticker": "VSAT",
+      "Identifier": "BBG000HHNV27",
+      "Weight": "0.015811",
+      "Market Value": "234877.47",
+      "Shares Held": "3751",
+      "Asset Category": "Information Technology"
+    },
     {
       "Name": "ALPHA METALLURGICAL RESOURCE",
       "Ticker": "AMR",
@@ -653,7 +662,7 @@
       "Asset Category": "Real Estate"
     },
     {
-      "Name": "SILICON LABORATORIES",
+      "Name": "SILICON LABORATORIES INC",
       "Ticker": "SLAB",
       "Identifier": "BBG000BB9N93",
       "Weight": "0.013474",
@@ -2253,15 +2262,6 @@
       "Market Value": "131312.85",
       "Shares Held": "2321",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "EPLUS",
-      "Ticker": "PLUS",
-      "Identifier": "BBG000HNBJS6",
-      "Weight": "0.008793",
-      "Market Value": "130624.59",
-      "Shares Held": "1330",
-      "Asset Category": "Information Technology"
     }
   ]
 }

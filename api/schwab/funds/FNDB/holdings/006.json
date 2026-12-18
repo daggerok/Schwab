@@ -2,7 +2,7 @@
   "ticker": "FNDB",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 1602,
+  "totalRows": 1603,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "COMMUNITY FINANCIAL SYSTEM INC",
+      "Ticker": "CBU",
+      "Identifier": "BBG000BF4G49",
+      "Weight": "0.005148",
+      "Market Value": "76471.25",
+      "Shares Held": "1450",
+      "Asset Category": "Financials"
+    },
     {
       "Name": "PENGUIN SOLUTIONS INC",
       "Ticker": "PENG",
@@ -2253,15 +2262,6 @@
       "Market Value": "37792.88",
       "Shares Held": "5523",
       "Asset Category": "Energy"
-    },
-    {
-      "Name": "MONRO",
-      "Ticker": "MNRO",
-      "Identifier": "BBG000C0C911",
-      "Weight": "0.002541",
-      "Market Value": "37746.15",
-      "Shares Held": "5112",
-      "Asset Category": "Consumer Discretionary"
     }
   ]
 }

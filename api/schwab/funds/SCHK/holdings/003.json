@@ -2,7 +2,7 @@
   "ticker": "SCHK",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 995,
+  "totalRows": 996,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "CACI INTERNATIONAL INC CLASS A",
+      "Ticker": "CACI",
+      "Identifier": "BBG000KQYD03",
+      "Weight": "0.022898",
+      "Market Value": "1260127.11",
+      "Shares Held": "1807",
+      "Asset Category": "Industrials"
+    },
     {
       "Name": "ZEBRA TECHNOLOGIES CORP CLASS A",
       "Ticker": "ZBRA",
@@ -2252,15 +2261,6 @@
       "Weight": "0.011252",
       "Market Value": "619231.88",
       "Shares Held": "4838",
-      "Asset Category": "Health Care"
-    },
-    {
-      "Name": "CORCEPT THERAPEUTICS",
-      "Ticker": "CORT",
-      "Identifier": "BBG000BKJN74",
-      "Weight": "0.011243",
-      "Market Value": "618709.55",
-      "Shares Held": "7685",
       "Asset Category": "Health Care"
     }
   ]

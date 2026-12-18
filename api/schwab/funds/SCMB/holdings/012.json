@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 12,
   "pageSize": 250,
-  "totalRows": 8376,
+  "totalRows": 8436,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ORLANDO FLA CONTRACT TOURIST D",
+      "Ticker": "-",
+      "Identifier": "BBG01WF5XPN3",
+      "Weight": "0.012071",
+      "Market Value": "504567.33",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.5",
+      "Maturity": "11/01/2055"
+    },
     {
       "Name": "NEW YORK ST DORM AUTH SALES",
       "Ticker": "-",
@@ -201,6 +212,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "10/01/2049"
+    },
+    {
+      "Name": "MASSACHUSETTS ST CLEAN WTR TR",
+      "Ticker": "-",
+      "Identifier": "BBG01ZT4CJS6",
+      "Weight": "0.011995",
+      "Market Value": "501416.48",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/01/2056"
     },
     {
       "Name": "HAMPTON RDS VA TRANSN ACCOUNTA",
@@ -2742,28 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "04/01/2038"
-    },
-    {
-      "Name": "TENNESSEE ST SCH BD AUTH",
-      "Ticker": "-",
-      "Identifier": "BBG01B2W2LT1",
-      "Weight": "0.011254",
-      "Market Value": "470442.97",
-      "Shares Held": "465000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2047"
-    },
-    {
-      "Name": "ATLANTA GA (CITY OF)",
-      "Ticker": "-",
-      "Identifier": "BBG021ZF6LZ2",
-      "Weight": "0.011243",
-      "Market Value": "469984.71",
-      "Shares Held": "450000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2028"
     }
   ]
 }

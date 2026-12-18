@@ -2,7 +2,7 @@
   "ticker": "SCHK",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 995,
+  "totalRows": 996,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "CORCEPT THERAPEUTICS",
+      "Ticker": "CORT",
+      "Identifier": "BBG000BKJN74",
+      "Weight": "0.011243",
+      "Market Value": "618709.55",
+      "Shares Held": "7685",
+      "Asset Category": "Health Care"
+    },
     {
       "Name": "HYATT HOTELS CORP CLASS A",
       "Ticker": "H",
@@ -41,7 +50,7 @@
       "Asset Category": "Information Technology"
     },
     {
-      "Name": "SILICON LABORATORIES",
+      "Name": "SILICON LABORATORIES INC",
       "Ticker": "SLAB",
       "Identifier": "BBG000BB9N93",
       "Weight": "0.011141",

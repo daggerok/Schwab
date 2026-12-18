@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 8376,
+  "totalRows": 8436,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "LOS ANGELES CALIF DEPT WTR & P",
+      "Ticker": "-",
+      "Identifier": "BBG00R3N23N2",
+      "Weight": "0.024807",
+      "Market Value": "1036962.52",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2032"
+    },
     {
       "Name": "MISSOURI JT MUN ELEC UTIL COMM",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.25",
       "Maturity": "10/01/2055"
-    },
-    {
-      "Name": "METROPOLITAN TRANSN AUTH N Y R",
-      "Ticker": "-",
-      "Identifier": "BBG00P2VYRW1",
-      "Weight": "0.022747",
-      "Market Value": "950840.13",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/15/2052"
     }
   ]
 }

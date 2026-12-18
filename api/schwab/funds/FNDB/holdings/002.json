@@ -2,7 +2,7 @@
   "ticker": "FNDB",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 1602,
+  "totalRows": 1603,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+      "Ticker": "STX",
+      "Identifier": "BBG0113JHNN7",
+      "Weight": "0.075427",
+      "Market Value": "1120471.81",
+      "Shares Held": "1773",
+      "Asset Category": "Information Technology"
+    },
     {
       "Name": "TENET HEALTHCARE CORP",
       "Ticker": "THC",
@@ -2253,15 +2262,6 @@
       "Market Value": "462406.18",
       "Shares Held": "9820",
       "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "DAVITA INC",
-      "Ticker": "DVA",
-      "Identifier": "BBG000MQ1VX1",
-      "Weight": "0.030987",
-      "Market Value": "460318.54",
-      "Shares Held": "2821",
-      "Asset Category": "Health Care"
     }
   ]
 }

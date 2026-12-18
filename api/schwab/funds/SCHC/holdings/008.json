@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 8,
   "pageSize": 250,
-  "totalRows": 2324,
+  "totalRows": 2325,
   "headers": [
     "Name",
     "Ticker",
@@ -237,6 +237,15 @@
       "Market Value": "698990.33",
       "Shares Held": "9939",
       "Asset Category": "Health Care"
+    },
+    {
+      "Name": "TORM PLC CLASS A",
+      "Ticker": "TRMD",
+      "Identifier": "-",
+      "Weight": "0.013262",
+      "Market Value": "697415.87",
+      "Shares Held": "19336",
+      "Asset Category": "Energy"
     },
     {
       "Name": "TEIKOKU CORP",
@@ -2253,15 +2262,6 @@
       "Market Value": "509652.99",
       "Shares Held": "54016",
       "Asset Category": "Financials"
-    },
-    {
-      "Name": "CHUBU STEEL PLATE",
-      "Ticker": "-",
-      "Identifier": "BBG000BD4Y27",
-      "Weight": "0.009653",
-      "Market Value": "507637.42",
-      "Shares Held": "40774",
-      "Asset Category": "Materials"
     }
   ]
 }

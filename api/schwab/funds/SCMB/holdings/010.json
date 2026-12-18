@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 10,
   "pageSize": 250,
-  "totalRows": 8376,
+  "totalRows": 8436,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "MARYLAND ST DEPT TRANSN CONS T",
+      "Ticker": "-",
+      "Identifier": "BBG00LY4MPJ7",
+      "Weight": "0.013755",
+      "Market Value": "574979.68",
+      "Shares Held": "600000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.5",
+      "Maturity": "10/01/2033"
+    },
     {
       "Name": "NEW JERSEY ST TRANSN TR FD AUT",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "2",
       "Maturity": "02/15/2051"
-    },
-    {
-      "Name": "DOUGLAS CNTY COLO SCH DIST NO",
-      "Ticker": "-",
-      "Identifier": "BBG01R3LWY90",
-      "Weight": "0.012696",
-      "Market Value": "530696.22",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/15/2041"
     }
   ]
 }

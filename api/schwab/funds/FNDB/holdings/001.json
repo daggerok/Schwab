@@ -2,7 +2,7 @@
   "ticker": "FNDB",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 1602,
+  "totalRows": 1603,
   "headers": [
     "Name",
     "Ticker",
@@ -1778,6 +1778,15 @@
       "Asset Category": "Information Technology"
     },
     {
+      "Name": "SYSCO HOLDINGS CORP",
+      "Ticker": "2688486D",
+      "Identifier": "BBG027GCL5D9",
+      "Weight": "0.100886",
+      "Market Value": "1498675.48",
+      "Shares Held": "19724",
+      "Asset Category": "-"
+    },
+    {
       "Name": "PBF ENERGY CLASS A",
       "Ticker": "PBF",
       "Identifier": "BBG002832GZ4",
@@ -2253,15 +2262,6 @@
       "Market Value": "1122832.25",
       "Shares Held": "21619",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-      "Ticker": "STX",
-      "Identifier": "BBG0113JHNN7",
-      "Weight": "0.075427",
-      "Market Value": "1120471.81",
-      "Shares Held": "1773",
-      "Asset Category": "Information Technology"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SMBS",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 4388,
+  "totalRows": 4398,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FNMA 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG01BRXGVX0",
+      "Weight": "0.030781",
+      "Market Value": "2021796.78",
+      "Shares Held": "2073572.73",
+      "Asset Category": "Financials",
+      "Coupon": "5",
+      "Maturity": "12/01/2052"
+    },
+    {
+      "Name": "FHLMC 15YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG01QXWZJ59",
+      "Weight": "0.030777",
+      "Market Value": "2021525.06",
+      "Shares Held": "2226656.28",
+      "Asset Category": "Financials",
+      "Coupon": "2",
+      "Maturity": "05/01/2037"
+    },
+    {
+      "Name": "FNMA 30YR UMBS",
+      "Ticker": "-",
+      "Identifier": "BBG01T2QWMW6",
+      "Weight": "0.030773",
+      "Market Value": "2021257.9",
+      "Shares Held": "1970103.6",
+      "Asset Category": "Financials",
+      "Coupon": "6.5",
+      "Maturity": "04/01/2055"
+    },
     {
       "Name": "FNMA 15YR UMBS",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "2.5",
       "Maturity": "11/01/2049"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG00YRSJ147",
-      "Weight": "0.024752",
-      "Market Value": "1625797.57",
-      "Shares Held": "1984277.11",
-      "Asset Category": "Financials",
-      "Coupon": "2.5",
-      "Maturity": "04/01/2051"
-    },
-    {
-      "Name": "FNMA 30YR UMBS",
-      "Ticker": "-",
-      "Identifier": "BBG01SWNR9B0",
-      "Weight": "0.024732",
-      "Market Value": "1624462.75",
-      "Shares Held": "1600185.88",
-      "Asset Category": "Financials",
-      "Coupon": "6",
-      "Maturity": "04/01/2055"
-    },
-    {
-      "Name": "FNMA 30YR UMBS",
-      "Ticker": "-",
-      "Identifier": "BBG01HMY72F4",
-      "Weight": "0.024715",
-      "Market Value": "1623353.92",
-      "Shares Held": "1600366.71",
-      "Asset Category": "Financials",
-      "Coupon": "6",
-      "Maturity": "08/01/2053"
     }
   ]
 }

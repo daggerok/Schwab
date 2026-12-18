@@ -2,7 +2,7 @@
   "ticker": "SCHB",
   "page": 8,
   "pageSize": 250,
-  "totalRows": 2388,
+  "totalRows": 2389,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "WORTHINGTON STEEL INC",
+      "Ticker": "WS",
+      "Identifier": "BBG01K4M1RH2",
+      "Weight": "0.001521",
+      "Market Value": "653442.57",
+      "Shares Held": "19751",
+      "Asset Category": "Materials"
+    },
     {
       "Name": "UNIVERSAL",
       "Ticker": "UVV",
@@ -2253,15 +2262,6 @@
       "Market Value": "384935.75",
       "Shares Held": "398030",
       "Asset Category": "Health Care"
-    },
-    {
-      "Name": "FUELCELL ENERGY INC",
-      "Ticker": "FCEL",
-      "Identifier": "BBG000HQ1QG7",
-      "Weight": "0.000896",
-      "Market Value": "384855.42",
-      "Shares Held": "51311",
-      "Asset Category": "Industrials"
     }
   ]
 }

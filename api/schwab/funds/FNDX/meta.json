@@ -38,14 +38,14 @@
     "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$30.89",
-    "value": 30.89,
-    "asOfDate": "Dec 17 2026",
+    "display": "$31.30",
+    "value": 31.3,
+    "asOfDate": "Dec 18 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "-0.02%",
-    "value": -0.02,
+    "display": "0.02%",
+    "value": 0.02,
     "asOfDate": "Dec 17 2026",
     "source": "official product page Quote Details"
   },
@@ -58,8 +58,8 @@
   "fundFacts": {
     "sharesOutstanding": 898500000,
     "portfolioTurnover": 12.39,
-    "publishedTotalHoldings": 731,
-    "bidAskMidpoint": 30.23
+    "publishedTotalHoldings": 732,
+    "bidAskMidpoint": 30.89
   },
   "yields": {
     "dividendYield": 1.47,
@@ -80,8 +80,8 @@
       "mo1Text": "-1.65%",
       "mo3": -0.31,
       "mo3Text": "-0.31%",
-      "qtd": -1.4,
-      "qtdText": "-1.40%",
+      "qtd": -0.09,
+      "qtdText": "-0.09%",
       "ytd": 19.6,
       "ytdText": "19.60%",
       "yr1": 19.96,
@@ -332,12 +332,12 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 731,
+    "totalRows": 732,
     "asOfDate": "2026-12-17",
     "asOf": "Dec 17 2026",
     "source": "schwabassetmanagement.com full holdings CSV export (FNDX_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 731
+    "publishedTotalHoldings": 732
   },
   "history": {
     "pages": [
@@ -347,8 +347,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3356,
-    "asOf": "Dec 17 2026",
+    "totalRows": 3357,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 8,
   "pageSize": 250,
-  "totalRows": 8376,
+  "totalRows": 8436,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NORTH TEXAS TOLLWAY AUTHORITY",
+      "Ticker": "-",
+      "Identifier": "BBG01XQCVN79",
+      "Weight": "0.017603",
+      "Market Value": "735835.42",
+      "Shares Held": "715000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/01/2028"
+    },
     {
       "Name": "IRVINE CALIF FACS FING AUTH SP",
       "Ticker": "-",
@@ -898,7 +909,7 @@
     {
       "Name": "LOS ANGELES CALIF DEPT WTR & P",
       "Ticker": "-",
-      "Identifier": "BBG00VLFZ4V3",
+      "Identifier": "BBG013CXMSP3",
       "Weight": "0.016815",
       "Market Value": "702881.78",
       "Shares Held": "700000",
@@ -909,7 +920,7 @@
     {
       "Name": "LOS ANGELES CALIF DEPT WTR & P",
       "Ticker": "-",
-      "Identifier": "BBG013CXMSP3",
+      "Identifier": "BBG00VLFZ4V3",
       "Weight": "0.016815",
       "Market Value": "702881.78",
       "Shares Held": "700000",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "06/01/2039"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG00ZQZVR20",
-      "Weight": "0.015646",
-      "Market Value": "654032.5",
-      "Shares Held": "615000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2030"
     }
   ]
 }

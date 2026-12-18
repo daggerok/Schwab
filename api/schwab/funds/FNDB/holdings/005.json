@@ -2,7 +2,7 @@
   "ticker": "FNDB",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 1602,
+  "totalRows": 1603,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "EPLUS",
+      "Ticker": "PLUS",
+      "Identifier": "BBG000HNBJS6",
+      "Weight": "0.008793",
+      "Market Value": "130624.59",
+      "Shares Held": "1330",
+      "Asset Category": "Information Technology"
+    },
     {
       "Name": "SCHNEIDER NATIONAL CLASS B",
       "Ticker": "SNDR",
@@ -2253,15 +2262,6 @@
       "Market Value": "76490.88",
       "Shares Held": "1490",
       "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "COMMUNITY FINANCIAL SYSTEM INC",
-      "Ticker": "CBU",
-      "Identifier": "BBG000BF4G49",
-      "Weight": "0.005148",
-      "Market Value": "76471.25",
-      "Shares Held": "1450",
-      "Asset Category": "Financials"
     }
   ]
 }

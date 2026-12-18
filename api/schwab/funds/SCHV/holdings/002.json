@@ -2,7 +2,7 @@
   "ticker": "SCHV",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 565,
+  "totalRows": 566,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "HERSHEY FOODS",
+      "Ticker": "HSY",
+      "Identifier": "BBG000BLHVZ5",
+      "Weight": "0.084985",
+      "Market Value": "12815394.58",
+      "Shares Held": "75820",
+      "Asset Category": "Consumer Staples"
+    },
     {
       "Name": "ENTEGRIS INC",
       "Ticker": "ENTG",
@@ -2253,15 +2262,6 @@
       "Market Value": "4190422.92",
       "Shares Held": "36688",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "HENRY SCHEIN",
-      "Ticker": "HSIC",
-      "Identifier": "BBG000BNMVX7",
-      "Weight": "0.027649",
-      "Market Value": "4169423.8",
-      "Shares Held": "49429",
-      "Asset Category": "Health Care"
     }
   ]
 }

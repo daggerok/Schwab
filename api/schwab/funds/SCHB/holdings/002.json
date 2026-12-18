@@ -2,7 +2,7 @@
   "ticker": "SCHB",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 2388,
+  "totalRows": 2389,
   "headers": [
     "Name",
     "Ticker",
@@ -336,6 +336,15 @@
       "Market Value": "22356564.02",
       "Shares Held": "307168",
       "Asset Category": "Utilities"
+    },
+    {
+      "Name": "SYSCO HOLDINGS CORP",
+      "Ticker": "2688486D",
+      "Identifier": "BBG027GCL5D9",
+      "Weight": "0.051975",
+      "Market Value": "22326293.74",
+      "Shares Held": "294173",
+      "Asset Category": "-"
     },
     {
       "Name": "OCCIDENTAL PETROLEUM",
@@ -2253,15 +2262,6 @@
       "Market Value": "9510305.35",
       "Shares Held": "39885",
       "Asset Category": "Health Care"
-    },
-    {
-      "Name": "CACI INTERNATIONAL INC CLASS A",
-      "Ticker": "CACI",
-      "Identifier": "BBG000KQYD03",
-      "Weight": "0.021726",
-      "Market Value": "9332721",
-      "Shares Held": "13383",
-      "Asset Category": "Industrials"
     }
   ]
 }

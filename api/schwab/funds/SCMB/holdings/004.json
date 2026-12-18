@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 8376,
+  "totalRows": 8436,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK ST DORM AUTH SALES TA",
+      "Ticker": "-",
+      "Identifier": "BBG01XXLKD11",
+      "Weight": "0.027048",
+      "Market Value": "1130610.41",
+      "Shares Held": "1120000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2047"
+    },
     {
       "Name": "NEW YORK N Y",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "07/01/2028"
-    },
-    {
-      "Name": "LOS ANGELES CALIF DEPT WTR & P",
-      "Ticker": "-",
-      "Identifier": "BBG00R3N23N2",
-      "Weight": "0.024807",
-      "Market Value": "1036962.52",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2032"
     }
   ]
 }
