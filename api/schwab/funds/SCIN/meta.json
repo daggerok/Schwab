@@ -38,8 +38,8 @@
     "asOfDate": "Dec 16 2026"
   },
   "marketPrice": {
-    "display": "$25.58",
-    "value": 25.584,
+    "display": "$25.60",
+    "value": 25.6,
     "asOfDate": "Dec 17 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
@@ -146,9 +146,9 @@
     }
   },
   "distributions": {
-    "frequency": "Unknown",
-    "frequencyCode": "00 - Unknown",
-    "paymentsPerYear": null,
+    "frequency": "Monthly",
+    "frequencyCode": "01 - Monthly",
+    "paymentsPerYear": 12,
     "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "headers": [
       "Ex-Date",
@@ -158,6 +158,10 @@
       [
         "12/01/2026",
         "0.0021"
+      ],
+      [
+        "12/18/2026",
+        "0.3077"
       ]
     ]
   },

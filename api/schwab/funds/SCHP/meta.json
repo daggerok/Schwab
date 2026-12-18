@@ -80,8 +80,8 @@
       "mo1Text": "-0.86%",
       "mo3": -0.95,
       "mo3Text": "-0.95%",
-      "qtd": 1.49,
-      "qtdText": "1.49%",
+      "qtd": 1.81,
+      "qtdText": "1.81%",
       "ytd": -0.32,
       "ytdText": "-0.32%",
       "yr1": -0.88,
@@ -542,6 +542,10 @@
       [
         "12/01/2026",
         "0.129"
+      ],
+      [
+        "12/18/2026",
+        "0.2123"
       ]
     ]
   },
@@ -566,8 +570,8 @@
       "history/005.json"
     ],
     "pageSize": 1000,
-    "totalRows": 4118,
-    "asOf": "Dec 17 2026",
+    "totalRows": 4117,
+    "asOf": "Dec 16 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
