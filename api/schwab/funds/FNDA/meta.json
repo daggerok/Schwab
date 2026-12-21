@@ -15,7 +15,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FNDA",
     "holdingsSource": "schwabassetmanagement.com full holdings CSV export (FNDA_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -38,14 +38,14 @@
     "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$34.33",
-    "value": 34.33,
-    "asOfDate": "Dec 18 2026",
+    "display": "$34.49",
+    "value": 34.49,
+    "asOfDate": "Dec 21 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "0.02%",
-    "value": 0.02,
+    "display": "0.00%",
+    "value": 0,
     "asOfDate": "Dec 18 2026",
     "source": "official product page Quote Details"
   },
@@ -59,7 +59,7 @@
     "sharesOutstanding": 245550000,
     "portfolioTurnover": 23.17,
     "publishedTotalHoldings": 898,
-    "bidAskMidpoint": 34.08
+    "bidAskMidpoint": 34.34
   },
   "yields": {
     "dividendYield": 1.24,
@@ -80,8 +80,8 @@
       "mo1Text": "-1.28%",
       "mo3": -3.74,
       "mo3Text": "-3.74%",
-      "qtd": -1.31,
-      "qtdText": "-1.31%",
+      "qtd": -0.85,
+      "qtdText": "-0.85%",
       "ytd": 13.64,
       "ytdText": "13.64%",
       "yr1": 13.85,
@@ -149,155 +149,203 @@
     "frequency": "Quarterly",
     "frequencyCode": "04 - Quarterly",
     "paymentsPerYear": 4,
-    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "headers": [
       "Ex-Date",
       "Amount"
     ],
     "rows": [
       [
+        "10/01/2013",
+        "0.0105"
+      ],
+      [
+        "12/23/2013",
+        "0.035"
+      ],
+      [
+        "03/31/2014",
+        "0.032"
+      ],
+      [
+        "06/30/2014",
+        "0.0385"
+      ],
+      [
+        "09/29/2014",
+        "0.0405"
+      ],
+      [
+        "12/22/2014",
+        "0.0475"
+      ],
+      [
+        "03/30/2015",
+        "0.039"
+      ],
+      [
+        "06/29/2015",
+        "0.0435"
+      ],
+      [
+        "09/28/2015",
+        "0.0525"
+      ],
+      [
+        "12/21/2015",
+        "0.0515"
+      ],
+      [
+        "06/27/2016",
+        "0.0515"
+      ],
+      [
+        "10/03/2016",
+        "0.0575"
+      ],
+      [
         "12/19/2016",
-        "0.1166"
+        "0.0585"
       ],
       [
         "04/03/2017",
-        "0.1109"
+        "0.0555"
       ],
       [
         "06/26/2017",
-        "0.0914"
+        "0.0455"
       ],
       [
         "09/18/2017",
-        "0.1103"
+        "0.055"
       ],
       [
         "12/18/2017",
-        "0.1745"
+        "0.0875"
       ],
       [
         "12/27/2017",
-        "0.0058"
+        "0.003"
       ],
       [
         "03/16/2018",
-        "0.0695"
+        "0.035"
       ],
       [
         "06/26/2018",
-        "0.1081"
+        "0.054"
       ],
       [
         "09/25/2018",
-        "0.1488"
+        "0.0745"
       ],
       [
         "12/12/2018",
-        "0.2105"
+        "0.1055"
       ],
       [
         "12/28/2018",
-        "0.01"
+        "0.005"
       ],
       [
         "03/20/2019",
-        "0.075"
+        "0.0375"
       ],
       [
         "06/26/2019",
-        "0.1407"
+        "0.0705"
       ],
       [
         "09/25/2019",
-        "0.1511"
+        "0.0755"
       ],
       [
         "12/12/2019",
-        "0.1889"
+        "0.0945"
       ],
       [
         "03/25/2020",
-        "0.0827"
+        "0.0415"
       ],
       [
         "06/24/2020",
-        "0.124"
+        "0.062"
       ],
       [
         "09/23/2020",
-        "0.14"
+        "0.07"
       ],
       [
         "12/10/2020",
-        "0.163"
+        "0.0815"
       ],
       [
         "12/30/2020",
-        "0.0511"
+        "0.0255"
       ],
       [
         "03/24/2021",
-        "0.0364"
+        "0.018"
       ],
       [
         "06/23/2021",
-        "0.1157"
+        "0.058"
       ],
       [
         "09/22/2021",
-        "0.149"
+        "0.0745"
       ],
       [
         "12/08/2021",
-        "0.3409"
+        "0.1705"
       ],
       [
         "03/23/2022",
-        "0.0466"
+        "0.0235"
       ],
       [
         "06/22/2022",
-        "0.1632"
+        "0.0815"
       ],
       [
         "09/21/2022",
-        "0.1731"
+        "0.0865"
       ],
       [
         "12/07/2022",
-        "0.2606"
+        "0.1305"
       ],
       [
         "03/22/2023",
-        "0.1402"
+        "0.07"
       ],
       [
         "06/21/2023",
-        "0.185"
+        "0.0925"
       ],
       [
         "09/20/2023",
-        "0.1795"
+        "0.09"
       ],
       [
         "12/06/2023",
-        "0.2536"
+        "0.127"
       ],
       [
         "03/20/2024",
-        "0.1557"
+        "0.078"
       ],
       [
         "06/26/2024",
-        "0.2112"
+        "0.1055"
       ],
       [
         "09/25/2024",
-        "0.2148"
+        "0.1075"
       ],
       [
         "12/11/2024",
-        "0.1643"
+        "0.164"
       ],
       [
         "03/26/2025",
@@ -305,31 +353,31 @@
       ],
       [
         "06/25/2025",
-        "0.0735"
+        "0.074"
       ],
       [
         "09/24/2025",
-        "0.1078"
+        "0.108"
       ],
       [
         "12/10/2025",
-        "0.1521"
+        "0.152"
       ],
       [
         "03/25/2026",
-        "0.0603"
+        "0.06"
       ],
       [
         "06/24/2026",
-        "0.0966"
+        "0.097"
       ],
       [
         "09/23/2026",
-        "0.1329"
+        "0.133"
       ],
       [
         "12/09/2026",
-        "0.2168"
+        "0.217"
       ]
     ]
   },
@@ -356,8 +404,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3357,
-    "asOf": "Dec 18 2026",
+    "totalRows": 3358,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

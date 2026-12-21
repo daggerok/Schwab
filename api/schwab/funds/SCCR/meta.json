@@ -15,7 +15,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCCR",
     "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCCR_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -38,14 +38,14 @@
     "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$24.49",
-    "value": 24.49,
-    "asOfDate": "Dec 18 2026",
+    "display": "$24.45",
+    "value": 24.45,
+    "asOfDate": "Dec 21 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "-0.37%",
-    "value": -0.37,
+    "display": "0.04%",
+    "value": 0.04,
     "asOfDate": "Dec 18 2026",
     "source": "official product page Quote Details"
   },
@@ -59,7 +59,7 @@
     "sharesOutstanding": 82000000,
     "portfolioTurnover": 109.2,
     "publishedTotalHoldings": 626,
-    "bidAskMidpoint": 24.56
+    "bidAskMidpoint": 24.49
   },
   "yields": {
     "dividendYield": 4.63,
@@ -80,8 +80,8 @@
       "mo1Text": "0.05%",
       "mo3": -0.38,
       "mo3Text": "-0.38%",
-      "qtd": 2.35,
-      "qtdText": "2.35%",
+      "qtd": 2.18,
+      "qtdText": "2.18%",
       "ytd": -0.5,
       "ytdText": "-0.50%",
       "yr1": -0.7,
@@ -149,7 +149,7 @@
     "frequency": "Monthly",
     "frequencyCode": "01 - Monthly",
     "paymentsPerYear": 12,
-    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "headers": [
       "Ex-Date",
       "Amount"
@@ -157,35 +157,35 @@
     "rows": [
       [
         "04/01/2025",
-        "0.1028"
+        "0.103"
       ],
       [
         "05/01/2025",
-        "0.1041"
+        "0.104"
       ],
       [
         "06/02/2025",
-        "0.0987"
+        "0.099"
       ],
       [
         "07/01/2025",
-        "0.0903"
+        "0.09"
       ],
       [
         "08/01/2025",
-        "0.1056"
+        "0.106"
       ],
       [
         "09/02/2025",
-        "0.0881"
+        "0.088"
       ],
       [
         "10/01/2025",
-        "0.0902"
+        "0.09"
       ],
       [
         "11/03/2025",
-        "0.1012"
+        "0.101"
       ],
       [
         "12/01/2025",
@@ -193,23 +193,23 @@
       ],
       [
         "12/19/2025",
-        "0.0984"
+        "0.098"
       ],
       [
         "02/02/2026",
-        "0.1021"
+        "0.102"
       ],
       [
         "03/02/2026",
-        "0.0927"
+        "0.093"
       ],
       [
         "04/01/2026",
-        "0.0904"
+        "0.09"
       ],
       [
         "05/01/2026",
-        "0.0942"
+        "0.094"
       ],
       [
         "06/01/2026",
@@ -217,7 +217,7 @@
       ],
       [
         "07/01/2026",
-        "0.0962"
+        "0.096"
       ],
       [
         "08/03/2026",
@@ -225,23 +225,23 @@
       ],
       [
         "09/01/2026",
-        "0.0895"
+        "0.09"
       ],
       [
         "10/01/2026",
-        "0.0986"
+        "0.099"
       ],
       [
         "11/02/2026",
-        "0.1036"
+        "0.104"
       ],
       [
         "12/01/2026",
-        "0.0989"
+        "0.099"
       ],
       [
         "12/18/2026",
-        "0.0956"
+        "0.096"
       ]
     ]
   },
@@ -264,8 +264,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 471,
-    "asOf": "Dec 18 2026",
+    "totalRows": 472,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

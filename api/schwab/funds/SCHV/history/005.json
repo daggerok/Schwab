@@ -2,7 +2,7 @@
   "ticker": "SCHV",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4279,
+  "totalRows": 4280,
   "headers": [
     "Date",
     "Close",
@@ -1683,6 +1683,12 @@
       "Close": "33.38999938964844",
       "Adj Close": "33.39",
       "Volume": "4719400"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "33.470001220703125",
+      "Adj Close": "33.47",
+      "Volume": "3784328"
     }
   ]
 }

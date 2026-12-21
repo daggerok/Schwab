@@ -15,7 +15,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCUS",
     "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCUS_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -38,14 +38,14 @@
     "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$24.99",
-    "value": 24.99,
-    "asOfDate": "Dec 18 2026",
+    "display": "$24.97",
+    "value": 24.97,
+    "asOfDate": "Dec 21 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "-0.37%",
-    "value": -0.37,
+    "display": "0.01%",
+    "value": 0.01,
     "asOfDate": "Dec 18 2026",
     "source": "official product page Quote Details"
   },
@@ -58,8 +58,8 @@
   "fundFacts": {
     "sharesOutstanding": 10300000,
     "portfolioTurnover": 61.87,
-    "publishedTotalHoldings": 132,
-    "bidAskMidpoint": 25.04
+    "publishedTotalHoldings": 131,
+    "bidAskMidpoint": 24.98
   },
   "yields": {
     "dividendYield": 3.92,
@@ -80,8 +80,8 @@
       "mo1Text": "0.24%",
       "mo3": 0.77,
       "mo3Text": "0.77%",
-      "qtd": 0.88,
-      "qtdText": "0.88%",
+      "qtd": 0.8,
+      "qtdText": "0.80%",
       "ytd": 3.04,
       "ytdText": "3.04%",
       "yr1": 3.41,
@@ -149,7 +149,7 @@
     "frequency": "Monthly",
     "frequencyCode": "01 - Monthly",
     "paymentsPerYear": 12,
-    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
+    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
     "headers": [
       "Ex-Date",
       "Amount"
@@ -157,35 +157,35 @@
     "rows": [
       [
         "10/01/2024",
-        "0.1332"
+        "0.133"
       ],
       [
         "11/01/2024",
-        "0.1016"
+        "0.102"
       ],
       [
         "12/02/2024",
-        "0.0891"
+        "0.089"
       ],
       [
         "12/20/2024",
-        "0.0831"
+        "0.083"
       ],
       [
         "02/03/2025",
-        "0.1097"
+        "0.11"
       ],
       [
         "03/03/2025",
-        "0.0833"
+        "0.083"
       ],
       [
         "04/01/2025",
-        "0.0819"
+        "0.082"
       ],
       [
         "05/01/2025",
-        "0.0854"
+        "0.085"
       ],
       [
         "06/02/2025",
@@ -193,11 +193,11 @@
       ],
       [
         "07/01/2025",
-        "0.0843"
+        "0.084"
       ],
       [
         "08/01/2025",
-        "0.0972"
+        "0.097"
       ],
       [
         "09/02/2025",
@@ -205,7 +205,7 @@
       ],
       [
         "10/01/2025",
-        "0.0863"
+        "0.086"
       ],
       [
         "11/03/2025",
@@ -213,15 +213,15 @@
       ],
       [
         "12/01/2025",
-        "0.0776"
+        "0.078"
       ],
       [
         "12/19/2025",
-        "0.0816"
+        "0.082"
       ],
       [
         "02/02/2026",
-        "0.0866"
+        "0.087"
       ],
       [
         "03/02/2026",
@@ -229,43 +229,43 @@
       ],
       [
         "04/01/2026",
-        "0.0767"
+        "0.077"
       ],
       [
         "05/01/2026",
-        "0.0822"
+        "0.082"
       ],
       [
         "06/01/2026",
-        "0.0795"
+        "0.08"
       ],
       [
         "07/01/2026",
-        "0.0814"
+        "0.081"
       ],
       [
         "08/03/2026",
-        "0.0879"
+        "0.088"
       ],
       [
         "09/01/2026",
-        "0.0791"
+        "0.079"
       ],
       [
         "10/01/2026",
-        "0.0819"
+        "0.082"
       ],
       [
         "11/02/2026",
-        "0.0907"
+        "0.091"
       ],
       [
         "12/01/2026",
-        "0.0834"
+        "0.083"
       ],
       [
         "12/18/2026",
-        "0.0825"
+        "0.083"
       ]
     ]
   },
@@ -279,15 +279,15 @@
     "asOf": "Dec 17 2026",
     "source": "schwabassetmanagement.com full holdings CSV export (SCUS_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 132
+    "publishedTotalHoldings": 131
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 591,
-    "asOf": "Dec 18 2026",
+    "totalRows": 592,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

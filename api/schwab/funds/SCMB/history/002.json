@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1051,
+  "totalRows": 1052,
   "headers": [
     "Date",
     "Close",
@@ -315,6 +315,12 @@
       "Close": "24.389999389648438",
       "Adj Close": "24.39",
       "Volume": "9465400"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "24.31999969482422",
+      "Adj Close": "24.32",
+      "Volume": "7360938"
     }
   ]
 }
