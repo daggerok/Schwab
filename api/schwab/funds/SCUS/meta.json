@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/scus",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/scus",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCUS/SCUS_FundHoldings_2026-12-17.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCUS/SCUS_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCUS/SCUS_NAV_History.CSV",
@@ -35,7 +35,7 @@
   "nav": {
     "display": "$24.99",
     "value": 24.99,
-    "asOfDate": "Dec 18 2026"
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
     "display": "$24.97",
@@ -46,13 +46,13 @@
   "premiumDiscount": {
     "display": "0.01%",
     "value": 0.01,
-    "asOfDate": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
     "display": "$257.37 M",
-    "value": 257366796.35,
-    "asOfDate": "Dec 18 2026",
+    "value": 257371567.04,
+    "asOfDate": "Dec 21 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
@@ -67,9 +67,9 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "Distribution Yield (TTM) published on the official product page as of Nov 30 2026",
     "distributionRate": 3.92,
-    "secYield": 4.42,
-    "secYieldText": "4.42%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 17 2026"
+    "secYield": 4.44,
+    "secYieldText": "4.44%",
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 18 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
