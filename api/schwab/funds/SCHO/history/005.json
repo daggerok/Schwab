@@ -2,7 +2,7 @@
   "ticker": "SCHO",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4120,
+  "totalRows": 4121,
   "headers": [
     "Date",
     "Close",
@@ -729,6 +729,12 @@
       "Close": "23.81999969482422",
       "Adj Close": "23.82",
       "Volume": "4746400"
+    },
+    {
+      "Date": "Dec 22 2026",
+      "Close": "23.825000762939453",
+      "Adj Close": "23.83",
+      "Volume": "2622819"
     }
   ]
 }

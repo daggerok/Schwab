@@ -38,14 +38,14 @@
     "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$21.55",
-    "value": 21.55,
-    "asOfDate": "Dec 21 2026",
+    "display": "$21.54",
+    "value": 21.544,
+    "asOfDate": "Dec 22 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "0.04%",
-    "value": 0.04,
+    "display": "0.02%",
+    "value": 0.02,
     "asOfDate": "Dec 21 2026",
     "source": "official product page Quote Details"
   },
@@ -59,7 +59,7 @@
     "sharesOutstanding": 526700000,
     "portfolioTurnover": 37.94,
     "publishedTotalHoldings": 2425,
-    "bidAskMidpoint": 21.58
+    "bidAskMidpoint": 21.54
   },
   "yields": {
     "dividendYield": 5.23,
@@ -80,8 +80,8 @@
       "mo1Text": "0.13%",
       "mo3": -0.72,
       "mo3Text": "-0.72%",
-      "qtd": 2.32,
-      "qtdText": "2.32%",
+      "qtd": 2.29,
+      "qtdText": "2.29%",
       "ytd": -1.17,
       "ytdText": "-1.17%",
       "yr1": -1.29,
@@ -532,8 +532,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1808,
-    "asOf": "Dec 21 2026",
+    "totalRows": 1809,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
