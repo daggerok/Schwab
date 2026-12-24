@@ -2,7 +2,7 @@
   "ticker": "FNDX",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3360,
+  "totalRows": 3361,
   "headers": [
     "Date",
     "Close",
@@ -2169,6 +2169,12 @@
       "Close": "31.75",
       "Adj Close": "31.75",
       "Volume": "3682100"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "32.02000045776367",
+      "Adj Close": "32.02",
+      "Volume": "2022160"
     }
   ]
 }

@@ -40,12 +40,12 @@
   "marketPrice": {
     "display": "$24.45",
     "value": 24.45,
-    "asOfDate": "Dec 23 2026",
+    "asOfDate": "Dec 24 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
   "premiumDiscount": {
-    "display": "0.06%",
-    "value": 0.06,
+    "display": "0.09%",
+    "value": 0.09,
     "asOfDate": "Dec 23 2026",
     "source": "official product page Quote Details"
   },
@@ -58,8 +58,8 @@
   "fundFacts": {
     "sharesOutstanding": 82000000,
     "portfolioTurnover": 109.2,
-    "publishedTotalHoldings": 627,
-    "bidAskMidpoint": 24.44
+    "publishedTotalHoldings": 628,
+    "bidAskMidpoint": 24.45
   },
   "yields": {
     "dividendYield": 4.63,
@@ -257,15 +257,15 @@
     "asOf": "Dec 17 2026",
     "source": "schwabassetmanagement.com full holdings CSV export (SCCR_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 627
+    "publishedTotalHoldings": 628
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 474,
-    "asOf": "Dec 23 2026",
+    "totalRows": 475,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
