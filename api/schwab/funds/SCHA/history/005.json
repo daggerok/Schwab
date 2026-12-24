@@ -2,7 +2,7 @@
   "ticker": "SCHA",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4310,
+  "totalRows": 4311,
   "headers": [
     "Date",
     "Close",
@@ -1865,10 +1865,16 @@
       "Volume": "3940300"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "31.59000015258789",
+      "Adj Close": "31.59",
+      "Volume": "2886400"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "31.760000228881836",
       "Adj Close": "31.76",
-      "Volume": "2166731"
+      "Volume": "2166700"
     }
   ]
 }

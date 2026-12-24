@@ -2,7 +2,7 @@
   "ticker": "SGVT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 385,
+  "totalRows": 386,
   "headers": [
     "Date",
     "Close",
@@ -2315,10 +2315,16 @@
       "Volume": "421600"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "100.44000244140625",
+      "Adj Close": "100.44",
+      "Volume": "452600"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "100.46499633789062",
       "Adj Close": "100.46",
-      "Volume": "284690"
+      "Volume": "284700"
     }
   ]
 }

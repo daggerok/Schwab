@@ -2,7 +2,7 @@
   "ticker": "SCHX",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4310,
+  "totalRows": 4311,
   "headers": [
     "Date",
     "Close",
@@ -1865,10 +1865,16 @@
       "Volume": "16547400"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "28.729999542236328",
+      "Adj Close": "28.73",
+      "Volume": "18834200"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "28.959999084472656",
       "Adj Close": "28.96",
-      "Volume": "11898066"
+      "Volume": "11904100"
     }
   ]
 }

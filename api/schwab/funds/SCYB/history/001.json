@@ -2,7 +2,7 @@
   "ticker": "SCYB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 868,
+  "totalRows": 869,
   "headers": [
     "Date",
     "Close",
@@ -5213,10 +5213,16 @@
       "Volume": "922100"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "24.700000762939453",
+      "Adj Close": "24.7",
+      "Volume": "917000"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "24.770000457763672",
       "Adj Close": "24.77",
-      "Volume": "1056692"
+      "Volume": "1060700"
     }
   ]
 }

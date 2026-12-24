@@ -2,7 +2,7 @@
   "ticker": "SCHG",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4269,
+  "totalRows": 4270,
   "headers": [
     "Date",
     "Close",
@@ -1619,10 +1619,16 @@
       "Volume": "10250600"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "33.220001220703125",
+      "Adj Close": "33.22",
+      "Volume": "8228500"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "33.540000915527344",
       "Adj Close": "33.54",
-      "Volume": "7008671"
+      "Volume": "7022800"
     }
   ]
 }

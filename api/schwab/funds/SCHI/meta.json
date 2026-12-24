@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schi",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schi",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 22 2026",
+    "productPageAsOf": "Dec 23 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHI/SCHI_FundHoldings_2026-12-17.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHI/SCHI_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHI/SCHI_NAV_History.CSV",
@@ -35,7 +35,7 @@
   "nav": {
     "display": "$21.55",
     "value": 21.55,
-    "asOfDate": "Dec 22 2026"
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
     "display": "$21.56",
@@ -46,17 +46,17 @@
   "premiumDiscount": {
     "display": "-0.03%",
     "value": -0.03,
-    "asOfDate": "Dec 22 2026",
+    "asOfDate": "Dec 23 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$11.35 B",
-    "value": 11348593052.89,
-    "asOfDate": "Dec 22 2026",
+    "display": "$11.36 B",
+    "value": 11356817171.05,
+    "asOfDate": "Dec 23 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 526700000,
+    "sharesOutstanding": 527000000,
     "portfolioTurnover": 37.94,
     "publishedTotalHoldings": 2425,
     "bidAskMidpoint": 21.54
@@ -69,7 +69,7 @@
     "distributionRate": 5.23,
     "secYield": 5.98,
     "secYieldText": "5.98%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 21 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 22 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -532,7 +532,7 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1809,
+    "totalRows": 1810,
     "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }

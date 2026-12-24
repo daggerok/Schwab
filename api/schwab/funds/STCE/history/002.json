@@ -2,7 +2,7 @@
   "ticker": "STCE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1101,
+  "totalRows": 1102,
   "headers": [
     "Date",
     "Close",
@@ -611,10 +611,16 @@
       "Volume": "53600"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "34.742000579833984",
+      "Adj Close": "34.74",
+      "Volume": "39600"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "35.369998931884766",
       "Adj Close": "35.37",
-      "Volume": "33543"
+      "Volume": "33500"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "FNDE",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3359,
+  "totalRows": 3360,
   "headers": [
     "Date",
     "Close",
@@ -2159,10 +2159,16 @@
       "Volume": "3922800"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "37.08000183105469",
+      "Adj Close": "37.08",
+      "Volume": "3557800"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "37.2400016784668",
       "Adj Close": "37.24",
-      "Volume": "3365778"
+      "Volume": "3365800"
     }
   ]
 }

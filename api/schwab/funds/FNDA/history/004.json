@@ -2,7 +2,7 @@
   "ticker": "FNDA",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3359,
+  "totalRows": 3360,
   "headers": [
     "Date",
     "Close",
@@ -2159,10 +2159,16 @@
       "Volume": "1510500"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "34.31999969482422",
+      "Adj Close": "34.32",
+      "Volume": "1928700"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "34.529998779296875",
       "Adj Close": "34.53",
-      "Volume": "1031369"
+      "Volume": "1032400"
     }
   ]
 }

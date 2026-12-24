@@ -2,7 +2,7 @@
   "ticker": "SCHY",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1420,
+  "totalRows": 1421,
   "headers": [
     "Date",
     "Close",
@@ -2525,10 +2525,16 @@
       "Volume": "876700"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "32.029998779296875",
+      "Adj Close": "32.03",
+      "Volume": "597800"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "32.2400016784668",
       "Adj Close": "32.24",
-      "Volume": "573689"
+      "Volume": "573700"
     }
   ]
 }

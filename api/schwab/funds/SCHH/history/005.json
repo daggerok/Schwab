@@ -2,7 +2,7 @@
   "ticker": "SCHH",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4009,
+  "totalRows": 4010,
   "headers": [
     "Date",
     "Close",
@@ -59,10 +59,16 @@
       "Volume": "10925400"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "23.540000915527344",
+      "Adj Close": "23.54",
+      "Volume": "10564000"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "23.780000686645508",
       "Adj Close": "23.78",
-      "Volume": "10300994"
+      "Volume": "10301000"
     }
   ]
 }

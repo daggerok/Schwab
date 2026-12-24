@@ -2,7 +2,7 @@
   "ticker": "FNDB",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3359,
+  "totalRows": 3360,
   "headers": [
     "Date",
     "Close",
@@ -2159,10 +2159,16 @@
       "Volume": "213400"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "30.639999389648438",
+      "Adj Close": "30.64",
+      "Volume": "196500"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "30.809999465942383",
       "Adj Close": "30.81",
-      "Volume": "156855"
+      "Volume": "156900"
     }
   ]
 }
