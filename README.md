@@ -73,13 +73,13 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `cagr3y` / `cagr5y` / `cagr10y` - published annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized -> *SI Ann.*; derived only when the history spans at least one year
-- `dividendYield` - 12-month trailing yield or indicated yield (regular distributions of a year / last close), an estimate when derived from market price
+- `dividendYield` - 12-month trailing yield or indicated yield (latest distribution x frequency / price), an estimate when derived from market price
 - `dividendYieldBasis` - short code for the definition behind `dividendYield`, `null` exactly when `dividendYield` is `null`:
 
   | Code | Meaning for Schwab |
   | --- | --- |
   | `official-trailing-12m` | the `Distribution Yield (TTM)` published on the official product page (also when a missing page section keeps the previously published value) |
-  | `indicated` | updater estimate: regular distributions of a year / last close, used when the page publishes no yield |
+  | `indicated` | updater estimate: latest distribution x inferred payments per year / NAV or price, used when the page publishes no yield |
   | `official-other` | a yield carried over from an older index row whose origin was not recorded |
   | `official-distribution-rate`, `computed-trailing-12m` | not produced for this brand |
 
