@@ -100,6 +100,7 @@ type FundRow = TableRow & {
 type WatchlistRow = TableRow & {
   key: string;
   symbol: string;
+  ticker: string;
   name: string;
   funds: string[];
   fundCount: number;
@@ -278,7 +279,7 @@ const metaInFlight: Map<string, Promise<any>> = new Map();
 const holdingsChains: Map<string, Promise<void>> = new Map();
 const holdingsComplete = new Set<string>();
 const holdingsInFlight = new Set<string>();
-const holdingsFailed = new Set<string>(); // fetch failed: not complete, retried after the fund is selected again
+const holdingsFailed = new Set<string>(); // fetch failed: not complete, loaded again by Retry on the Watchlist or when the fund is selected again
 const metaFailures = new Set<string>();
 let watchlistChunkSig = '';
 let watchlistRenderedCount = 0;
@@ -555,14 +556,15 @@ function parseMagnitude(raw: string): Magnitude | null {
   let negative = false;
   const paren = /^\((.*)\)$/.exec(text);
   if (paren) { negative = true; text = paren[1].trim(); }
-  const m = /^([+-]?)\s*([$€£¥]?)\s*([+-]?)\s*(\d[\d,]*(?:\.\d*)?|\.\d+)\s*([kmbtKMBT])?\s*(%|pp|bp|x)?$/.exec(text);
+  // scientific notation has one digit before the point and a short exponent, so a CUSIP such as 03783E100 stays text
+  const m = /^([+-]?)\s*([$€£¥]?)\s*([+-]?)\s*(?:(\d(?:\.\d+)?)e([+-]?\d{1,2})|(\d[\d,]*(?:\.\d*)?|\.\d+)\s*([kmbt])?)\s*(%|pp|bp|x)?$/i.exec(text);
   if (!m) return null;
   if (m[1] === '-' || m[3] === '-') negative = !negative;
-  const digits = m[4].replace(/,/g, '');
-  const scale = m[5] ? MAGNITUDES[m[5].toLowerCase()] : 1;
-  const value = Number(digits) * scale;
+  const digits = m[4] ?? m[6].replace(/,/g, '');
+  const scale = m[5] ? 10 ** Number(m[5]) : m[7] ? MAGNITUDES[m[7].toLowerCase()] : 1;
+  const value = m[5] ? Number(`${digits}e${m[5]}`) : Number(digits) * scale;
   if (!Number.isFinite(value)) return null;
-  return { value: negative ? -value : value, decimals: digits.includes('.') ? digits.length - digits.indexOf('.') - 1 : 0, scale, percent: m[6] === '%', currency: m[2] !== '' };
+  return { value: negative ? -value : value, decimals: digits.includes('.') ? digits.length - digits.indexOf('.') - 1 : 0, scale, percent: m[8] === '%', currency: m[2] !== '' };
 }
 
 /** The sortable and filterable number behind a cell text for its column type; NaN when there is none. */
@@ -605,10 +607,24 @@ function detectColType(samples: string[]): ColType {
 
 // ---- filter expressions ---------------------------------------------------------
 
+/**
+ * A comma inside a number of a numeric column, 1,000 or $1,234.50, is part of it, not an OR: one to three digits before, three after.
+ * `5, 100` with a space is still 5 or 100, and `10..50,100..200` two ranges
+ */
+function isThousandsComma(before: string, rest: string): boolean {
+  if (!/(^|\.\.|[^\d.,])[1-9]\d{0,2}(,\d{3})*$/.test(before) || !/^,\d{3}(?!\d)/.test(rest)) return false;
+  return !(before.includes('..') && /^[\d,.]*?\.\./.test(rest));
+}
+
 type FilterToken = { op: string; text: string; neg: boolean; quoted: boolean; regex: boolean; flags: string };
 
-/** Splits an expression into AND tokens grouped by commas (OR groups); quotes keep spaces, !/>= prefixes may precede a quote. */
-function tokenizeFilter(input: string): FilterToken[][] {
+/**
+ * Splits an expression into AND tokens grouped by commas (OR groups); quotes keep spaces, !/>= prefixes may precede a quote.
+ * A bare and or && is a space (AND), a bare or or || a comma (OR), any case (owner 2026-12-08: "instead of ' ' just
+ * space ' and ' or ' && ' and instead of ', ' just ' or ' or ' || '"); quoted ("or") they are the words themselves
+ */
+function tokenizeFilter(input: string, type: ColType = 'string'): FilterToken[][] {
+  const numeric = type === 'number' || type === 'percent' || type === 'currency';
   const groups: FilterToken[][] = [[]];
   let i = 0;
   const length = input.length;
@@ -641,7 +657,7 @@ function tokenizeFilter(input: string): FilterToken[][] {
       }
     }
     if (!quoted && !regex) {
-      while (i < length && input[i] !== ' ' && input[i] !== '\t' && input[i] !== ',') { text += input[i]; i += 1; }
+      while (i < length && input[i] !== ' ' && input[i] !== '\t' && (input[i] !== ',' || numeric && isThousandsComma(text, input.slice(i)))) { text += input[i]; i += 1; }
     }
     const word = !neg && prefix === '' && !quoted && !regex ? text.toLowerCase() : '';
     if (word === 'and' || word === '&&') continue;
@@ -664,6 +680,25 @@ function startOfUtcDay(ms: number): number {
   return Math.floor(ms / FILTER_DAY_MS) * FILTER_DAY_MS;
 }
 
+/**
+ * The wall clock of the browser as UTC milliseconds, the way a written date or time is read: at 20:30 in New York the
+ * words today, yesterday and now mean the New York day and hour, not the UTC ones (already tomorrow there)
+ */
+function wallClockNow(at: Date = new Date()): number {
+  return at.getTime() - at.getTimezoneOffset() * 60000;
+}
+
+/** A UTC midnight moved by whole months; a day the month does not have is its last day (March 31 minus 1 month is February 28). */
+function shiftMonths(ms: number, months: number): number {
+  const date = new Date(ms);
+  const day = date.getUTCDate();
+  date.setUTCDate(1);
+  date.setUTCMonth(date.getUTCMonth() + months);
+  const lastDay = new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth() + 1, 0)).getUTCDate();
+  date.setUTCDate(Math.min(day, lastDay));
+  return date.getTime();
+}
+
 /** A written date or time as the half-open interval [lo, hi) it denotes (2024 is the whole year); null when it is not valid for the column type. */
 function temporalInterval(text: string, type: ColType, now: number): Interval | null {
   const word = text.trim().toLowerCase();
@@ -681,12 +716,8 @@ function temporalInterval(text: string, type: ColType, now: number): Interval | 
   const relative = /^([+-]?)(\d+)\s*([dwmy])$/.exec(word);
   if (relative) {
     const amount = (relative[1] === '-' ? -1 : 1) * Number(relative[2]);
-    const base = new Date(today);
-    if (relative[3] === 'd') base.setUTCDate(base.getUTCDate() + amount);
-    else if (relative[3] === 'w') base.setUTCDate(base.getUTCDate() + amount * 7);
-    else if (relative[3] === 'm') base.setUTCMonth(base.getUTCMonth() + amount);
-    else base.setUTCFullYear(base.getUTCFullYear() + amount);
-    const lo = base.getTime();
+    const unit = relative[3];
+    const lo = unit === 'd' ? today + amount * FILTER_DAY_MS : unit === 'w' ? today + amount * 7 * FILTER_DAY_MS : shiftMonths(today, unit === 'm' ? amount : amount * 12);
     return { lo, hi: lo + FILTER_DAY_MS };
   }
   let m = /^(\d{4})$/.exec(word);
@@ -722,7 +753,8 @@ function compileCondition(token: FilterToken, type: ColType, now: number): Condi
   if (!token.quoted && !token.regex && token.op === '' && text === '?') return { kind: 'empty', neg: token.neg };
   if (type === 'string') {
     if (token.regex) {
-      try { return { kind: 'text', mode: 'regex', value: text, re: new RegExp(text, token.flags === '' ? 'i' : token.flags), neg: token.neg }; } catch { return `invalid regular expression /${text}/`; }
+      const flags = token.flags.replace(/[gy]/g, ''); // g and y keep a position between cells and skip matches
+      try { return { kind: 'text', mode: 'regex', value: text, re: new RegExp(text, flags === '' ? 'i' : flags), neg: token.neg }; } catch { return `invalid regular expression /${text}/`; }
     }
     const lower = text.toLowerCase();
     if (token.op === '=' || token.op === '==') return { kind: 'text', mode: 'exact', value: lower, re: null, neg: token.neg };
@@ -793,9 +825,9 @@ function evalCondition(condition: Condition, type: ColType, num: number, text: s
 }
 
 /** Compiles a filter expression for a column type. `text` passed to test() must be lower-case; `num` is NaN when unavailable. Null for an empty expression. */
-function compileFilter(input: string, type: ColType, now: number = Date.now()): CompiledFilter | null {
+function compileFilter(input: string, type: ColType, now: number = wallClockNow()): CompiledFilter | null {
   if (input.trim() === '') return null;
-  const groups = tokenizeFilter(input);
+  const groups = tokenizeFilter(input, type);
   if (!groups.length) return null;
   const compiled: Condition[][] = [];
   for (const group of groups) {
@@ -879,7 +911,7 @@ function typeOverrideFor(scope: string, key: string): ColType | undefined {
 
 /** Signature of a scope's filters and type overrides, for the memoized views. */
 function columnFilterSig(scope: string): string {
-  return JSON.stringify([columnFilterState.filters[scope] || {}, columnFilterState.typeOverrides[scope] || {}, Math.floor(Date.now() / 86400000)]);
+  return JSON.stringify([columnFilterState.filters[scope] || {}, columnFilterState.typeOverrides[scope] || {}, startOfUtcDay(wallClockNow())]);
 }
 
 /**
@@ -1209,7 +1241,7 @@ function bindColumnFilterEvents(): void {
 
 const FUND_FILTER_COLUMNS: FilterColumn[] = [
   { key: 'ticker', label: 'Ticker', numeric: false, text: (fund: any) => String((fund.ticker) ?? ''), extraClass: 'catalog-sticky-col catalog-sticky-ticker' },
-  { key: 'name', label: 'Fund Name', numeric: false, text: (fund: any) => String((fund.name) ?? '') },
+  { key: 'name', label: 'Fund Name', numeric: false, text: (fund: any) => fundNameText(fund.name, fund) },
   { key: 'category', label: 'Type', numeric: false, text: (fund: any) => String((categoryLabel(fund.category)) ?? '') },
   { key: 'navValue', label: 'NAV', numeric: true, text: (fund: any) => String((fund.nav || '—') ?? ''), value: (fund: any) => fund.navValue },
   { key: 'range52w', label: '52W Range', numeric: true, text: (fund: any) => range52wText(fund.range52w), value: (fund: any) => fund.range52w },
@@ -2211,7 +2243,7 @@ function toCsv(rows: string[][]): string {
 }
 
 function exportFileName(scope: string, extension: string): string {
-  const stamp = new Date().toISOString().slice(0, 10);
+  const stamp = new Date(wallClockNow()).toISOString().slice(0, 10); // the day of the browser clock
   return `schwab-${scope.toLowerCase().replace(/\s+/g, '-')}-${stamp}.${extension}`;
 }
 
@@ -2269,6 +2301,7 @@ function normalizeFundRow(fund: IndexFund): FundRow {
     fund.exchange, fund.inceptionDate, fund.asOfDate, monthEnd.asOfDate,
     fund.distributions && fund.distributions.frequency, metrics.dividendYieldText, metrics.secYieldText,
     fund.cusip, fund.isin,
+    closedFundText(row),
   ].map(value => String(value ?? '').toLowerCase()).join(' ');
   return row;
 }
@@ -2349,7 +2382,7 @@ async function fetchPage(ticker: string, pagePath: string): Promise<{ headers: s
   const page = await fetchJson(`./api/schwab/funds/${encodeURIComponent(ticker)}/${path}`);
   const headers: string[] = Array.isArray(page.headers) ? page.headers : [];
   const rows: any[] = Array.isArray(page.rows) ? page.rows : [];
-  return { headers, rows: rows.map(row => headers.map(header => String(row[header] ?? ''))) };
+  return { headers, rows: rows.map(row => headers.map((header, index) => String((Array.isArray(row) ? row[index] : row && row[header]) ?? ''))) }; // objects keyed by the header, or arrays in header order (iShares)
 }
 
 /** Loads the first page of a paginated sheet and prepares lazy appending. */
@@ -3146,7 +3179,7 @@ function renderFundsTable(): void {
             </div>
           </td>
           <td class="catalog-sticky-col catalog-sticky-ticker py-2.5 px-4 font-mono font-semibold text-blue-600 dark:text-blue-400">${escapeHtml(fund.ticker)}</td>
-          <td class="py-2.5 px-4 text-slate-700 dark:text-slate-300 font-medium" title="${escapeHtml(fund.name)}">${escapeHtml(fund.name)}</td>
+          <td class="py-2.5 px-4 text-slate-700 dark:text-slate-300 font-medium" title="${escapeHtml(fund.name)}">${escapeHtml(fund.name)}${closedBadgeHtml(fund)}</td>
           <td class="py-2.5 px-4 text-slate-600 dark:text-slate-300">${escapeHtml(categoryLabel(fund.category))}</td>
           <td class="py-2.5 px-4 text-right font-mono text-slate-700 dark:text-slate-300">${escapeHtml(fund.nav || '—')}</td>
           ${range52wCellHtml(fund.metrics, 'py-2.5 px-4 text-right font-mono text-slate-700 dark:text-slate-300')}
@@ -3209,36 +3242,318 @@ function cleanKeyPart(value: unknown): string {
   return text.toUpperCase();
 }
 
-/**
- * Documented dedupe key fallback order (docs/ui-contract.md §5):
- * Ticker -> CUSIP -> ISIN -> Identifier/Security ID -> SEDOL/FIGI -> Name.
- * Keys are namespaced (T:/C:/I:/D:/S:/N:) so identifier values can never
- * collide with tickers. Numeric local listing tickers (e.g. 005930) are
- * valid tickers, not placeholders. Rows are never aggressively dropped:
- * bonds without exchange tickers, cash positions, derivatives and zero-weight
- * holdings all resolve to a key (the name being the last resort).
- */
-function positionDedupeKey(row: Record<string, unknown>): { key: string; shown: string } | null {
-  const first = (...values: unknown[]): string => {
-    for (const value of values) {
-      const clean = cleanKeyPart(value);
-      if (clean) return clean;
+// ---- security identity of a holding (ETF-C3): the Watchlist merges rows of one security, never rows that only share a ticker ----
+
+/** Value of an identifier character: 0-9, then A-Z as 10..35, then the CUSIP extras * @ # (-1 for anything else). */
+function idCharValue(c: string): number {
+  return '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ*@#'.indexOf(c);
+}
+
+/** A 9-character CUSIP (or CINS) with a valid check digit. */
+function isCusip(text: string): boolean {
+  if (!/^[0-9A-Z*@#]{8}[0-9]$/.test(text)) return false;
+  let sum = 0;
+  for (let i = 0; i < 8; i++) {
+    const value = idCharValue(text.charAt(i)) * (i % 2 ? 2 : 1);
+    sum += Math.floor(value / 10) + (value % 10);
+  }
+  return (10 - (sum % 10)) % 10 === Number(text.charAt(8));
+}
+
+/** A 12-character ISIN: country, 9-character national code, Luhn check digit over the letters expanded to numbers. */
+function isIsin(text: string): boolean {
+  if (!/^[A-Z]{2}[0-9A-Z]{9}[0-9]$/.test(text)) return false;
+  let digits = '';
+  for (let i = 0; i < text.length; i++) digits += String(idCharValue(text.charAt(i)));
+  let sum = 0;
+  for (let i = 0; i < digits.length; i++) {
+    let digit = Number(digits.charAt(digits.length - 1 - i));
+    if (i % 2) {
+      digit *= 2;
+      if (digit > 9) digit -= 9;
     }
-    return '';
+    sum += digit;
+  }
+  return sum % 10 === 0;
+}
+
+/** A 7-character SEDOL (no vowels) with a valid check digit. */
+function isSedol(text: string): boolean {
+  if (!/^[0-9B-DF-HJ-NP-TV-Z]{6}[0-9]$/.test(text)) return false;
+  const weights = [1, 3, 1, 7, 3, 9, 1];
+  let sum = 0;
+  for (let i = 0; i < 7; i++) sum += idCharValue(text.charAt(i)) * weights[i];
+  return sum % 10 === 0;
+}
+
+/** A 12-character FIGI (BBG prefix, no vowels). */
+function isFigi(text: string): boolean {
+  return /^BBG[0-9B-DF-HJ-NP-TV-Z]{8}[0-9]$/.test(text);
+}
+
+const identifierKeyCache: Map<string, string[]> = new Map();
+
+/**
+ * Namespaced keys of one identifier cell (already cleaned and upper case), recognized by format and check digit whatever
+ * column it came from (Vanguard's CUSIP column also holds SEDOLs and ISINs): `C:` CUSIP, `I:` ISIN, `F:` FIGI, `S:` SEDOL.
+ * A U.S. or Canadian ISIN, or one built on a CINS, also gives its CUSIP, a British or Irish one its SEDOL, so brands that
+ * publish different identifiers of one security still meet. All-digit CUSIPs and SEDOLs that lost a leading zero in a
+ * spreadsheet are padded back. Anything else (cash lines, option symbols, swaps, internal codes) gives none.
+ */
+function identifierKeys(text: string): string[] {
+  const cached = identifierKeyCache.get(text);
+  if (cached) return cached;
+  let keys: string[] = [];
+  if (isFigi(text)) keys = [`F:${text}`];
+  else if (isIsin(text)) {
+    keys = [`I:${text}`];
+    const national = text.slice(2, 11);
+    if ((/^(US|CA)/.test(text) || /^[A-Z]/.test(national)) && isCusip(national)) keys.push(`C:${national}`);
+    if (/^(GB|IE|GG|JE|IM)00/.test(text) && isSedol(text.slice(4, 11))) keys.push(`S:${text.slice(4, 11)}`);
+  } else if (isCusip(text)) keys = [`C:${text}`];
+  else if (/^\d{8}$/.test(text) && isCusip(`0${text}`)) keys = [`C:0${text}`];
+  else if (isSedol(text)) keys = [`S:${text}`];
+  else if (/^\d{6}$/.test(text) && isSedol(`0${text}`)) keys = [`S:0${text}`];
+  identifierKeyCache.set(text, keys);
+  return keys;
+}
+
+/** Cells that may hold a security identifier, in the order their values are tried. */
+const SECURITY_ID_COLUMNS = ['CUSIP', 'ISIN', 'FIGI', 'SEDOL', 'Identifier', 'Security ID'];
+
+/** Legal-form and share-class words dropped from a name before the ticker+name match. */
+const NAME_NOISE_WORDS = ['INC', 'INCORPORATED', 'CORP', 'CORPORATION', 'CO', 'COMPANY', 'LTD', 'LIMITED', 'PLC', 'LLC', 'THE', 'CL', 'CLASS', 'COM', 'COMMON', 'STOCK', 'SHS', 'SHARES', 'ORD', 'NPV'];
+
+const securityNameCache: Map<string, string> = new Map();
+
+/** Name in one spelling for the ticker+name match: upper case, no punctuation or legal-form words (Apple Inc. = APPLE INC). */
+function securityNameKey(name: string): string {
+  const cached = securityNameCache.get(name);
+  if (cached !== undefined) return cached;
+  const key = name.toUpperCase().replace(/&/g, ' AND ').split(/[^A-Z0-9]+/).filter(word => word && NAME_NOISE_WORDS.indexOf(word) < 0).join(' ');
+  securityNameCache.set(name, key);
+  return key;
+}
+
+/** Asset classes of debt (bonds, notes, bills, loans, mortgage and asset-backed) in the brands' Asset Class or Asset Category cells, N-PORT codes included. */
+const DEBT_CLASS = /\b(fixed income|bonds?|treasur\w*|debt|dbt|notes?|bills?|govt|government|municipal|muni|loans?|lon|mbs|abs|cmo|remic|agency|sovereign|yankee|mortgage|asset backed|fnma|fhlmc|gnma|umbs)\b/i;
+
+const debtClassCache: Map<string, boolean> = new Map();
+
+/** True for a debt row: a debt asset class, a coupon or a maturity date. Its ticker is the issuer's, so it never meets the issuer's stock by ticker and name. */
+function isDebtRow(cells: Record<string, unknown>): boolean {
+  const classes = [cells['Asset Class'], cells['Asset Category'], cells['Security Type'], cells.Type];
+  for (let i = 0; i < classes.length; i++) {
+    const text = String(classes[i] ?? '');
+    if (!text) continue;
+    let debt = debtClassCache.get(text);
+    if (debt === undefined) {
+      debt = DEBT_CLASS.test(text);
+      debtClassCache.set(text, debt);
+    }
+    if (debt) return true;
+  }
+  const coupon = cleanKeyPart(cells.Coupon) || cleanKeyPart(cells['Coupon (%)']);
+  if (coupon && Number.isFinite(Number(coupon.replace(/[%,\s]/g, '')))) return true;
+  return /\d/.test(cleanKeyPart(cells.Maturity) || cleanKeyPart(cells['Maturity Date']));
+}
+
+/** Ticker in one spelling for the ticker+name match: BRK/B, BRK.B, BRK-B are one; U.S. exchange codes (AAPL UW, NVDA.O) are dropped. */
+function securityTickerKey(ticker: string): string {
+  return ticker.replace(/\.(O|N|OQ)$/, '').replace(/[\s./-]+/g, ' ').replace(/ (US|UN|UW|UQ|UR|UA|UP|UF|UV)$/, '').trim();
+}
+
+/** Watchlist identity of one holding row: `key` merges rows, `shown` is the Ticker cell, `ticker` the real ticker for Copy Tickers ('' when none). */
+type SecurityKey = { key: string; shown: string; ticker: string };
+
+/**
+ * Groups holding rows (header -> cell, from object and array pages alike) into securities and returns each row's key.
+ * Rows are one security when they share a CUSIP, ISIN, FIGI or SEDOL (`identifierKeys`). A row without one of those
+ * is matched by its other identifier text (cash lines, option symbols), or else by ticker and name.
+ * Ticker and name (plus debt or not: a bond carries its issuer's ticker) also join identified groups that publish
+ * different identifier kinds (one brand only SEDOLs, another only CUSIPs), but only when no two groups of that ticker
+ * and name disagree on a CUSIP, ISIN or SEDOL (FIGIs are not compared: VanEck publishes the composite FIGI of a stock,
+ * Schwab another level of it), and a row without identifiers joins an identified group only when exactly one group has
+ * its ticker and name. A ticker alone never merges anything: Vanguard's `T` on Treasuries stays apart from AT&T,
+ * MRK GY from MRK, 000100 of Yuhan from 000100 of TCL. The key is the group's first identifier (CUSIP, else ISIN,
+ * FIGI, SEDOL), the shown text its first ticker (else the identifier, else the name).
+ */
+function securityKeys(rows: Array<Record<string, unknown>>): SecurityKey[] {
+  const count = rows.length;
+  const parent: number[] = new Array(count);
+  // per group root: the first CUSIP, ISIN, SEDOL and FIGI key seen in the group ('' = none)
+  const cusip: string[] = new Array(count);
+  const isin: string[] = new Array(count);
+  const sedol: string[] = new Array(count);
+  const figi: string[] = new Array(count);
+  const strong: boolean[] = new Array(count);
+  const primary: string[] = new Array(count);
+  const pairs: string[] = new Array(count);
+  const tickers: string[] = new Array(count);
+  const names: string[] = new Array(count);
+  const find = (index: number): number => {
+    let root = index;
+    while (parent[root] !== root) root = parent[root];
+    let at = index;
+    while (parent[at] !== root) {
+      const next = parent[at];
+      parent[at] = root;
+      at = next;
+    }
+    return root;
   };
-  const ticker = first(row.Ticker, row.Symbol);
-  if (ticker) return { key: `T:${ticker}`, shown: ticker };
-  const cusip = first(row.CUSIP);
-  if (cusip) return { key: `C:${cusip}`, shown: cusip };
-  const isin = first(row.ISIN);
-  if (isin) return { key: `I:${isin}`, shown: isin };
-  const identifier = first(row.Identifier, row['Security ID']);
-  if (identifier) return { key: `D:${identifier}`, shown: identifier };
-  const sedol = first(row.SEDOL, row.FIGI);
-  if (sedol) return { key: `S:${sedol}`, shown: sedol };
-  const name = String(row.Name ?? row['Security Name'] ?? '').trim();
-  if (name) return { key: `N:${name.toUpperCase()}`, shown: name };
-  return null;
+  const identified = (root: number): boolean => !!(cusip[root] || isin[root] || sedol[root] || figi[root]);
+  const union = (a: number, b: number): void => {
+    const rootA = find(a);
+    const rootB = find(b);
+    if (rootA === rootB) return;
+    const low = rootA < rootB ? rootA : rootB;
+    const high = rootA < rootB ? rootB : rootA;
+    parent[high] = low;
+    if (!cusip[low]) cusip[low] = cusip[high];
+    if (!isin[low]) isin[low] = isin[high];
+    if (!sedol[low]) sedol[low] = sedol[high];
+    if (!figi[low]) figi[low] = figi[high];
+  };
+  const firstByLink: Map<string, number> = new Map();
+  const link = (key: string, index: number): void => {
+    const first = firstByLink.get(key);
+    if (first === undefined) firstByLink.set(key, index);
+    else union(first, index);
+  };
+  for (let i = 0; i < count; i++) {
+    const cells = rows[i];
+    parent[i] = i;
+    cusip[i] = '';
+    isin[i] = '';
+    sedol[i] = '';
+    figi[i] = '';
+    let other = '';
+    for (let c = 0; c < SECURITY_ID_COLUMNS.length; c++) {
+      const raw = cells[SECURITY_ID_COLUMNS[c]];
+      if (raw === undefined || raw === null || raw === '') continue;
+      const value = cleanKeyPart(raw);
+      if (!value) continue;
+      const keys = identifierKeys(value);
+      if (!keys.length && !other) other = value;
+      for (let k = 0; k < keys.length; k++) {
+        const key = keys[k];
+        const kind = key.charAt(0);
+        if (kind === 'C' && !cusip[i]) cusip[i] = key;
+        else if (kind === 'I' && !isin[i]) isin[i] = key;
+        else if (kind === 'S' && !sedol[i]) sedol[i] = key;
+        else if (kind === 'F' && !figi[i]) figi[i] = key;
+      }
+    }
+    const ticker = cleanKeyPart(cells.Ticker) || cleanKeyPart(cells.Symbol);
+    const name = String(cells.Name || cells['Security Name'] || cells.Description || '').trim();
+    const nameKey = securityNameKey(name);
+    strong[i] = identified(i);
+    tickers[i] = ticker;
+    names[i] = name;
+    pairs[i] = ticker ? `P:${securityTickerKey(ticker)}|${nameKey}|${isDebtRow(cells) ? 'debt' : ''}` : '';
+    primary[i] = strong[i] ? '' : other ? `D:${other}` : ticker ? '' : nameKey ? `N:${nameKey}` : '';
+    if (cusip[i]) link(cusip[i], i);
+    if (isin[i]) link(isin[i], i);
+    if (sedol[i]) link(sedol[i], i);
+    if (figi[i]) link(figi[i], i);
+    if (primary[i]) link(primary[i], i);
+  }
+  // ticker and name join identified groups of different identifier kinds, unless two of them disagree (then none join)
+  const groupsByPair: Map<string, number[]> = new Map();
+  for (let i = 0; i < count; i++) {
+    if (!pairs[i] || !strong[i]) continue;
+    const list = groupsByPair.get(pairs[i]);
+    if (list) list.push(i);
+    else groupsByPair.set(pairs[i], [i]);
+  }
+  groupsByPair.forEach(list => {
+    if (list.length < 2) return;
+    let seenCusip = '';
+    let seenIsin = '';
+    let seenSedol = '';
+    for (let n = 0; n < list.length; n++) {
+      const root = find(list[n]);
+      if (cusip[root] && seenCusip && cusip[root] !== seenCusip) return;
+      if (isin[root] && seenIsin && isin[root] !== seenIsin) return;
+      if (sedol[root] && seenSedol && sedol[root] !== seenSedol) return;
+      seenCusip = seenCusip || cusip[root];
+      seenIsin = seenIsin || isin[root];
+      seenSedol = seenSedol || sedol[root];
+    }
+    for (let n = 1; n < list.length; n++) union(list[0], list[n]);
+  });
+  // a row without identifiers joins the one identified group of its ticker and name, else the other such rows
+  const firstWeakByPair: Map<string, number> = new Map();
+  for (let i = 0; i < count; i++) {
+    if (!pairs[i] || strong[i] || identified(find(i))) continue; // its group may already have joined an identified one
+    const list = groupsByPair.get(pairs[i]);
+    const target = list ? find(list[0]) : -1;
+    let unique = target >= 0;
+    for (let n = 1; unique && list && n < list.length; n++) unique = find(list[n]) === target;
+    if (unique) {
+      union(target, i);
+      continue;
+    }
+    const first = firstWeakByPair.get(pairs[i]);
+    if (first === undefined) firstWeakByPair.set(pairs[i], i);
+    else union(first, i);
+  }
+  const byRoot: Array<SecurityKey | undefined> = new Array(count);
+  const groupTicker: string[] = new Array(count);
+  for (let i = 0; i < count; i++) {
+    const root = find(i);
+    if (tickers[i] && !groupTicker[root]) groupTicker[root] = tickers[i];
+  }
+  const out: SecurityKey[] = new Array(count);
+  for (let i = 0; i < count; i++) {
+    const root = find(i);
+    let resolved = byRoot[root];
+    if (!resolved) {
+      const id = cusip[root] || isin[root] || figi[root] || sedol[root] || primary[root];
+      const ticker = groupTicker[root] || '';
+      resolved = { key: id || pairs[root] || `R:${root}`, shown: ticker || id.replace(/^[A-Z]:/, '') || names[root], ticker };
+      byRoot[root] = resolved;
+    }
+    out[i] = resolved;
+  }
+  return out;
+}
+
+/** Copy Tickers of the Watchlist: the real tickers of the shown rows, each once (two securities may show one ticker), never a CUSIP or name stand-in. */
+function watchlistTickers(rows: Array<{ ticker: string }>): string[] {
+  const seen: Record<string, boolean> = {};
+  return rows.map(row => row.ticker).filter(ticker => {
+    if (!ticker || seen[ticker]) return false;
+    seen[ticker] = true;
+    return true;
+  });
+}
+
+// ---- closed funds (Q21): index rows with `status: closed`, `closedDate` and `closedSource` stay listed with a badge ----
+
+/** `Closed <date>` for a closed fund's index row, '' for any other fund. */
+function closedFundText(fund: Record<string, unknown> | null | undefined): string {
+  if (!fund || fund.status !== 'closed') return '';
+  const date = String(fund.closedDate ?? '').trim();
+  return date ? `Closed ${date}` : 'Closed';
+}
+
+/** Fund Name text for the column filter and the search: the name plus `Closed <date>`, so `closed` finds the closed funds and `!closed` hides them. */
+function fundNameText(name: unknown, fund: Record<string, unknown> | null | undefined): string {
+  const closed = closedFundText(fund);
+  const text = String(name ?? '');
+  return closed ? `${text} ${closed}` : text;
+}
+
+/** Badge after the fund name: links the SEC filing or issuer notice of the closing (`closedSource`, https only). */
+function closedBadgeHtml(fund: Record<string, unknown> | null | undefined): string {
+  const text = closedFundText(fund);
+  if (!text || !fund) return '';
+  const source = String(fund.closedSource ?? '').trim();
+  const tip = 'The fund is closed (liquidated): it keeps its last published data';
+  if (/^https:\/\//i.test(source)) return ` <a class="closed-badge" href="${escapeHtml(source)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(`${tip}. Source: ${source}`)}">${escapeHtml(text)}</a>`;
+  return ` <span class="closed-badge" title="${escapeHtml(tip)}">${escapeHtml(text)}</span>`;
 }
 
 function sheetPositions(ticker: string): HoldingPosition[] {
@@ -3305,14 +3620,16 @@ function getDedupedWatchlistRows(): WatchlistRow[] {
   if (watchlistCache && watchlistCache.signature === signature) return watchlistCache.rows;
 
   const map: Map<string, WatchlistRow> = new Map();
-  getSelectedPositions().forEach(position => {
-    const resolved = positionDedupeKey(position.cells);
-    if (!resolved) return;
+  const positions = getSelectedPositions();
+  const resolvedKeys = securityKeys(positions.map(position => position.cells));
+  positions.forEach((position, index) => {
+    const resolved = resolvedKeys[index];
     let row = map.get(resolved.key);
     if (!row) {
       row = {
         key: resolved.key,
         symbol: resolved.shown,
+        ticker: resolved.ticker,
         name: position.name,
         funds: [],
         fundCount: 0,
@@ -3386,6 +3703,48 @@ function watchlistRowHtml(row: WatchlistRow, index: number): string {
     `;
 }
 
+// ---- ui-std watchlist-notes: start ----
+const OLD_HOLDINGS_DAYS = 10; // daily holdings are never this old, those of SEC reports are 60 to 240 days
+const NAMED_FUNDS = 5;
+
+/** Selected funds whose holdings are older than OLD_HOLDINGS_DAYS, the oldest first. */
+function oldHoldings(): Array<{ ticker: string; day: number }> {
+  const limit = startOfUtcDay(wallClockNow()) - OLD_HOLDINGS_DAYS * FILTER_DAY_MS;
+  return Array.from(state.selected).sort().map(ticker => {
+    const meta = fundMetaCache.get(ticker);
+    return { ticker, day: parseDatePart(String((meta && meta.holdings && meta.holdings.asOfDate) || '')) };
+  }).filter(fund => fund.day < limit).sort((a, b) => a.day - b.day);
+}
+
+function watchlistNoteHtml(id: string, text: string, columns: number, button: string): string {
+  return `<tr id="${id}"><td colspan="${columns}" class="py-2.5 px-4 text-sm text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-900/20"><div class="sticky left-4 flex flex-wrap items-center gap-3 w-fit max-w-[min(80vw,64rem)]" role="status"><span class="min-w-0 whitespace-normal">${escapeHtml(text)}</span>${button}</div></td></tr>`;
+}
+
+/** First rows of the Watchlist when its numbers are not exact: funds whose holdings did not load (with Retry) and funds with old holdings. */
+function watchlistNotesHtml(columns: number): string {
+  const selected = `${state.selected.size} selected ETF${state.selected.size === 1 ? '' : 's'}`;
+  const failed = Array.from(state.selected).filter(ticker => holdingsFailed.has(ticker)).sort();
+  const old = oldHoldings();
+  let html = '';
+  if (failed.length) {
+    const named = failed.slice(0, NAMED_FUNDS).join(', ') + (failed.length > NAMED_FUNDS ? ` and ${failed.length - NAMED_FUNDS} more` : '');
+    html += watchlistNoteHtml('watchlist-failed-row', `Holdings of ${failed.length} of ${selected} did not load completely: ${named}. The numbers below may be too low.`, columns, '<button type="button" data-retry-holdings class="ui-btn shrink-0">Retry</button>');
+  }
+  if (old.length) {
+    html += watchlistNoteHtml('watchlist-old-row', `Holdings of ${old.length} of ${selected} are more than ${OLD_HOLDINGS_DAYS} days old, the oldest are of ${new Date(old[0].day).toISOString().slice(0, 10)} (${old[0].ticker}). The date of each fund is on its Overview tab.`, columns, '');
+  }
+  return html;
+}
+
+/** Retry on the Watchlist: every failed fund goes on from the page that failed. */
+function retryFailedHoldings(): void {
+  holdingsFailed.clear();
+  void ensureHoldingsForSelection();
+  renderTabs();
+  renderWatchlistTable();
+}
+// ---- ui-std watchlist-notes: end ----
+
 function renderWatchlistTable(): void {
   const rows = getVisibleWatchlistRows();
   const signature = watchlistChunkSignature(rows);
@@ -3398,6 +3757,7 @@ function renderWatchlistTable(): void {
   const visibleRows = rows.slice(0, watchlistRenderedCount + WATCHLIST_CHUNK);
   const hasMore = rows.length > visibleRows.length;
   const loading = state.selected.size > 0 && isHoldingsLoading();
+  const notes = watchlistNotesHtml(8);
 
   el.tableHead.innerHTML = `
     <tr>
@@ -3416,13 +3776,13 @@ function renderWatchlistTable(): void {
   if (!state.selected.size) {
     el.tableBody.innerHTML = `<tr><td colspan="8" class="py-12 text-center text-slate-400 dark:text-slate-500">Select ETFs in All ETFs to build the aggregated Watchlist.</td></tr>`;
   } else if (!rows.length) {
-    el.tableBody.innerHTML = `<tr><td colspan="8" class="py-12 text-center text-slate-400 dark:text-slate-500">${
+    el.tableBody.innerHTML = `${notes}<tr><td colspan="8" class="py-12 text-center text-slate-400 dark:text-slate-500">${
       loading
         ? `Loading holdings of ${state.selected.size} selected ETF${state.selected.size === 1 ? '' : 's'}…`
         : 'Holdings data is not available yet. Run bun ./scripts/update-data.ts to refresh the Schwab feed.'
     }${currentQuery() ? ' No rows match your search.' : ''}</td></tr>`;
   } else {
-    let html = visibleRows.map((row, index) => watchlistRowHtml(row, index)).join('');
+    let html = notes + visibleRows.map((row, index) => watchlistRowHtml(row, index)).join('');
     if (loading) {
       html += `<tr><td colspan="8" class="py-3 text-center text-xs text-slate-400 dark:text-slate-500">Loading holdings of the remaining selected ETFs…</td></tr>`;
     }
@@ -3434,7 +3794,7 @@ function renderWatchlistTable(): void {
 
 
   const queryText = currentQuery() ? ` matching “${currentQuery()}”` : '';
-  setStatus(`Watchlist built from ${state.selected.size} selected ETF${state.selected.size === 1 ? '' : 's'}: ${rows.length} ticker${rows.length === 1 ? '' : 's'}${queryText}. Deduplicated by ticker, or by identifier for bond rows.${rankHint(rows.length)}`, 'success');
+  setStatus(`Watchlist built from ${state.selected.size} selected ETF${state.selected.size === 1 ? '' : 's'}: ${rows.length} ticker${rows.length === 1 ? '' : 's'}${queryText}. One row per security (CUSIP, ISIN, FIGI or SEDOL, else ticker and name), never merged by ticker alone.${rankHint(rows.length)}`, 'success');
   el.tickerCount.textContent = `${rows.length} tickers`;
   renderSubtitle();
 }
@@ -4262,7 +4622,7 @@ function showCopied(): void {
 }
 
 function currentTickers(): string[] {
-  if (state.activeTab === 'watchlist') return getVisibleWatchlistRows().map(row => row.symbol).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+  if (state.activeTab === 'watchlist') return watchlistTickers(getVisibleWatchlistRows()).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
   if (!isDetailTab(state.activeTab)) return filteredCatalogFunds().map(fund => fund.ticker).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
   const data = currentExportRows();
   return tickerValues(data.rows, tickerColumn(data.headers));
@@ -4585,7 +4945,7 @@ function handleUploadedFile(file: File): void {
         ticker,
         name: parsed.seriesName || (known ? known.name : ticker),
         category: known ? known.category : 'Uploaded',
-        metrics: { dividendYield: null, secYield: null },
+        metrics: (known && known.metrics) || { dividendYield: null, secYield: null },
         holdings: parsed.rows.length,
         history: known ? known.history : 0,
       };
@@ -4695,6 +5055,7 @@ function bindEvents(): void {
     if (blacklist) { event.stopPropagation(); blacklistTickers([blacklist.dataset.blacklist || '']); return; }
     const link = target.closest('a[data-activate-fund]');
     if (link) { event.stopPropagation(); activateFund(link.dataset.activateFund || ''); return; }
+    if (target.closest('button[data-retry-holdings]')) { retryFailedHoldings(); return; }
     if (target.closest('#watchlist-more-row')) { growWatchlistChunk(); return; }
     if (target.closest('#sheet-more-row')) growSheetChunk();
   });
