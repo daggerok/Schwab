@@ -7,7 +7,7 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/sccr",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/sccr",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 24 2026",
     "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCCR/SCCR_FundHoldings_2026-12-23.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCCR/SCCR_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCCR/SCCR_NAV_History.CSV",
@@ -35,7 +35,7 @@
   "nav": {
     "display": "$24.43",
     "value": 24.43,
-    "asOfDate": "Dec 23 2026"
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$24.45",
@@ -50,13 +50,13 @@
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$2.00 B",
-    "value": 2003093859.18,
-    "asOfDate": "Dec 23 2026",
+    "display": "$2.01 B",
+    "value": 2005674054.91,
+    "asOfDate": "Dec 24 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 82000000,
+    "sharesOutstanding": 82100000,
     "portfolioTurnover": 109.2,
     "publishedTotalHoldings": 628,
     "bidAskMidpoint": 24.45
@@ -69,7 +69,7 @@
     "distributionRate": 4.63,
     "secYield": 5.16,
     "secYieldText": "5.16%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 22 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 23 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
