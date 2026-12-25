@@ -546,6 +546,11 @@ describe('parsing', () => {
   test('text helpers: proxy preamble, html tables and anchors, label lookup', () => {
     expect(stripProxyPreamble('Title: x\n\nURL Source: y\n\nMarkdown Content:\nAs-Of-Date,Symbol\n1,2')).toBe('As-Of-Date,Symbol\n1,2');
     expect(stripProxyPreamble('plain')).toBe('plain');
+    // the one-line answer of 2026-12-18: rows and disclaimers come back on their own lines
+    const note = `"${'Any fund holdings shown should not be considered a recommendation to buy. '.repeat(2).trim()}"`;
+    const oneLine = `As-Of-Date,Symbol,Quantity,Percent of Assets,Name,Sector 2026-12-23,AAA,10,60.5,ALPHA CORP,Energy 2026-12-23,BBB,5,39.5,BETA 2030-01-01 NOTE,Financials ${note} ${note}`;
+    expect(parseHoldingsCsv(`Markdown Content:\n${oneLine}`, null).rows.map((row) => [row.Ticker, row.Name])).toEqual([['AAA', 'ALPHA CORP'], ['BBB', 'BETA 2030-01-01 NOTE']]);
+    expect(parseDistributionsCsv(`Markdown Content:\nEx-Date,Record Date,Payable Date,Total Distribution 12/19/2016,12/21/2016,12/23/2016,0.3987 03/20/2017,03/22/2017,03/24/2017,0.3258 ${note}`).map((row) => row.amount)).toEqual([0.3987, 0.3258]);
     const text = htmlToText('<table><tr><th>CUSIP</th><td>808524797</td></tr></table><p><a href="/products/schd">SCHD<br>Schwab U.S. Dividend Equity ETF</a></p>');
     expect(text).toContain('| CUSIP | 808524797 |');
     expect(text).toContain('[SCHD Schwab U.S. Dividend Equity ETF](https://www.schwabassetmanagement.com/products/schd)');

@@ -790,7 +790,19 @@ export function htmlToText(html: string): string {
 export function stripProxyPreamble(text: string): string {
   const source = String(text ?? '');
   const marker = /^Markdown Content:\s*\n/m.exec(source);
-  return marker ? source.slice(marker.index + marker[0].length) : source;
+  return restoreCsvLines(marker ? source.slice(marker.index + marker[0].length) : source);
+}
+
+/**
+ * Since 2026-12-18 the proxy answers a CSV export as ONE line, a space where each line break was (holdings stayed as of
+ * Dec 17 on every fund). Records start with their date, the quoted disclaimers after them are lines of their own.
+ */
+function restoreCsvLines(text: string): string {
+  const head = /^\s*"?(?:As-Of-Date|Ex[- ]?Date)"?,[^\n]*? (\d{4}-\d{2}-\d{2}|\d{2}\/\d{2}\/\d{4}),/.exec(text);
+  if (!head) return text;
+  // holdings rows all carry one as-of date (a date inside a name stays); distribution rows each start with their own ex-date
+  const record = head[1].includes('-') ? new RegExp(` (?=${head[1]},)`, 'g') : / (?=\d{2}\/\d{2}\/\d{4},)/g;
+  return text.replace(record, '\n').replace(/ (?="[A-Z][^"]{60,}")/g, '\n');
 }
 
 export type TextLine = { text: string; cells: string[] };
