@@ -111,6 +111,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - Candles (shared `candles` block, the rules of the Stocks feed and of the workspace pattern `candles-feed`) in `api/schwab/candles.json`, not in `index.json`: per fund the last three candles (the one before the previous, the previous, the current) of `D`, `W`, `M`, `Q`, `Y` by daily closes (split adjusted, not dividend adjusted; a candle is `[start, low, high, close]`, a week starts on Monday, `null` for a period without bars) and the highest close before the previous and before the current month (`ath`), with the last close (`close`, `asOf`) and the first one (`since`), one fund per line. Read from the same Yahoo request as the dividend metrics (no extra request). A failed or truncated chart keeps the published entry, a fund without data has none, `generatedAt` moves only when a candle moved
 - `returnsBasis` - mandatory non-empty text saying how the returns were computed: official Schwab product-page NAV total returns (month-end) with Yahoo adjusted closes filling gaps, or adjusted market-price closes from Yahoo only (an estimate, not official NAV)
 - `performanceAsOf` - mandatory ISO `YYYY-MM-DD` date the returns are as of: the product-page performance table date, or the last Yahoo close date when derived; not the NAV date, `null` only when truly unknown
+- `closePriceAsOfDate` (index row and `meta.json`) - the date of `closePrice`, like `Dec 24 2026`; it can differ from `asOfDate` (the NAV date), `null` when unknown
 
 Caveats:
 

@@ -13,7 +13,9 @@ import {
   HOLDINGS_GUARD_RELAX,
   FETCH_TIMEOUT_MS,
   annualizedToTotal,
+  closePriceDate,
   closedFund,
+  sameDayPremium,
   configurePacing,
   deriveMetrics,
   distributionsCsvUrl,
@@ -786,6 +788,16 @@ describe('parsing 4', () => {
 // ---------------------------------------------------------------------------
 
 describe('metrics', () => {
+  test('the closing price carries the date of its own source; a premium needs one day for both (review B-28)', () => {
+    const chart = { regularMarketPrice: 34.82, regularMarketTime: Date.UTC(2026, 11, 24, 21) / 1000 }, days = [{ date: '2026-12-22' }];
+    expect([closePriceDate(chart, days, null), closePriceDate(null, days, 'Dec 20 2026'), closePriceDate(null, [], 'Dec 20 2026'), closePriceDate(null, [], undefined)])
+      .toEqual(['2026-12-24', '2026-12-22', '2026-12-20', null]);
+    expect(closePriceDate({ regularMarketPrice: 34.82, regularMarketTime: null }, days, null)).toBeNull();
+    expect([sameDayPremium(20, '2026-12-24', 20.1, '2026-12-24'), sameDayPremium(20, '2026-12-23', 20.1, '2026-12-24')]).toEqual([0.5, null]);
+    // a row rebuilt from meta.json carries the date, an older meta.json has none
+    expect([rowFromMeta({ ticker: 'A', closePriceAsOfDate: 'Dec 24 2026' }).closePriceAsOfDate, rowFromMeta({ ticker: 'A', marketPrice: { asOfDate: 'Dec 24 2026' } }).closePriceAsOfDate]).toEqual(['Dec 24 2026', null]);
+  });
+
   const day = (date: string, close: number) => ({ date, close, adjClose: close, volume: 1 });
 
   test('price returns: YTD, QTD, 1Y; horizons the fund is too young for are null', () => {
