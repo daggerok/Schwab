@@ -8,14 +8,14 @@
     "officialProductPage": "https://www.schwabassetmanagement.com/products/sche",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
     "productPageAsOf": "Dec 23 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHE/SCHE_FundHoldings_2026-12-17.CSV",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHE/SCHE_FundHoldings_2026-12-23.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHE/SCHE_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHE/SCHE_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCHE",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHE_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHE_FundHoldings_2026-12-23.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -149,123 +149,95 @@
     "frequency": "Semi-Annual",
     "frequencyCode": "06 - Semi-annually",
     "paymentsPerYear": 2,
-    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "headers": [
       "Ex-Date",
       "Amount"
     ],
     "rows": [
       [
-        "12/20/2010",
-        "0.218"
-      ],
-      [
-        "12/29/2010",
-        "0.014"
-      ],
-      [
-        "12/19/2011",
-        "0.568"
-      ],
-      [
-        "12/24/2012",
-        "0.557"
-      ],
-      [
-        "12/23/2013",
-        "0.629"
-      ],
-      [
-        "12/22/2014",
-        "0.684"
-      ],
-      [
-        "12/21/2015",
-        "0.488"
-      ],
-      [
         "12/19/2016",
-        "0.488"
+        "0.4884"
       ],
       [
         "12/18/2017",
-        "0.646"
+        "0.6463"
       ],
       [
         "12/12/2018",
-        "0.621"
+        "0.6208"
       ],
       [
         "12/28/2018",
-        "0.012"
+        "0.0122"
       ],
       [
         "06/26/2019",
-        "0.161"
+        "0.1606"
       ],
       [
         "12/12/2019",
-        "0.734"
+        "0.7335"
       ],
       [
         "06/24/2020",
-        "0.108"
+        "0.1075"
       ],
       [
         "12/10/2020",
-        "0.534"
+        "0.5342"
       ],
       [
         "06/23/2021",
-        "0.202"
+        "0.2021"
       ],
       [
         "12/08/2021",
-        "0.632"
+        "0.6319"
       ],
       [
         "12/30/2021",
-        "0.012"
+        "0.0121"
       ],
       [
         "06/22/2022",
-        "0.075"
+        "0.0754"
       ],
       [
         "12/07/2022",
-        "0.605"
+        "0.6052"
       ],
       [
         "06/21/2023",
-        "0.127"
+        "0.1273"
       ],
       [
         "12/06/2023",
-        "0.822"
+        "0.8224"
       ],
       [
         "06/26/2024",
-        "0.034"
+        "0.0343"
       ],
       [
         "12/13/2024",
-        "0.774"
+        "0.7737"
       ],
       [
         "06/25/2025",
-        "0.035"
+        "0.0352"
       ],
       [
         "12/11/2025",
-        "0.908"
+        "0.9079"
       ],
       [
         "06/24/2026",
-        "0.044"
+        "0.0443"
       ],
       [
         "12/10/2026",
-        "0.569"
+        "0.5693"
       ]
     ]
   },
@@ -282,10 +254,10 @@
       "holdings/009.json"
     ],
     "pageSize": 250,
-    "totalRows": 2233,
-    "asOfDate": "2026-12-17",
-    "asOf": "Dec 17 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (SCHE_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
+    "totalRows": 2248,
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (SCHE_FundHoldings_2026-12-23.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
     "publishedTotalHoldings": 2248
   },

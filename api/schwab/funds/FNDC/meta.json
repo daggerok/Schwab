@@ -8,14 +8,14 @@
     "officialProductPage": "https://www.schwabassetmanagement.com/products/fndc",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
     "productPageAsOf": "Dec 23 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDC/FNDC_FundHoldings_2026-12-17.CSV",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDC/FNDC_FundHoldings_2026-12-23.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDC/FNDC_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDC/FNDC_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FNDC",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (FNDC_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (FNDC_FundHoldings_2026-12-23.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -149,95 +149,83 @@
     "frequency": "Semi-Annual",
     "frequencyCode": "06 - Semi-annually",
     "paymentsPerYear": 2,
-    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "headers": [
       "Ex-Date",
       "Amount"
     ],
     "rows": [
       [
-        "12/23/2013",
-        "0.176"
-      ],
-      [
-        "12/22/2014",
-        "0.415"
-      ],
-      [
-        "12/21/2015",
-        "0.346"
-      ],
-      [
         "12/19/2016",
-        "0.555"
+        "0.5548"
       ],
       [
         "12/18/2017",
-        "0.696"
+        "0.6963"
       ],
       [
         "12/12/2018",
-        "0.759"
+        "0.7589"
       ],
       [
         "06/26/2019",
-        "0.161"
+        "0.1612"
       ],
       [
         "12/12/2019",
-        "0.741"
+        "0.7405"
       ],
       [
         "06/24/2020",
-        "0.125"
+        "0.1246"
       ],
       [
         "12/10/2020",
-        "0.49"
+        "0.4901"
       ],
       [
         "06/23/2021",
-        "0.208"
+        "0.2084"
       ],
       [
         "12/08/2021",
-        "0.734"
+        "0.7338"
       ],
       [
         "12/30/2021",
-        "0.024"
+        "0.0235"
       ],
       [
         "06/22/2022",
-        "0.129"
+        "0.1287"
       ],
       [
         "12/07/2022",
-        "0.489"
+        "0.4891"
       ],
       [
         "06/21/2023",
-        "0.237"
+        "0.2366"
       ],
       [
         "12/06/2023",
-        "0.761"
+        "0.7607"
       ],
       [
         "06/26/2024",
-        "0.258"
+        "0.2577"
       ],
       [
         "12/13/2024",
-        "0.968"
+        "0.9681"
       ],
       [
         "06/25/2025",
-        "0.194"
+        "0.1942"
       ],
       [
         "12/11/2025",
-        "1.524"
+        "1.5244"
       ],
       [
         "06/24/2026",
@@ -245,7 +233,7 @@
       ],
       [
         "12/10/2026",
-        "1.18"
+        "1.1804"
       ]
     ]
   },
@@ -260,10 +248,10 @@
       "holdings/007.json"
     ],
     "pageSize": 250,
-    "totalRows": 1590,
-    "asOfDate": "2026-12-17",
-    "asOf": "Dec 17 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (FNDC_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
+    "totalRows": 1506,
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (FNDC_FundHoldings_2026-12-23.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
     "publishedTotalHoldings": 1506
   },

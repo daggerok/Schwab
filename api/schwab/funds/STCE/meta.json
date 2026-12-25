@@ -8,14 +8,14 @@
     "officialProductPage": "https://www.schwabassetmanagement.com/products/stce",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
     "productPageAsOf": "Dec 23 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/STCE/STCE_FundHoldings_2026-12-17.CSV",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/STCE/STCE_FundHoldings_2026-12-23.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/STCE/STCE_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/STCE/STCE_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/STCE",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (STCE_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (STCE_FundHoldings_2026-12-23.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -149,7 +149,7 @@
     "frequency": "Semi-Annual",
     "frequencyCode": "06 - Semi-annually",
     "paymentsPerYear": 2,
-    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "headers": [
       "Ex-Date",
       "Amount"
@@ -157,27 +157,27 @@
     "rows": [
       [
         "12/07/2022",
-        "0.223"
+        "0.2229"
       ],
       [
         "06/21/2023",
-        "0.024"
+        "0.0239"
       ],
       [
         "12/06/2023",
-        "0.075"
+        "0.0749"
       ],
       [
         "06/26/2024",
-        "0.036"
+        "0.0359"
       ],
       [
         "12/13/2024",
-        "0.252"
+        "0.2518"
       ],
       [
         "06/25/2025",
-        "0.043"
+        "0.0431"
       ],
       [
         "12/11/2025",
@@ -191,9 +191,9 @@
     ],
     "pageSize": 250,
     "totalRows": 41,
-    "asOfDate": "2026-12-17",
-    "asOf": "Dec 17 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (STCE_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (STCE_FundHoldings_2026-12-23.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
     "publishedTotalHoldings": 41
   },

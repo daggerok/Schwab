@@ -8,14 +8,14 @@
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schd",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
     "productPageAsOf": "Dec 23 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHD/SCHD_FundHoldings_2026-12-17.CSV",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHD/SCHD_FundHoldings_2026-12-23.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHD/SCHD_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHD/SCHD_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCHD",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHD_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHD_FundHoldings_2026-12-23.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -149,255 +149,175 @@
     "frequency": "Quarterly",
     "frequencyCode": "04 - Quarterly",
     "paymentsPerYear": 4,
-    "source": "Yahoo Finance chart dividend events (issuer distribution CSV unavailable)",
+    "source": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "headers": [
       "Ex-Date",
       "Amount"
     ],
     "rows": [
       [
-        "12/19/2011",
-        "0.040667"
-      ],
-      [
-        "03/19/2012",
-        "0.046"
-      ],
-      [
-        "06/18/2012",
-        "0.068667"
-      ],
-      [
-        "09/17/2012",
-        "0.069333"
-      ],
-      [
-        "12/24/2012",
-        "0.086"
-      ],
-      [
-        "03/18/2013",
-        "0.066333"
-      ],
-      [
-        "06/24/2013",
-        "0.075"
-      ],
-      [
-        "09/23/2013",
-        "0.077"
-      ],
-      [
-        "12/23/2013",
-        "0.083"
-      ],
-      [
-        "03/24/2014",
-        "0.082667"
-      ],
-      [
-        "06/23/2014",
-        "0.089667"
-      ],
-      [
-        "09/22/2014",
-        "0.084667"
-      ],
-      [
-        "12/22/2014",
-        "0.091667"
-      ],
-      [
-        "03/23/2015",
-        "0.09"
-      ],
-      [
-        "06/22/2015",
-        "0.102"
-      ],
-      [
-        "09/21/2015",
-        "0.099667"
-      ],
-      [
-        "12/21/2015",
-        "0.090667"
-      ],
-      [
-        "03/21/2016",
-        "0.099333"
-      ],
-      [
-        "06/20/2016",
-        "0.105667"
-      ],
-      [
-        "09/19/2016",
-        "0.081333"
-      ],
-      [
         "12/19/2016",
-        "0.133"
+        "0.3987"
       ],
       [
         "03/20/2017",
-        "0.108667"
+        "0.3258"
       ],
       [
         "06/19/2017",
-        "0.110333"
+        "0.3312"
       ],
       [
         "09/18/2017",
-        "0.114667"
+        "0.3439"
       ],
       [
         "12/18/2017",
-        "0.115"
+        "0.3448"
       ],
       [
         "03/16/2018",
-        "0.087333"
+        "0.2615"
       ],
       [
         "06/26/2018",
-        "0.135333"
+        "0.4056"
       ],
       [
         "09/25/2018",
-        "0.122333"
+        "0.3668"
       ],
       [
         "12/12/2018",
-        "0.135"
+        "0.4054"
       ],
       [
         "03/20/2019",
-        "0.117333"
+        "0.352"
       ],
       [
         "06/26/2019",
-        "0.140333"
+        "0.4209"
       ],
       [
         "09/25/2019",
-        "0.162"
+        "0.4855"
       ],
       [
         "12/12/2019",
-        "0.155333"
+        "0.4658"
       ],
       [
         "03/25/2020",
-        "0.147333"
+        "0.4419"
       ],
       [
         "06/24/2020",
-        "0.147333"
+        "0.442"
       ],
       [
         "09/23/2020",
-        "0.181"
+        "0.543"
       ],
       [
         "12/10/2020",
-        "0.200667"
+        "0.6015"
       ],
       [
         "03/24/2021",
-        "0.167667"
+        "0.5026"
       ],
       [
         "06/23/2021",
-        "0.18"
+        "0.5396"
       ],
       [
         "09/22/2021",
-        "0.195667"
+        "0.587"
       ],
       [
         "12/08/2021",
-        "0.206667"
+        "0.6198"
       ],
       [
         "03/23/2022",
-        "0.172667"
+        "0.5176"
       ],
       [
         "06/22/2022",
-        "0.234667"
+        "0.7038"
       ],
       [
         "09/21/2022",
-        "0.212333"
+        "0.6367"
       ],
       [
         "12/07/2022",
-        "0.234333"
+        "0.7034"
       ],
       [
         "03/22/2023",
-        "0.199"
+        "0.5965"
       ],
       [
         "06/21/2023",
-        "0.221667"
+        "0.6647"
       ],
       [
         "09/20/2023",
-        "0.218333"
+        "0.6545"
       ],
       [
         "12/06/2023",
-        "0.247333"
+        "0.7423"
       ],
       [
         "03/20/2024",
-        "0.203667"
+        "0.611"
       ],
       [
         "06/26/2024",
-        "0.274667"
+        "0.8241"
       ],
       [
         "09/25/2024",
-        "0.251667"
+        "0.7545"
       ],
       [
         "12/11/2024",
-        "0.265"
+        "0.2645"
       ],
       [
         "03/26/2025",
-        "0.249"
+        "0.2488"
       ],
       [
         "06/25/2025",
-        "0.26"
+        "0.2602"
       ],
       [
         "09/24/2025",
-        "0.26"
+        "0.2604"
       ],
       [
         "12/10/2025",
-        "0.278"
+        "0.2782"
       ],
       [
         "03/25/2026",
-        "0.257"
+        "0.2569"
       ],
       [
         "06/24/2026",
-        "0.253"
+        "0.2525"
       ],
       [
         "09/23/2026",
-        "0.267"
+        "0.2665"
       ],
       [
         "12/09/2026",
-        "0.28"
+        "0.2798"
       ]
     ]
   },
@@ -407,9 +327,9 @@
     ],
     "pageSize": 250,
     "totalRows": 102,
-    "asOfDate": "2026-12-17",
-    "asOf": "Dec 17 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (SCHD_FundHoldings_2026-12-17.CSV, via read-only rendering proxy)",
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (SCHD_FundHoldings_2026-12-23.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
     "publishedTotalHoldings": 102
   },
