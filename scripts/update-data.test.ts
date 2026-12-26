@@ -1,5 +1,5 @@
-// Bun's test runner provides these globals at runtime.
-// @ts-ignore the repository intentionally keeps runtime dependencies at zero.
+/// <reference types="bun" />
+/// <reference lib="esnext" />
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -314,7 +314,7 @@ const urlOf = (input: any): string => String(input?.url ?? input);
 const readIndex = (api: string): Record<string, any> => JSON.parse(readFileSync(join(api, 'index.json'), 'utf8'));
 const readIndexRows = (api: string): Array<Record<string, any>> => readIndex(api).funds;
 const sleepMs = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
-const configFile = () => JSON.parse(readFileSync(new URL('./update-data.config.json', import.meta.url), 'utf8'));
+const configFile = () => JSON.parse(readFileSync(new URL('./update-data.config.json', pathToFileURL(__filename).href), 'utf8'));
 
 function sampleMeta(ticker: string): Record<string, any> {
   const me = { asOfDate: 'Aug 31 2026', ytd: 10, yr1: 12, yr3: 8, yr5: 7, yr10: 9, sinceInception: 8.5 };
@@ -494,7 +494,7 @@ describe('controls 2', () => {
     expect((await runtimeControls({})).REQUEST_SLEEP).toBe('2');
     expect((await runtimeControls({ REQUEST_SLEEP: '0', TICKERS: 'SCHD SCHB' })).TICKERS).toBe('SCHD SCHB');
     expect(() => readConfig({ TICKERS: 'SCHB $$$' })).toThrow('TICKERS');
-    expect([...readConfig({ TICKERS: 'schb, schd' }).tickers!]).toEqual(['SCHB', 'SCHD']);
+    expect(Array.from(readConfig({ TICKERS: 'schb, schd' }).tickers!)).toEqual(['SCHB', 'SCHD']);
   });
 
   test('range parsers keep inclusive bounds and reject malformed ranges', () => {
@@ -540,7 +540,7 @@ describe('parsing', () => {
   test('month-name dates parse as UTC in any time zone', () => {
     for (const tz of ['Asia/Tokyo', 'Pacific/Kiritimati', 'America/Los_Angeles', 'UTC']) {
       const script = "const m = await import(process.argv[1]); console.log(m.toIsoDate('Sep 30 2026') + '|' + m.toIsoDate('September 30, 2026'))";
-      const run = spawnSync(process.execPath, ['-e', script, new URL('./update-data.ts', import.meta.url).pathname], { env: { ...process.env, TZ: tz }, encoding: 'utf8' });
+      const run = spawnSync(process.execPath, ['-e', script, new URL('./update-data.ts', pathToFileURL(__filename).href).pathname], { env: { ...process.env, TZ: tz }, encoding: 'utf8' });
       expect(run.stdout.trim()).toBe('2026-09-30|2026-09-30');
     }
   });
@@ -916,7 +916,7 @@ describe('pipeline', () => {
   test('a one-ticker run keeps every row, including funds the index lost', async () => {
     // index.json lists only SCHD (the incident); three funds have meta.json
     await feed({ meta: ['SCHD', 'SCHX', 'SCHB'], listed: ['SCHD'], env: { TICKERS: 'SCHX', SKIP_SCHWAB: 'true', SKIP_YAHOO: 'true' } }, async (api, calls) => {
-      expect([...(await readMissingRows(new Set(['SCHD']))).keys()].sort()).toEqual(['SCHB', 'SCHX']);
+      expect(Array.from((await readMissingRows(new Set(['SCHD']))).keys()).sort()).toEqual(['SCHB', 'SCHX']);
       await main();
       const rows = readIndexRows(api);
       expect(rows.map((row) => row.ticker)).toEqual(['SCHB', 'SCHD', 'SCHX']);
