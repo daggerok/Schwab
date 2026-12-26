@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 41,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "HANOVER INSURANCE GROUP INC",
+      "Ticker": "-",
+      "Identifier": "BBG00WSNP572",
+      "Weight": "0.001326",
+      "Market Value": "147033.12",
+      "Shares Held": "165000",
+      "Asset Category": "Financials",
+      "Coupon": "2.5",
+      "Maturity": "09/01/2030"
+    },
     {
       "Name": "ASCENSION HEALTH",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Energy",
       "Coupon": "3.138",
       "Maturity": "11/07/2029"
-    },
-    {
-      "Name": "CALIFORNIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG01FSP3951",
-      "Weight": "0.001273",
-      "Market Value": "141167.37",
-      "Shares Held": "150000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.125",
-      "Maturity": "03/01/2038"
     }
   ]
 }

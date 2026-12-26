@@ -2,7 +2,7 @@
   "ticker": "FNDC",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 1504,
+  "totalRows": 1506,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "KOKUSAI ELECTRIC",
+      "Ticker": "-",
+      "Identifier": "BBG01JG8R1V6",
+      "Weight": "0.073009",
+      "Market Value": "2164033.94",
+      "Shares Held": "70991",
+      "Asset Category": "Information Technology"
+    },
     {
       "Name": "HANON SYSTEMS",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "1517574.63",
       "Shares Held": "32723",
       "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "CAIRN HOMES PLC",
-      "Ticker": "-",
-      "Identifier": "BBG009BSWF89",
-      "Weight": "0.05117",
-      "Market Value": "1516717.95",
-      "Shares Held": "523670",
-      "Asset Category": "Consumer Discretionary"
     }
   ]
 }

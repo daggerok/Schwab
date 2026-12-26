@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 33,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CONSOLIDATED EDISON CO OF NEW YORK",
+      "Ticker": "-",
+      "Identifier": "BBG00BFHLGL9",
+      "Weight": "0.0018",
+      "Market Value": "199628.95",
+      "Shares Held": "250000",
+      "Asset Category": "Utilities",
+      "Coupon": "4.5",
+      "Maturity": "12/01/2045"
+    },
     {
       "Name": "STARBUCKS CORPORATION",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "2",
       "Maturity": "06/17/2031"
-    },
-    {
-      "Name": "GOLUB CAPITAL PRIVATE CREDIT FUND",
-      "Ticker": "-",
-      "Identifier": "BBG01TZ06NY2",
-      "Weight": "0.001764",
-      "Market Value": "195577.09",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.8",
-      "Maturity": "09/12/2029"
     }
   ]
 }

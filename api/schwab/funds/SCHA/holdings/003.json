@@ -2,7 +2,7 @@
   "ticker": "SCHA",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 1743,
+  "totalRows": 1744,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "DOLBY LABORATORIES CLASS A",
+      "Ticker": "DLB",
+      "Identifier": "BBG000DGLWP8",
+      "Weight": "0.075122",
+      "Market Value": "16090869.08",
+      "Shares Held": "317086",
+      "Asset Category": "Information Technology"
+    },
     {
       "Name": "ADMA BIOLOGICS",
       "Ticker": "ADMA",
@@ -2253,15 +2262,6 @@
       "Market Value": "9899180.21",
       "Shares Held": "128203",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "JOHN WILEY AND SONS INC CLASS A",
-      "Ticker": "WLY",
-      "Identifier": "BBG000DPRG86",
-      "Weight": "0.046139",
-      "Market Value": "9882841.05",
-      "Shares Held": "212795",
-      "Asset Category": "Communication Services"
     }
   ]
 }

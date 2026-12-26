@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 43,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FGOLD 30YR GIANT",
+      "Ticker": "-",
+      "Identifier": "BBG00CTLZ907",
+      "Weight": "0.001197",
+      "Market Value": "132703.87",
+      "Shares Held": "149591.88",
+      "Asset Category": "Financials",
+      "Coupon": "3.5",
+      "Maturity": "06/01/2046"
+    },
     {
       "Name": "NORTHERN STATES POWER COMPANY (MIN",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.246",
       "Maturity": "11/01/2048"
-    },
-    {
-      "Name": "PUBLIC SERVICE ELECTRIC AND GAS CO",
-      "Ticker": "-",
-      "Identifier": "BBG00R9ZYXX7",
-      "Weight": "0.001118",
-      "Market Value": "123995.19",
-      "Shares Held": "200000",
-      "Asset Category": "Utilities",
-      "Coupon": "3.15",
-      "Maturity": "01/01/2050"
     }
   ]
 }

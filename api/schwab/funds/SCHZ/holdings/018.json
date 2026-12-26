@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 18,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NOMURA HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "BBG00VX9BFX3",
+      "Weight": "0.00325",
+      "Market Value": "360298.85",
+      "Shares Held": "400000",
+      "Asset Category": "Financials",
+      "Coupon": "2.679",
+      "Maturity": "07/16/2030"
+    },
     {
       "Name": "ADOBE INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Information Technology",
       "Coupon": "3.8",
       "Maturity": "04/01/2032"
-    },
-    {
-      "Name": "ALLY FINANCIAL INC",
-      "Ticker": "-",
-      "Identifier": "BBG01GYYN041",
-      "Weight": "0.003106",
-      "Market Value": "344370.92",
-      "Shares Held": "340000",
-      "Asset Category": "Financials",
-      "Coupon": "6.992",
-      "Maturity": "06/13/2029"
     }
   ]
 }

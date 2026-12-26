@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG01JXKCRC0",
+      "Weight": "0.012895",
+      "Market Value": "1429754.9",
+      "Shares Held": "1460418.38",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.5",
+      "Maturity": "02/20/2054"
+    },
     {
       "Name": "AMAZON.COM INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.5",
       "Maturity": "11/20/2056"
-    },
-    {
-      "Name": "FHMS_K078",
-      "Ticker": "-",
-      "Identifier": "BBG00LD5FXT7",
-      "Weight": "0.010481",
-      "Market Value": "1162133.44",
-      "Shares Held": "1183000",
-      "Asset Category": "Financials",
-      "Coupon": "3.854",
-      "Maturity": "06/25/2028"
     }
   ]
 }

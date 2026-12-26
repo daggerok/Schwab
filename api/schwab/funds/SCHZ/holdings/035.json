@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 35,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "HPS CORPORATE LENDING FUND",
+      "Ticker": "-",
+      "Identifier": "BBG01SJXY6L0",
+      "Weight": "0.001715",
+      "Market Value": "190102.63",
+      "Shares Held": "200000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.95",
+      "Maturity": "04/14/2032"
+    },
     {
       "Name": "CROWN CASTLE INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "6",
       "Maturity": "07/29/2036"
-    },
-    {
-      "Name": "FIRST CITIZENS BANCSHARES INC (DEL",
-      "Ticker": "-",
-      "Identifier": "BBG020MCTRG8",
-      "Weight": "0.001656",
-      "Market Value": "183609.21",
-      "Shares Held": "195000",
-      "Asset Category": "Financials",
-      "Coupon": "4.869",
-      "Maturity": "03/03/2032"
     }
   ]
 }

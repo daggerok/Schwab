@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 8564,
+  "totalRows": 8643,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "METROPOLITAN GOVT NASHVILLE &",
+      "Ticker": "-",
+      "Identifier": "BBG01Q5RMKR8",
+      "Weight": "0.027004",
+      "Market Value": "1177624.57",
+      "Shares Held": "1245000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "01/01/2039"
+    },
     {
       "Name": "CALIFORNIA ST",
       "Ticker": "-",
@@ -2150,6 +2161,17 @@
       "Maturity": "03/15/2034"
     },
     {
+      "Name": "CONNECTICUT (STATE OF)",
+      "Ticker": "-",
+      "Identifier": "BBG026Q13TD2",
+      "Weight": "0.024551",
+      "Market Value": "1070664.2",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2040"
+    },
+    {
       "Name": "OMAHA PUB PWR DIST NEB ELEC RE",
       "Ticker": "-",
       "Identifier": "BBG01V6D02Q2",
@@ -2513,6 +2535,17 @@
       "Maturity": "01/01/2030"
     },
     {
+      "Name": "NEW YORK ST DORM AUTH REVS NON",
+      "Ticker": "-",
+      "Identifier": "BBG023JKHZP3",
+      "Weight": "0.024293",
+      "Market Value": "1059400.79",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2032"
+    },
+    {
       "Name": "TEXAS ST",
       "Ticker": "-",
       "Identifier": "BBG01XVZ7N33",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.25",
       "Maturity": "07/01/2045"
-    },
-    {
-      "Name": "COOK CNTY ILL",
-      "Ticker": "-",
-      "Identifier": "BBG0249ZV819",
-      "Weight": "0.024107",
-      "Market Value": "1051315.39",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/15/2029"
-    },
-    {
-      "Name": "SPRINGFIELD ILL ELEC REV",
-      "Ticker": "-",
-      "Identifier": "BBG01QGNRVD1",
-      "Weight": "0.024086",
-      "Market Value": "1050382.76",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/01/2040"
-    },
-    {
-      "Name": "SALT RIV PROJ AGRIC IMPT & PWR",
-      "Ticker": "-",
-      "Identifier": "BBG01Q0S75L7",
-      "Weight": "0.024076",
-      "Market Value": "1049929.61",
-      "Shares Held": "1040000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "01/01/2054"
     }
   ]
 }

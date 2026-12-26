@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 20,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "WESTPAC BANKING CORP",
+      "Ticker": "-",
+      "Identifier": "BBG0116T5XM4",
+      "Weight": "0.002963",
+      "Market Value": "328583.99",
+      "Shares Held": "375000",
+      "Asset Category": "Financials",
+      "Coupon": "2.15",
+      "Maturity": "06/03/2031"
+    },
     {
       "Name": "FNMA 30YR",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.457",
       "Maturity": "04/22/2039"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG01R06ZDY1",
-      "Weight": "0.002843",
-      "Market Value": "315266.85",
-      "Shares Held": "322765.25",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.5",
-      "Maturity": "03/20/2055"
     }
   ]
 }

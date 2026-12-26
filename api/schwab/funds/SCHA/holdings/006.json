@@ -2,7 +2,7 @@
   "ticker": "SCHA",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 1743,
+  "totalRows": 1744,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "SMARTFINANCIAL INC",
+      "Ticker": "SMBK",
+      "Identifier": "BBG000BP0F16",
+      "Weight": "0.016005",
+      "Market Value": "3428190.08",
+      "Shares Held": "85880",
+      "Asset Category": "Financials"
+    },
     {
       "Name": "VIRTUS INVESTMENT PARTNERS",
       "Ticker": "VRTS",
@@ -2252,15 +2261,6 @@
       "Weight": "0.007723",
       "Market Value": "1654335.16",
       "Shares Held": "175868",
-      "Asset Category": "Health Care"
-    },
-    {
-      "Name": "GENERATE BIOMEDICINES INC",
-      "Ticker": "GENB",
-      "Identifier": "BBG0200Y0LZ7",
-      "Weight": "0.007692",
-      "Market Value": "1647512.31",
-      "Shares Held": "134946",
       "Asset Category": "Health Care"
     }
   ]

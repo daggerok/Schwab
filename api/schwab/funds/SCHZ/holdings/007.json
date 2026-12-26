@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG01SJ8MMB4",
+      "Weight": "0.008852",
+      "Market Value": "981511.99",
+      "Shares Held": "983065.46",
+      "Asset Category": "Fixed Income",
+      "Coupon": "6",
+      "Maturity": "06/20/2055"
+    },
     {
       "Name": "BANK OF AMERICA CORP",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "1.5",
       "Maturity": "05/01/2036"
-    },
-    {
-      "Name": "URUGUAY (ORIENTAL REPUBLIC OF)",
-      "Ticker": "-",
-      "Identifier": "BBG01S66DCZ8",
-      "Weight": "0.007791",
-      "Market Value": "863840.67",
-      "Shares Held": "890000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.442",
-      "Maturity": "02/14/2037"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 16,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "BANCO BILBAO VIZCAYA ARGENTARIA SA",
+      "Ticker": "-",
+      "Identifier": "BBG01LTXKLM5",
+      "Weight": "0.003594",
+      "Market Value": "398488.12",
+      "Shares Held": "400000",
+      "Asset Category": "Financials",
+      "Coupon": "5.381",
+      "Maturity": "03/13/2029"
+    },
     {
       "Name": "GENERAL MOTORS FINANCIAL COMPANY I",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Materials",
       "Coupon": "5.25",
       "Maturity": "11/08/2042"
-    },
-    {
-      "Name": "ALIBABA GROUP HOLDING LTD",
-      "Ticker": "-",
-      "Identifier": "BBG00B9TZTP3",
-      "Weight": "0.00345",
-      "Market Value": "382533.6",
-      "Shares Held": "420000",
-      "Asset Category": "Consumer Discretionary",
-      "Coupon": "4.5",
-      "Maturity": "11/28/2034"
     }
   ]
 }

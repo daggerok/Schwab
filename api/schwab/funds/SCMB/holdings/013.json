@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 13,
   "pageSize": 250,
-  "totalRows": 8564,
+  "totalRows": 8643,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,94 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "JEA FLA ELEC SYS REV",
+      "Ticker": "-",
+      "Identifier": "BBG01PPL52W4",
+      "Weight": "0.011024",
+      "Market Value": "480761.78",
+      "Shares Held": "470000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2027"
+    },
+    {
+      "Name": "NORTH CAROLINA TPK AUTH MONROE",
+      "Ticker": "-",
+      "Identifier": "BBG00FVVBK33",
+      "Weight": "0.011024",
+      "Market Value": "480760.76",
+      "Shares Held": "510000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2051"
+    },
+    {
+      "Name": "AUSTIN TEX ELEC UTIL SYS REV",
+      "Ticker": "-",
+      "Identifier": "BBG01YC2W7Q7",
+      "Weight": "0.011022",
+      "Market Value": "480662.86",
+      "Shares Held": "505000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/15/2055"
+    },
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG0169PNDP9",
+      "Weight": "0.01102",
+      "Market Value": "480567.04",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/01/2051"
+    },
+    {
+      "Name": "PENNSYLVANIA ST TPK COMMN TPK",
+      "Ticker": "-",
+      "Identifier": "BBG00L7XVXD2",
+      "Weight": "0.011014",
+      "Market Value": "480328.05",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2048"
+    },
+    {
+      "Name": "CALIFORNIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG00X3J1055",
+      "Weight": "0.011012",
+      "Market Value": "480241.65",
+      "Shares Held": "565000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "11/01/2045"
+    },
+    {
+      "Name": "MIAMI-DADE CNTY FLA WTR & SWR",
+      "Ticker": "-",
+      "Identifier": "BBG00ZYXTT98",
+      "Weight": "0.011012",
+      "Market Value": "480234.14",
+      "Shares Held": "575000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "10/01/2046"
+    },
+    {
+      "Name": "NEW JERSEY ST TPK AUTH TPK REV",
+      "Ticker": "-",
+      "Identifier": "BBG00H5WFQP5",
+      "Weight": "0.011011",
+      "Market Value": "480168.11",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "01/01/2037"
+    },
     {
       "Name": "LOS ANGELES CALIF DEPT WTR & P",
       "Ticker": "-",
@@ -322,6 +410,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "08/15/2044"
+    },
+    {
+      "Name": "NEW YORK ST TWY AUTH GEN REV",
+      "Ticker": "-",
+      "Identifier": "BBG01KZLP4N8",
+      "Weight": "0.010929",
+      "Market Value": "476589.67",
+      "Shares Held": "440000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/01/2032"
     },
     {
       "Name": "MICHIGAN ST TRUNK LINE",
@@ -2665,105 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "01/01/2046"
-    },
-    {
-      "Name": "NEW YORK N Y CITY MUN WTR FIN",
-      "Ticker": "-",
-      "Identifier": "BBG015QPP773",
-      "Weight": "0.010073",
-      "Market Value": "439279.26",
-      "Shares Held": "515000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "06/15/2045"
-    },
-    {
-      "Name": "NEW YORK ST URBAN DEV CORP REV",
-      "Ticker": "-",
-      "Identifier": "BBG00YGKP826",
-      "Weight": "0.010051",
-      "Market Value": "438321.17",
-      "Shares Held": "455000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "03/15/2036"
-    },
-    {
-      "Name": "MARYLAND ST",
-      "Ticker": "-",
-      "Identifier": "BBG0121DFX69",
-      "Weight": "0.010051",
-      "Market Value": "438307.56",
-      "Shares Held": "430000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "03/01/2028"
-    },
-    {
-      "Name": "NORTH TEX TWY AUTH REV",
-      "Ticker": "-",
-      "Identifier": "BBG00PQFPVM2",
-      "Weight": "0.010041",
-      "Market Value": "437864.09",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "01/01/2044"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG00MS8XCQ2",
-      "Weight": "0.010039",
-      "Market Value": "437813.99",
-      "Shares Held": "530000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "03/15/2048"
-    },
-    {
-      "Name": "TARRANT CNTY TEX HOSP DIST",
-      "Ticker": "-",
-      "Identifier": "BBG01F3MX1F8",
-      "Weight": "0.010037",
-      "Market Value": "437701.83",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "08/15/2043"
-    },
-    {
-      "Name": "SOUTH CAROLINA TRANSN INFRASTR",
-      "Ticker": "-",
-      "Identifier": "BBG011C8T8S6",
-      "Weight": "0.010034",
-      "Market Value": "437589.99",
-      "Shares Held": "420000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/01/2028"
-    },
-    {
-      "Name": "METROPOLITAN GOVT NASHVILLE &",
-      "Ticker": "-",
-      "Identifier": "BBG02092L571",
-      "Weight": "0.010032",
-      "Market Value": "437485.74",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "01/01/2044"
-    },
-    {
-      "Name": "TRIBOROUGH BRDG & TUNL AUTH NY",
-      "Ticker": "-",
-      "Identifier": "BBG01DD67FG4",
-      "Weight": "0.010032",
-      "Market Value": "437479.66",
-      "Shares Held": "420000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/15/2028"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 11,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ORACLE CORP",
+      "Ticker": "-",
+      "Identifier": "BBG0027G8HG9",
+      "Weight": "0.005226",
+      "Market Value": "579429.32",
+      "Shares Held": "800000",
+      "Asset Category": "Information Technology",
+      "Coupon": "5.375",
+      "Maturity": "07/15/2040"
+    },
     {
       "Name": "FNMA 30YR",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Communication Services",
       "Coupon": "3.969",
       "Maturity": "11/01/2047"
-    },
-    {
-      "Name": "INTERNATIONAL BANK FOR RECONSTRUCT",
-      "Ticker": "-",
-      "Identifier": "BBG023VWGT14",
-      "Weight": "0.004702",
-      "Market Value": "521378.11",
-      "Shares Held": "525000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.5",
-      "Maturity": "07/27/2028"
     }
   ]
 }

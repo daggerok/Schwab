@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 2278,
+  "totalRows": 2279,
   "headers": [
     "Name",
     "Ticker",
@@ -462,6 +462,15 @@
       "Market Value": "10266807.22",
       "Shares Held": "277877",
       "Asset Category": "Financials"
+    },
+    {
+      "Name": "BROOKFIELD RENEWABLE PARTNERS CLAS",
+      "Ticker": "-",
+      "Identifier": "BBG027F35RK2",
+      "Weight": "0.188167",
+      "Market Value": "10209994.61",
+      "Shares Held": "299843",
+      "Asset Category": "-"
     },
     {
       "Name": "RS GROUP PLC",
@@ -2253,15 +2262,6 @@
       "Market Value": "5120985.84",
       "Shares Held": "334653",
       "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "PALADIN ENERGY LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BC8J37",
-      "Weight": "0.094182",
-      "Market Value": "5110345.26",
-      "Shares Held": "1079321",
-      "Asset Category": "Energy"
     }
   ]
 }

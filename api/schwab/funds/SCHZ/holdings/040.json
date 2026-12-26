@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 40,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "AT&T INC",
+      "Ticker": "-",
+      "Identifier": "BBG00FWXWH32",
+      "Weight": "0.00137",
+      "Market Value": "151893.1",
+      "Shares Held": "183000",
+      "Asset Category": "Communication Services",
+      "Coupon": "5.45",
+      "Maturity": "03/01/2047"
+    },
     {
       "Name": "BURLINGTON NORTHERN SANTA FE LLC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Utilities",
       "Coupon": "3.6",
       "Maturity": "09/15/2047"
-    },
-    {
-      "Name": "HANOVER INSURANCE GROUP INC",
-      "Ticker": "-",
-      "Identifier": "BBG00WSNP572",
-      "Weight": "0.001326",
-      "Market Value": "147033.12",
-      "Shares Held": "165000",
-      "Asset Category": "Financials",
-      "Coupon": "2.5",
-      "Maturity": "09/01/2030"
     }
   ]
 }

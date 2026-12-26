@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 2278,
+  "totalRows": 2279,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "IINO KAIUN LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BN7YV0",
+      "Weight": "0.032598",
+      "Market Value": "1768767.59",
+      "Shares Held": "172494",
+      "Asset Category": "Industrials"
+    },
     {
       "Name": "FIREFLY METALS LTD",
       "Ticker": "-",
@@ -2252,15 +2261,6 @@
       "Weight": "0.024398",
       "Market Value": "1323844.77",
       "Shares Held": "60811",
-      "Asset Category": "Industrials"
-    },
-    {
-      "Name": "SBS HOLDINGS",
-      "Ticker": "-",
-      "Identifier": "BBG000C4F457",
-      "Weight": "0.024373",
-      "Market Value": "1322498.56",
-      "Shares Held": "35939",
       "Asset Category": "Industrials"
     }
   ]

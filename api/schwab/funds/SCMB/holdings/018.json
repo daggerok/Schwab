@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 18,
   "pageSize": 250,
-  "totalRows": 8564,
+  "totalRows": 8643,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,193 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "WASHINGTON D C CONVENTION & SP",
+      "Ticker": "-",
+      "Identifier": "BBG00K1GB3D5",
+      "Weight": "0.007009",
+      "Market Value": "305676.4",
+      "Shares Held": "300000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2029"
+    },
+    {
+      "Name": "LOS ANGELES CALIF UNI SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG00XH3CT32",
+      "Weight": "0.007009",
+      "Market Value": "305641.33",
+      "Shares Held": "300000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2027"
+    },
+    {
+      "Name": "WISCONSIN ST",
+      "Ticker": "-",
+      "Identifier": "BBG01WN46944",
+      "Weight": "0.007002",
+      "Market Value": "305362.93",
+      "Shares Held": "280000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/01/2036"
+    },
+    {
+      "Name": "JACKSONVILLE FLA SPL REV",
+      "Ticker": "-",
+      "Identifier": "BBG01WDCW8W9",
+      "Weight": "0.006999",
+      "Market Value": "305242.45",
+      "Shares Held": "290000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2029"
+    },
+    {
+      "Name": "UTILITY DEBT SECURITIZATION AU",
+      "Ticker": "-",
+      "Identifier": "BBG019LW0FF5",
+      "Weight": "0.006998",
+      "Market Value": "305165.98",
+      "Shares Held": "310000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "09/15/2052"
+    },
+    {
+      "Name": "AUSTIN TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG01M5WYGQ3",
+      "Weight": "0.006997",
+      "Market Value": "305122.85",
+      "Shares Held": "355000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "08/01/2044"
+    },
+    {
+      "Name": "RICHMOND VA UTIL SYS REV",
+      "Ticker": "-",
+      "Identifier": "BBG022FZCJT3",
+      "Weight": "0.006996",
+      "Market Value": "305083.63",
+      "Shares Held": "275000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/15/2036"
+    },
+    {
+      "Name": "MARIN CALIF HEALTHCARE DIST",
+      "Ticker": "-",
+      "Identifier": "BBG00HNHLCK7",
+      "Weight": "0.006995",
+      "Market Value": "305065.07",
+      "Shares Held": "300000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "08/01/2041"
+    },
+    {
+      "Name": "CORPUS CHRISTI TEX UTIL SYS RE",
+      "Ticker": "-",
+      "Identifier": "BBG01MW7FKF2",
+      "Weight": "0.006994",
+      "Market Value": "305026.83",
+      "Shares Held": "325000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/15/2049"
+    },
+    {
+      "Name": "TEXAS TRANSN COMMN CENT TEX TP",
+      "Ticker": "-",
+      "Identifier": "BBG01NQ5ZSP1",
+      "Weight": "0.00699",
+      "Market Value": "304849.74",
+      "Shares Held": "300000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "08/15/2042"
+    },
+    {
+      "Name": "OHIO ST TPK COMMN TPK REV",
+      "Ticker": "-",
+      "Identifier": "BBG014TX8MF3",
+      "Weight": "0.006988",
+      "Market Value": "304736.72",
+      "Shares Held": "285000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/15/2031"
+    },
+    {
+      "Name": "NEW YORK ST DORM AUTH SALES TA",
+      "Ticker": "-",
+      "Identifier": "BBG00LDF4171",
+      "Weight": "0.006978",
+      "Market Value": "304316.07",
+      "Shares Held": "295000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2029"
+    },
+    {
+      "Name": "SAN DIEGO CNTY CALIF REGL ARPT",
+      "Ticker": "-",
+      "Identifier": "BBG00QVCVZX3",
+      "Weight": "0.006974",
+      "Market Value": "304117.3",
+      "Shares Held": "300000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2044"
+    },
+    {
+      "Name": "LOS ANGELES CALIF DEPT WTR & P",
+      "Ticker": "-",
+      "Identifier": "BBG011DJ5FD7",
+      "Weight": "0.006973",
+      "Market Value": "304086.34",
+      "Shares Held": "300000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2041"
+    },
+    {
+      "Name": "NEW YORK N Y",
+      "Ticker": "-",
+      "Identifier": "BBG01M2Y8WD0",
+      "Weight": "0.006968",
+      "Market Value": "303876.4",
+      "Shares Held": "280000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "04/01/2034"
+    },
+    {
+      "Name": "CLARK CNTY NEV SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG01X11Q753",
+      "Weight": "0.006965",
+      "Market Value": "303750.82",
+      "Shares Held": "295000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2028"
+    },
+    {
+      "Name": "CHICAGO ILL O HARE INTL ARPT",
+      "Ticker": "-",
+      "Identifier": "BBG01YZBLFC1",
+      "Weight": "0.006965",
+      "Market Value": "303727.04",
+      "Shares Held": "280000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/01/2035"
+    },
     {
       "Name": "TRIBOROUGH BRDG & TUNL AUTH N",
       "Ticker": "-",
@@ -984,6 +1171,17 @@
       "Maturity": "03/15/2039"
     },
     {
+      "Name": "PENNSYLVANIA ST TURNPIKE COMMISSIO",
+      "Ticker": "-",
+      "Identifier": "BBG024YMNVV5",
+      "Weight": "0.006785",
+      "Market Value": "295884.65",
+      "Shares Held": "270000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2034"
+    },
+    {
       "Name": "ARIZONA ST TRANSN BRD HWY REV",
       "Ticker": "-",
       "Identifier": "BBG01J05J5F7",
@@ -1941,6 +2139,17 @@
       "Maturity": "08/01/2047"
     },
     {
+      "Name": "CONNECTICUT ST",
+      "Ticker": "-",
+      "Identifier": "BBG01TCK5S46",
+      "Weight": "0.00655",
+      "Market Value": "285625.51",
+      "Shares Held": "270000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2029"
+    },
+    {
       "Name": "ILLINOIS ST",
       "Ticker": "-",
       "Identifier": "BBG01PK2X0M5",
@@ -2005,6 +2214,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "12/01/2034"
+    },
+    {
+      "Name": "EAGLE MTN & SAGINAW TEX INDPT SCH",
+      "Ticker": "-",
+      "Identifier": "BBG00R0Z5L55",
+      "Weight": "0.006541",
+      "Market Value": "285271.53",
+      "Shares Held": "345000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "08/15/2050"
     },
     {
       "Name": "CALIFORNIA ST",
@@ -2192,6 +2412,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "11/01/2041"
+    },
+    {
+      "Name": "MISSOURI HIGHWAYS AND TRANSPORTATI",
+      "Ticker": "-",
+      "Identifier": "BBG022DV2NG0",
+      "Weight": "0.006512",
+      "Market Value": "283987.36",
+      "Shares Held": "260000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/01/2033"
     },
     {
       "Name": "LOS ANGELES CALIF DEPARTMENT OF WA",
@@ -2533,237 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "10/01/2027"
-    },
-    {
-      "Name": "METROPOLITAN WTR DIST SOUTHN C",
-      "Ticker": "-",
-      "Identifier": "BBG00PF48K79",
-      "Weight": "0.006449",
-      "Market Value": "281228.5",
-      "Shares Held": "265000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2029"
-    },
-    {
-      "Name": "HAYWARD CALIF UNI SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG00X02JBQ9",
-      "Weight": "0.006448",
-      "Market Value": "281186.16",
-      "Shares Held": "345000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "08/01/2050"
-    },
-    {
-      "Name": "CORSICANA TEX INDPT SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG020JJWF97",
-      "Weight": "0.006447",
-      "Market Value": "281167.96",
-      "Shares Held": "290000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "02/15/2056"
-    },
-    {
-      "Name": "KING & SNOHOMISH CNTYS WASH SC",
-      "Ticker": "-",
-      "Identifier": "BBG00L91NK74",
-      "Weight": "0.006446",
-      "Market Value": "281110.94",
-      "Shares Held": "275000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2036"
-    },
-    {
-      "Name": "NEW YORK CITY OF",
-      "Ticker": "-",
-      "Identifier": "BBG0215BC378",
-      "Weight": "0.006444",
-      "Market Value": "281013.11",
-      "Shares Held": "260000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/01/2033"
-    },
-    {
-      "Name": "HUDSON YDS INFRASTRUCTURE CORP",
-      "Ticker": "-",
-      "Identifier": "BBG00GSNYVL4",
-      "Weight": "0.006444",
-      "Market Value": "281003.26",
-      "Shares Held": "290000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/15/2036"
-    },
-    {
-      "Name": "PUEBLO CNTY COLO CTFS PARTN",
-      "Ticker": "-",
-      "Identifier": "BBG018CRTKJ2",
-      "Weight": "0.006443",
-      "Market Value": "280993.45",
-      "Shares Held": "350000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.5",
-      "Maturity": "07/01/2046"
-    },
-    {
-      "Name": "HOUSTON TEX UTIL SYS REV",
-      "Ticker": "-",
-      "Identifier": "BBG01MLPG9G7",
-      "Weight": "0.006437",
-      "Market Value": "280730.69",
-      "Shares Held": "275000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "11/15/2049"
-    },
-    {
-      "Name": "TRIBOROUGH BRDG & TUNL AUTH N",
-      "Ticker": "-",
-      "Identifier": "BBG01B6SPJQ9",
-      "Weight": "0.006436",
-      "Market Value": "280693.42",
-      "Shares Held": "275000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/15/2027"
-    },
-    {
-      "Name": "RICHMOND CNTY GA BRD OF EDU",
-      "Ticker": "-",
-      "Identifier": "BBG01X4YGYD1",
-      "Weight": "0.006436",
-      "Market Value": "280673.97",
-      "Shares Held": "260000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/01/2031"
-    },
-    {
-      "Name": "UNIVERSITY SOUTH ALA",
-      "Ticker": "-",
-      "Identifier": "BBG022WMT1C2",
-      "Weight": "0.006436",
-      "Market Value": "280661.79",
-      "Shares Held": "300000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2051"
-    },
-    {
-      "Name": "TEXAS ST",
-      "Ticker": "-",
-      "Identifier": "BBG00FSCTS24",
-      "Weight": "0.006436",
-      "Market Value": "280654.76",
-      "Shares Held": "275000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/01/2030"
-    },
-    {
-      "Name": "NORTH TEX MUN WTR DIST TEX WTR",
-      "Ticker": "-",
-      "Identifier": "BBG01VL06QT1",
-      "Weight": "0.006435",
-      "Market Value": "280640.6",
-      "Shares Held": "275000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "09/01/2027"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH REVS NON",
-      "Ticker": "-",
-      "Identifier": "BBG00P5FK690",
-      "Weight": "0.006435",
-      "Market Value": "280627.49",
-      "Shares Held": "275000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/01/2030"
-    },
-    {
-      "Name": "MARICOPA CNTY ARIZ SPL HEALTH",
-      "Ticker": "-",
-      "Identifier": "BBG00M7W5365",
-      "Weight": "0.006427",
-      "Market Value": "280260.94",
-      "Shares Held": "300000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "07/01/2038"
-    },
-    {
-      "Name": "POWAY CALIF UNI SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG001Y34829",
-      "Weight": "0.006427",
-      "Market Value": "280259.83",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0",
-      "Maturity": "08/01/2040"
-    },
-    {
-      "Name": "AMERICAN MUN PWR OHIO INC REV",
-      "Ticker": "-",
-      "Identifier": "BBG01K8NQLS0",
-      "Weight": "0.006426",
-      "Market Value": "280233.25",
-      "Shares Held": "265000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "02/15/2038"
-    },
-    {
-      "Name": "CENTRAL FLA EXPWY AUTH SR LIEN",
-      "Ticker": "-",
-      "Identifier": "BBG011VF25Y7",
-      "Weight": "0.006424",
-      "Market Value": "280145.86",
-      "Shares Held": "265000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2035"
-    },
-    {
-      "Name": "NEW YORK N Y CITY MUN WTR FIN",
-      "Ticker": "-",
-      "Identifier": "BBG00N2XZPB8",
-      "Weight": "0.006423",
-      "Market Value": "280105.41",
-      "Shares Held": "275000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/15/2037"
-    },
-    {
-      "Name": "MASSACHUSETTS ST",
-      "Ticker": "-",
-      "Identifier": "BBG00N0WWX28",
-      "Weight": "0.006423",
-      "Market Value": "280086.11",
-      "Shares Held": "270000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "01/01/2032"
-    },
-    {
-      "Name": "NEW MEXICO ST SEVERANCE TAX",
-      "Ticker": "-",
-      "Identifier": "BBG019Q1JG11",
-      "Weight": "0.006422",
-      "Market Value": "280045.02",
-      "Shares Held": "275000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2027"
     }
   ]
 }

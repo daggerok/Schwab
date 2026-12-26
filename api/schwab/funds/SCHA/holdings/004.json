@@ -2,7 +2,7 @@
   "ticker": "SCHA",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 1743,
+  "totalRows": 1744,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "JOHN WILEY AND SONS INC CLASS A",
+      "Ticker": "WLY",
+      "Identifier": "BBG000DPRG86",
+      "Weight": "0.046139",
+      "Market Value": "9882841.05",
+      "Shares Held": "212795",
+      "Asset Category": "Communication Services"
+    },
     {
       "Name": "COHU",
       "Ticker": "COHU",
@@ -2253,15 +2262,6 @@
       "Market Value": "5819501.73",
       "Shares Held": "183450",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "TAYSHA GENE THERAPIES",
-      "Ticker": "TSHA",
-      "Identifier": "BBG00X3J3598",
-      "Weight": "0.027044",
-      "Market Value": "5792631.79",
-      "Shares Held": "1461746",
-      "Asset Category": "Health Care"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 8,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "URUGUAY (ORIENTAL REPUBLIC OF)",
+      "Ticker": "-",
+      "Identifier": "BBG01S66DCZ8",
+      "Weight": "0.007791",
+      "Market Value": "863840.67",
+      "Shares Held": "890000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.442",
+      "Maturity": "02/14/2037"
+    },
     {
       "Name": "FHLMC 30YR UMBS SUPER",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.619",
       "Maturity": "11/06/2031"
-    },
-    {
-      "Name": "VERIZON COMMUNICATIONS INC (30NC10",
-      "Ticker": "-",
-      "Identifier": "BBG0227DF8W8",
-      "Weight": "0.006607",
-      "Market Value": "732538.34",
-      "Shares Held": "800000",
-      "Asset Category": "Communication Services",
-      "Coupon": "6.2",
-      "Maturity": "05/14/2056"
     }
   ]
 }

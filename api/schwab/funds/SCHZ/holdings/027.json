@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 27,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "BLACK HILLS CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG01XL895X8",
+      "Weight": "0.002246",
+      "Market Value": "249072.47",
+      "Shares Held": "260000",
+      "Asset Category": "Utilities",
+      "Coupon": "4.55",
+      "Maturity": "01/31/2031"
+    },
     {
       "Name": "JOHNSON & JOHNSON",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "5.405",
       "Maturity": "08/10/2033"
-    },
-    {
-      "Name": "GOLDMAN SACHS GROUP INC",
-      "Ticker": "-",
-      "Identifier": "BBG0000C4VH1",
-      "Weight": "0.002187",
-      "Market Value": "242533.51",
-      "Shares Held": "240000",
-      "Asset Category": "Financials",
-      "Coupon": "6.45",
-      "Maturity": "05/01/2036"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 8564,
+  "totalRows": 8643,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FOLSOM CORDOVA CALIF UNI SCH D",
+      "Ticker": "-",
+      "Identifier": "BBG024S9KB48",
+      "Weight": "0.022276",
+      "Market Value": "971441.65",
+      "Shares Held": "1125000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "10/01/2044"
+    },
+    {
+      "Name": "WASHINGTON D C MET AREA TRAN A",
+      "Ticker": "-",
+      "Identifier": "BBG01HPZ36H1",
+      "Weight": "0.022271",
+      "Market Value": "971237.87",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/15/2048"
+    },
+    {
+      "Name": "PFLUGERVILLE TEX",
+      "Ticker": "-",
+      "Identifier": "BBG01GSGC0H5",
+      "Weight": "0.02227",
+      "Market Value": "971193.28",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "08/01/2053"
+    },
     {
       "Name": "WASHINGTON CNTY ORE SCH DIST N",
       "Ticker": "-",
@@ -808,6 +841,17 @@
       "Maturity": "04/01/2042"
     },
     {
+      "Name": "LOS ANGELES CALIF DEPARTMENT OF WA",
+      "Ticker": "-",
+      "Identifier": "BBG01YBKG205",
+      "Weight": "0.021442",
+      "Market Value": "935080.71",
+      "Shares Held": "880000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2031"
+    },
+    {
       "Name": "MISSOURI ST HWYS & TRANS COMMN",
       "Ticker": "-",
       "Identifier": "BBG01YFW78X6",
@@ -916,6 +960,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "06/15/2028"
+    },
+    {
+      "Name": "NEW YORK ST DORM AUTH REVS NON",
+      "Ticker": "-",
+      "Identifier": "BBG01TZL8M30",
+      "Weight": "0.021312",
+      "Market Value": "929400.34",
+      "Shares Held": "845000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2034"
     },
     {
       "Name": "NEBRASKA PUB PWR DIST REV",
@@ -1169,6 +1224,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "06/01/2044"
+    },
+    {
+      "Name": "CONNECTICUT (STATE OF)",
+      "Ticker": "-",
+      "Identifier": "BBG0226C03H5",
+      "Weight": "0.02106",
+      "Market Value": "918421.67",
+      "Shares Held": "860000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "09/15/2030"
     },
     {
       "Name": "SAN DIEGO CALIF CMNTY COLLEGE",
@@ -2614,7 +2680,7 @@
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
-      "Identifier": "BBG00WML6G33",
+      "Identifier": "BBG00Y0CD7R9",
       "Weight": "0.019257",
       "Market Value": "839801.02",
       "Shares Held": "880000",
@@ -2625,7 +2691,7 @@
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
-      "Identifier": "BBG00Y0CD7R9",
+      "Identifier": "BBG00WML6G33",
       "Weight": "0.019257",
       "Market Value": "839801.02",
       "Shares Held": "880000",
@@ -2698,72 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "11/01/2028"
-    },
-    {
-      "Name": "MICHIGAN ST TRUNK LINE",
-      "Ticker": "-",
-      "Identifier": "BBG00WYY86L2",
-      "Weight": "0.019126",
-      "Market Value": "834073.59",
-      "Shares Held": "780000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/15/2030"
-    },
-    {
-      "Name": "NEW YORK CITY MUNICIPAL WATER FINA",
-      "Ticker": "-",
-      "Identifier": "BBG01YM9XSR3",
-      "Weight": "0.019116",
-      "Market Value": "833634.89",
-      "Shares Held": "750000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/15/2035"
-    },
-    {
-      "Name": "PLEASANTON CALIF UNI SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG01G2JCL54",
-      "Weight": "0.019097",
-      "Market Value": "832814.33",
-      "Shares Held": "1030000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "08/01/2052"
-    },
-    {
-      "Name": "NATIONAL FIN AUTH N H REV",
-      "Ticker": "-",
-      "Identifier": "BBG01TZKYXN7",
-      "Weight": "0.019096",
-      "Market Value": "832788.17",
-      "Shares Held": "800000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2035"
-    },
-    {
-      "Name": "KENTUCKY ST PPTY & BLDGS COMMN",
-      "Ticker": "-",
-      "Identifier": "BBG01Q1T0WJ5",
-      "Weight": "0.019096",
-      "Market Value": "832783.57",
-      "Shares Held": "800000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/01/2041"
-    },
-    {
-      "Name": "WASHINGTON D C MET AREA TRAN A",
-      "Ticker": "-",
-      "Identifier": "BBG01NPSR7Z6",
-      "Weight": "0.019095",
-      "Market Value": "832739.85",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.375",
-      "Maturity": "07/15/2059"
     }
   ]
 }

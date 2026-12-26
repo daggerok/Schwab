@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 26,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GE HEALTHCARE TECHNOLOGIES INC",
+      "Ticker": "-",
+      "Identifier": "BBG01YV6QBS3",
+      "Weight": "0.002337",
+      "Market Value": "259123.75",
+      "Shares Held": "265000",
+      "Asset Category": "Health Care",
+      "Coupon": "4.15",
+      "Maturity": "12/15/2028"
+    },
     {
       "Name": "REALTY INCOME CORPORATION",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Utilities",
       "Coupon": "2.45",
       "Maturity": "01/15/2031"
-    },
-    {
-      "Name": "BLACK HILLS CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG01XL895X8",
-      "Weight": "0.002246",
-      "Market Value": "249072.47",
-      "Shares Held": "260000",
-      "Asset Category": "Utilities",
-      "Coupon": "4.55",
-      "Maturity": "01/31/2031"
     }
   ]
 }

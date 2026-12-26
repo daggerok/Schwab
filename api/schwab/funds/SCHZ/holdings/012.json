@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 12,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "INTERNATIONAL BANK FOR RECONSTRUCT",
+      "Ticker": "-",
+      "Identifier": "BBG023VWGT14",
+      "Weight": "0.004702",
+      "Market Value": "521378.11",
+      "Shares Held": "525000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.5",
+      "Maturity": "07/27/2028"
+    },
     {
       "Name": "SBA COMMUNICATIONS CORP",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "2.848",
       "Maturity": "06/04/2031"
-    },
-    {
-      "Name": "SUMISHO AIR LEASE CORP",
-      "Ticker": "-",
-      "Identifier": "BBG026F9M9B2",
-      "Weight": "0.004344",
-      "Market Value": "481684.77",
-      "Shares Held": "500000",
-      "Asset Category": "Industrials",
-      "Coupon": "4.85",
-      "Maturity": "03/24/2031"
     }
   ]
 }

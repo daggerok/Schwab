@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 42,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CALIFORNIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG01FSP3951",
+      "Weight": "0.001273",
+      "Market Value": "141167.37",
+      "Shares Held": "150000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.125",
+      "Maturity": "03/01/2038"
+    },
     {
       "Name": "DUKE ENERGY INDIANA LLC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Utilities",
       "Coupon": "4.1",
       "Maturity": "03/15/2043"
-    },
-    {
-      "Name": "FGOLD 30YR GIANT",
-      "Ticker": "-",
-      "Identifier": "BBG00CTLZ907",
-      "Weight": "0.001197",
-      "Market Value": "132703.87",
-      "Shares Held": "149591.88",
-      "Asset Category": "Financials",
-      "Coupon": "3.5",
-      "Maturity": "06/01/2046"
     }
   ]
 }

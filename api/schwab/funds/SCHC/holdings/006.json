@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 2278,
+  "totalRows": 2279,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "SBS HOLDINGS",
+      "Ticker": "-",
+      "Identifier": "BBG000C4F457",
+      "Weight": "0.024373",
+      "Market Value": "1322498.56",
+      "Shares Held": "35939",
+      "Asset Category": "Industrials"
+    },
     {
       "Name": "EUTELSAT COMMUNICATIONS SA",
       "Ticker": "-",
@@ -2252,15 +2261,6 @@
       "Weight": "0.019033",
       "Market Value": "1032715.3",
       "Shares Held": "37107",
-      "Asset Category": "Industrials"
-    },
-    {
-      "Name": "STEF SA",
-      "Ticker": "-",
-      "Identifier": "BBG000BD8B96",
-      "Weight": "0.019015",
-      "Market Value": "1031747.55",
-      "Shares Held": "7367",
       "Asset Category": "Industrials"
     }
   ]

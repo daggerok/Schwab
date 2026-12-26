@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 32,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "REINSURANCE GROUP OF AMERICA INCOR",
+      "Ticker": "-",
+      "Identifier": "BBG00P3BM4D9",
+      "Weight": "0.001868",
+      "Market Value": "207090.06",
+      "Shares Held": "215000",
+      "Asset Category": "Financials",
+      "Coupon": "3.9",
+      "Maturity": "05/15/2029"
+    },
     {
       "Name": "TELECOM ITALIA CAPITAL SA",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "5.45",
       "Maturity": "07/15/2034"
-    },
-    {
-      "Name": "CONSOLIDATED EDISON CO OF NEW YORK",
-      "Ticker": "-",
-      "Identifier": "BBG00BFHLGL9",
-      "Weight": "0.0018",
-      "Market Value": "199628.95",
-      "Shares Held": "250000",
-      "Asset Category": "Utilities",
-      "Coupon": "4.5",
-      "Maturity": "12/01/2045"
     }
   ]
 }

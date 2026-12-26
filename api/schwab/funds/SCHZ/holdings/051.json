@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 51,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FNMA 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG003DKSXX5",
+      "Weight": "0.00027",
+      "Market Value": "29958.44",
+      "Shares Held": "33878.25",
+      "Asset Category": "Financials",
+      "Coupon": "3",
+      "Maturity": "09/01/2042"
+    },
     {
       "Name": "GNMA2 15YR",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "3.5",
       "Maturity": "11/01/2028"
-    },
-    {
-      "Name": "FGOLD 15YR",
-      "Ticker": "-",
-      "Identifier": "BBG002WC54Q1",
-      "Weight": "0.000058",
-      "Market Value": "6409.1",
-      "Shares Held": "6448.51",
-      "Asset Category": "Financials",
-      "Coupon": "2.5",
-      "Maturity": "04/01/2027"
     }
   ]
 }

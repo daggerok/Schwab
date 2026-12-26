@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 11,
   "pageSize": 250,
-  "totalRows": 8564,
+  "totalRows": 8643,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,83 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CALIFORNIA ST PUB WKS BRD LEAS",
+      "Ticker": "-",
+      "Identifier": "BBG01M9M5QD5",
+      "Weight": "0.012395",
+      "Market Value": "540549.19",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "04/01/2038"
+    },
+    {
+      "Name": "SAN JOSE CALIF UNI SCH DIST SA",
+      "Ticker": "-",
+      "Identifier": "BBG00105VDS2",
+      "Weight": "0.01239",
+      "Market Value": "540341.45",
+      "Shares Held": "600000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "0",
+      "Maturity": "08/01/2030"
+    },
+    {
+      "Name": "VIRGINIA COLLEGE BLDG AUTH VA",
+      "Ticker": "-",
+      "Identifier": "BBG00JFD0182",
+      "Weight": "0.012387",
+      "Market Value": "540189.95",
+      "Shares Held": "525000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/01/2028"
+    },
+    {
+      "Name": "CONNECTICUT ST",
+      "Ticker": "-",
+      "Identifier": "BBG01TCK5S64",
+      "Weight": "0.012387",
+      "Market Value": "540181.18",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2031"
+    },
+    {
+      "Name": "MASSACHUSETTS ST",
+      "Ticker": "-",
+      "Identifier": "BBG010JC2XV2",
+      "Weight": "0.012384",
+      "Market Value": "540064.1",
+      "Shares Held": "610000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "03/01/2036"
+    },
+    {
+      "Name": "SALES TAX SECURITIZATION CORP",
+      "Ticker": "-",
+      "Identifier": "BBG01410TLF4",
+      "Weight": "0.012377",
+      "Market Value": "539743.34",
+      "Shares Held": "535000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/01/2027"
+    },
+    {
+      "Name": "CONNECTICUT ST SPL TAX OBLIG R",
+      "Ticker": "-",
+      "Identifier": "BBG00TS9PPV9",
+      "Weight": "0.012374",
+      "Market Value": "539645.84",
+      "Shares Held": "520000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/01/2037"
+    },
     {
       "Name": "CHICAGO ILL TRAN AUTH SALES TA",
       "Ticker": "-",
@@ -2029,6 +2106,17 @@
       "Maturity": "11/15/2056"
     },
     {
+      "Name": "CONNECTICUT ST SPL TAX OBLIG R",
+      "Ticker": "-",
+      "Identifier": "BBG01QXXTP05",
+      "Weight": "0.011827",
+      "Market Value": "515757.77",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2044"
+    },
+    {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
       "Identifier": "BBG01Q9X42K8",
@@ -2676,94 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "06/15/2046"
-    },
-    {
-      "Name": "LONG IS PWR AUTH N Y ELEC SYS",
-      "Ticker": "-",
-      "Identifier": "BBG012FD30H7",
-      "Weight": "0.011693",
-      "Market Value": "509934.5",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "09/01/2033"
-    },
-    {
-      "Name": "PENNSBURY PA SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG0276NHMM4",
-      "Weight": "0.011691",
-      "Market Value": "509833.47",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.5",
-      "Maturity": "08/01/2056"
-    },
-    {
-      "Name": "LOS ANGELES CALIF DEPARTMENT OF WA",
-      "Ticker": "-",
-      "Identifier": "BBG01YBKG2F9",
-      "Weight": "0.011691",
-      "Market Value": "509826.2",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2043"
-    },
-    {
-      "Name": "JEFFERSON CNTY ALA SWR REV",
-      "Ticker": "-",
-      "Identifier": "BBG01KT3R426",
-      "Weight": "0.01169",
-      "Market Value": "509819.45",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "10/01/2040"
-    },
-    {
-      "Name": "LOS ANGELES CALIF DEPT WTR & P",
-      "Ticker": "-",
-      "Identifier": "BBG00YDFTV43",
-      "Weight": "0.011688",
-      "Market Value": "509699.75",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2040"
-    },
-    {
-      "Name": "CHAFFEY CALIF UN HIGH SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG00GSSY727",
-      "Weight": "0.011684",
-      "Market Value": "509518.22",
-      "Shares Held": "505000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "08/01/2047"
-    },
-    {
-      "Name": "NORTHERN CALIF SANTN AGYS FING",
-      "Ticker": "-",
-      "Identifier": "BBG01N52P4D8",
-      "Weight": "0.011682",
-      "Market Value": "509454.34",
-      "Shares Held": "470000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2039"
-    },
-    {
-      "Name": "DENVER COLO CITY & CNTY SCH DI",
-      "Ticker": "-",
-      "Identifier": "BBG01RRB0TD7",
-      "Weight": "0.011682",
-      "Market Value": "509441.4",
-      "Shares Held": "470000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.25",
-      "Maturity": "12/01/2040"
     }
   ]
 }

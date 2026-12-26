@@ -2,7 +2,7 @@
   "ticker": "FNDC",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 1504,
+  "totalRows": 1506,
   "headers": [
     "Name",
     "Ticker",
@@ -14,12 +14,30 @@
   ],
   "rows": [
     {
+      "Name": "WEBUILD",
+      "Ticker": "-",
+      "Identifier": "BBG0120SWB66",
+      "Weight": "0.000834",
+      "Market Value": "24733.23",
+      "Shares Held": "9734",
+      "Asset Category": "Industrials"
+    },
+    {
       "Name": "GREENCORE GROUP PLC CVR",
       "Ticker": "-",
       "Identifier": "BBG01V48CZJ7",
       "Weight": "0.000182",
       "Market Value": "5380.85",
       "Shares Held": "466519",
+      "Asset Category": "-"
+    },
+    {
+      "Name": "CONTINUAL RESTRICTED",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.000055",
+      "Market Value": "1615.52",
+      "Shares Held": "317",
       "Asset Category": "-"
     },
     {

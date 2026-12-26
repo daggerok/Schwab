@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 49,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "DOMINION ENERGY INC",
+      "Ticker": "-",
+      "Identifier": "BBG00ZSKDDQ6",
+      "Weight": "0.000649",
+      "Market Value": "71992.79",
+      "Shares Held": "100000",
+      "Asset Category": "Utilities",
+      "Coupon": "3.3",
+      "Maturity": "04/15/2041"
+    },
     {
       "Name": "FNMA 15YR",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.5",
       "Maturity": "11/20/2047"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS MIRROR",
-      "Ticker": "-",
-      "Identifier": "BBG00M1C72K9",
-      "Weight": "0.000448",
-      "Market Value": "49647.83",
-      "Shares Held": "53222.1",
-      "Asset Category": "Financials",
-      "Coupon": "4",
-      "Maturity": "06/01/2042"
     }
   ]
 }

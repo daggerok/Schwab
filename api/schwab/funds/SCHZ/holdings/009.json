@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 9,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "VERIZON COMMUNICATIONS INC (30NC10",
+      "Ticker": "-",
+      "Identifier": "BBG0227DF8W8",
+      "Weight": "0.006607",
+      "Market Value": "732538.34",
+      "Shares Held": "800000",
+      "Asset Category": "Communication Services",
+      "Coupon": "6.2",
+      "Maturity": "05/14/2056"
+    },
     {
       "Name": "BANK OF AMERICA CORP",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "03/20/2046"
-    },
-    {
-      "Name": "INDONESIA (REPUBLIC OF)",
-      "Ticker": "-",
-      "Identifier": "BBG00T1KPK71",
-      "Weight": "0.005876",
-      "Market Value": "651574.17",
-      "Shares Held": "695000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.85",
-      "Maturity": "10/15/2030"
     }
   ]
 }

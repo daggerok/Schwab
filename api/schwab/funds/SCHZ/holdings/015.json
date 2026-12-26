@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 15,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NETFLIX INC",
+      "Ticker": "-",
+      "Identifier": "BBG01P177GC0",
+      "Weight": "0.0038",
+      "Market Value": "421335.71",
+      "Shares Held": "440000",
+      "Asset Category": "Communication Services",
+      "Coupon": "4.9",
+      "Maturity": "08/15/2034"
+    },
     {
       "Name": "FNMA 30YR UMBS",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.967",
       "Maturity": "07/22/2033"
-    },
-    {
-      "Name": "BANCO BILBAO VIZCAYA ARGENTARIA SA",
-      "Ticker": "-",
-      "Identifier": "BBG01LTXKLM5",
-      "Weight": "0.003594",
-      "Market Value": "398488.12",
-      "Shares Held": "400000",
-      "Asset Category": "Financials",
-      "Coupon": "5.381",
-      "Maturity": "03/13/2029"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 46,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "TRAVELERS COMPANIES INC",
+      "Ticker": "-",
+      "Identifier": "BBG01W8XMRQ5",
+      "Weight": "0.000948",
+      "Market Value": "105130.48",
+      "Shares Held": "110000",
+      "Asset Category": "Financials",
+      "Coupon": "5.05",
+      "Maturity": "07/24/2035"
+    },
     {
       "Name": "FHLMC 15YR UMBS SUPER",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "3.5",
       "Maturity": "03/01/2042"
-    },
-    {
-      "Name": "DUKE ENERGY OHIO INC",
-      "Ticker": "-",
-      "Identifier": "BBG01VC28593",
-      "Weight": "0.000871",
-      "Market Value": "96601.88",
-      "Shares Held": "100000",
-      "Asset Category": "Utilities",
-      "Coupon": "5.3",
-      "Maturity": "06/15/2035"
     }
   ]
 }

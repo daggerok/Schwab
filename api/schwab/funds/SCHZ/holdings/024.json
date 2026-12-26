@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 24,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "MERCADOLIBRE INC",
+      "Ticker": "-",
+      "Identifier": "BBG024XZW562",
+      "Weight": "0.002538",
+      "Market Value": "281434.99",
+      "Shares Held": "300000",
+      "Asset Category": "Consumer Discretionary",
+      "Coupon": "5.85",
+      "Maturity": "09/14/2036"
+    },
     {
       "Name": "EOG RESOURCES INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.1",
       "Maturity": "09/08/2028"
-    },
-    {
-      "Name": "MARATHON PETROLEUM CORP",
-      "Ticker": "-",
-      "Identifier": "BBG00NZLLJH1",
-      "Weight": "0.002433",
-      "Market Value": "269779",
-      "Shares Held": "275000",
-      "Asset Category": "Energy",
-      "Coupon": "3.8",
-      "Maturity": "04/01/2028"
     }
   ]
 }

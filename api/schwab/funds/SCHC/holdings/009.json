@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 9,
   "pageSize": 250,
-  "totalRows": 2278,
+  "totalRows": 2279,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "MANITOU BF SA",
+      "Ticker": "-",
+      "Identifier": "BBG000BC5TF5",
+      "Weight": "0.009762",
+      "Market Value": "529685.53",
+      "Shares Held": "22002",
+      "Asset Category": "Industrials"
+    },
     {
       "Name": "SANKEI REAL ESTATE REIT",
       "Ticker": "-",
@@ -1121,7 +1130,7 @@
       "Asset Category": "Industrials"
     },
     {
-      "Name": "OSAKA STEEL LTD",
+      "Name": "OSAKA STEEL",
       "Ticker": "-",
       "Identifier": "BBG000DR2T36",
       "Weight": "0.008162",
@@ -2253,15 +2262,6 @@
       "Market Value": "296258.31",
       "Shares Held": "743668",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "LF CORP",
-      "Ticker": "-",
-      "Identifier": "BBG000Q1QK87",
-      "Weight": "0.005395",
-      "Market Value": "292730.32",
-      "Shares Held": "15362",
-      "Asset Category": "Consumer Discretionary"
     }
   ]
 }

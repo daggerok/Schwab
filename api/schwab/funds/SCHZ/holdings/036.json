@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 36,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FIRST CITIZENS BANCSHARES INC (DEL",
+      "Ticker": "-",
+      "Identifier": "BBG020MCTRG8",
+      "Weight": "0.001656",
+      "Market Value": "183609.21",
+      "Shares Held": "195000",
+      "Asset Category": "Financials",
+      "Coupon": "4.869",
+      "Maturity": "03/03/2032"
+    },
     {
       "Name": "GNMA 30YR",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "2.3",
       "Maturity": "06/01/2031"
-    },
-    {
-      "Name": "MARATHON PETROLEUM CORP",
-      "Ticker": "-",
-      "Identifier": "BBG00NZLM036",
-      "Weight": "0.001582",
-      "Market Value": "175355.67",
-      "Shares Held": "230000",
-      "Asset Category": "Energy",
-      "Coupon": "4.5",
-      "Maturity": "04/01/2048"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 17,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ALIBABA GROUP HOLDING LTD",
+      "Ticker": "-",
+      "Identifier": "BBG00B9TZTP3",
+      "Weight": "0.00345",
+      "Market Value": "382533.6",
+      "Shares Held": "420000",
+      "Asset Category": "Consumer Discretionary",
+      "Coupon": "4.5",
+      "Maturity": "11/28/2034"
+    },
     {
       "Name": "TAKEDA PHARMACEUTICAL CO LTD",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.6",
       "Maturity": "03/18/2046"
-    },
-    {
-      "Name": "NOMURA HOLDINGS INC",
-      "Ticker": "-",
-      "Identifier": "BBG00VX9BFX3",
-      "Weight": "0.00325",
-      "Market Value": "360298.85",
-      "Shares Held": "400000",
-      "Asset Category": "Financials",
-      "Coupon": "2.679",
-      "Maturity": "07/16/2030"
     }
   ]
 }

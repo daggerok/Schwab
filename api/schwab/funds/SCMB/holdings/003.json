@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 8564,
+  "totalRows": 8643,
   "headers": [
     "Name",
     "Ticker",
@@ -2172,6 +2172,17 @@
       "Maturity": "11/15/2038"
     },
     {
+      "Name": "OKLAHOMA TURNPIKE AUTHORITY",
+      "Ticker": "-",
+      "Identifier": "BBG027GCN9W8",
+      "Weight": "0.028016",
+      "Market Value": "1221758.07",
+      "Shares Held": "1250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.12",
+      "Maturity": "01/01/2057"
+    },
+    {
       "Name": "CALIFORNIA EDL FACS AUTH REV",
       "Ticker": "-",
       "Identifier": "BBG004HTN7Q0",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "12/15/2036"
-    },
-    {
-      "Name": "METROPOLITAN GOVT NASHVILLE &",
-      "Ticker": "-",
-      "Identifier": "BBG01Q5RMKR8",
-      "Weight": "0.027004",
-      "Market Value": "1177624.57",
-      "Shares Held": "1245000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "01/01/2039"
     }
   ]
 }

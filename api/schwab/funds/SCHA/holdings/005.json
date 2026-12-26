@@ -2,7 +2,7 @@
   "ticker": "SCHA",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 1743,
+  "totalRows": 1744,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "TAYSHA GENE THERAPIES",
+      "Ticker": "TSHA",
+      "Identifier": "BBG00X3J3598",
+      "Weight": "0.027044",
+      "Market Value": "5792631.79",
+      "Shares Held": "1461746",
+      "Asset Category": "Health Care"
+    },
     {
       "Name": "TURNING POINT BRANDS",
       "Ticker": "TPB",
@@ -2253,15 +2262,6 @@
       "Market Value": "3433099.37",
       "Shares Held": "493620",
       "Asset Category": "Health Care"
-    },
-    {
-      "Name": "SMARTFINANCIAL INC",
-      "Ticker": "SMBK",
-      "Identifier": "BBG000BP0F16",
-      "Weight": "0.016005",
-      "Market Value": "3428190.08",
-      "Shares Held": "85880",
-      "Asset Category": "Financials"
     }
   ]
 }

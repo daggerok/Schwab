@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 39,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "SPIRE INC (30.5NC5.25)",
+      "Ticker": "-",
+      "Identifier": "BBG01YLHQS49",
+      "Weight": "0.001444",
+      "Market Value": "160146.94",
+      "Shares Held": "165000",
+      "Asset Category": "Utilities",
+      "Coupon": "6.25",
+      "Maturity": "06/01/2056"
+    },
     {
       "Name": "COLGATE-PALMOLIVE CO",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Utilities",
       "Coupon": "5.55",
       "Maturity": "03/15/2054"
-    },
-    {
-      "Name": "AT&T INC",
-      "Ticker": "-",
-      "Identifier": "BBG00FWXWH32",
-      "Weight": "0.00137",
-      "Market Value": "151893.1",
-      "Shares Held": "183000",
-      "Asset Category": "Communication Services",
-      "Coupon": "5.45",
-      "Maturity": "03/01/2047"
     }
   ]
 }

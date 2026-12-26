@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 47,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "DUKE ENERGY OHIO INC",
+      "Ticker": "-",
+      "Identifier": "BBG01VC28593",
+      "Weight": "0.000871",
+      "Market Value": "96601.88",
+      "Shares Held": "100000",
+      "Asset Category": "Utilities",
+      "Coupon": "5.3",
+      "Maturity": "06/15/2035"
+    },
     {
       "Name": "SIXTH STREET SPECIALTY LENDING INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4.5",
       "Maturity": "12/01/2043"
-    },
-    {
-      "Name": "PROGRESSIVE CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG00006F4T9",
-      "Weight": "0.000787",
-      "Market Value": "87262.84",
-      "Shares Held": "85000",
-      "Asset Category": "Financials",
-      "Coupon": "6.625",
-      "Maturity": "03/01/2029"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FHLMC 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG022W8DFL9",
+      "Weight": "0.017256",
+      "Market Value": "1913344.57",
+      "Shares Held": "1958748.13",
+      "Asset Category": "Financials",
+      "Coupon": "5.5",
+      "Maturity": "06/01/2056"
+    },
     {
       "Name": "FHLMC 30YR UMBS",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "4",
       "Maturity": "08/01/2053"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG01JXKCRC0",
-      "Weight": "0.012895",
-      "Market Value": "1429754.9",
-      "Shares Held": "1460418.38",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.5",
-      "Maturity": "02/20/2054"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 45,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GATX CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG00Z3VVDR8",
+      "Weight": "0.001041",
+      "Market Value": "115471.93",
+      "Shares Held": "195000",
+      "Asset Category": "Industrials",
+      "Coupon": "3.1",
+      "Maturity": "06/01/2051"
+    },
     {
       "Name": "MARVELL TECHNOLOGY INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Consumer Staples",
       "Coupon": "5.4",
       "Maturity": "06/15/2040"
-    },
-    {
-      "Name": "TRAVELERS COMPANIES INC",
-      "Ticker": "-",
-      "Identifier": "BBG01W8XMRQ5",
-      "Weight": "0.000948",
-      "Market Value": "105130.48",
-      "Shares Held": "110000",
-      "Asset Category": "Financials",
-      "Coupon": "5.05",
-      "Maturity": "07/24/2035"
     }
   ]
 }

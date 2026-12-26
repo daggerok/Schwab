@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FHMS_K078",
+      "Ticker": "-",
+      "Identifier": "BBG00LD5FXT7",
+      "Weight": "0.010481",
+      "Market Value": "1162133.44",
+      "Shares Held": "1183000",
+      "Asset Category": "Financials",
+      "Coupon": "3.854",
+      "Maturity": "06/25/2028"
+    },
     {
       "Name": "CITIGROUP INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.5",
       "Maturity": "10/10/2031"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG01SJ8MMB4",
-      "Weight": "0.008852",
-      "Market Value": "981511.99",
-      "Shares Held": "983065.46",
-      "Asset Category": "Fixed Income",
-      "Coupon": "6",
-      "Maturity": "06/20/2055"
     }
   ]
 }

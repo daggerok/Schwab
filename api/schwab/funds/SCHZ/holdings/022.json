@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 22,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ARES CAPITAL CORPORATION",
+      "Ticker": "-",
+      "Identifier": "BBG0222R0X71",
+      "Weight": "0.002722",
+      "Market Value": "301852.16",
+      "Shares Held": "310000",
+      "Asset Category": "Financials",
+      "Coupon": "5.55",
+      "Maturity": "01/15/2030"
+    },
     {
       "Name": "HUMANA INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Consumer Discretionary",
       "Coupon": "1.875",
       "Maturity": "09/15/2031"
-    },
-    {
-      "Name": "TRANSCONT GAS PIPE LINE",
-      "Ticker": "-",
-      "Identifier": "BBG020W10DY3",
-      "Weight": "0.002633",
-      "Market Value": "291913.24",
-      "Shares Held": "310000",
-      "Asset Category": "Energy",
-      "Coupon": "5.1",
-      "Maturity": "03/15/2036"
     }
   ]
 }

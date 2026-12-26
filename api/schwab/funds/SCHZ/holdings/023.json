@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 23,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "TRANSCONT GAS PIPE LINE",
+      "Ticker": "-",
+      "Identifier": "BBG020W10DY3",
+      "Weight": "0.002633",
+      "Market Value": "291913.24",
+      "Shares Held": "310000",
+      "Asset Category": "Energy",
+      "Coupon": "5.1",
+      "Maturity": "03/15/2036"
+    },
     {
       "Name": "NEXTERA ENERGY CAPITAL HOLDINGS IN",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Health Care",
       "Coupon": "5.125",
       "Maturity": "02/15/2053"
-    },
-    {
-      "Name": "MERCADOLIBRE INC",
-      "Ticker": "-",
-      "Identifier": "BBG024XZW562",
-      "Weight": "0.002538",
-      "Market Value": "281434.99",
-      "Shares Held": "300000",
-      "Asset Category": "Consumer Discretionary",
-      "Coupon": "5.85",
-      "Maturity": "09/14/2036"
     }
   ]
 }

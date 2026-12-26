@@ -2,7 +2,7 @@
   "ticker": "FNDC",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 1504,
+  "totalRows": 1506,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "SUMITOMO WAREHOUSE LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BN8VS9",
+      "Weight": "0.025986",
+      "Market Value": "770246.86",
+      "Shares Held": "32525",
+      "Asset Category": "Industrials"
+    },
     {
       "Name": "SBS HOLDINGS",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "30654.46",
       "Shares Held": "320993.15",
       "Asset Category": "-"
-    },
-    {
-      "Name": "WEBUILD",
-      "Ticker": "-",
-      "Identifier": "BBG0120SWB66",
-      "Weight": "0.000834",
-      "Market Value": "24733.23",
-      "Shares Held": "9734",
-      "Asset Category": "Industrials"
     }
   ]
 }

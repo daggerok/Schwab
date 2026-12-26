@@ -2,7 +2,7 @@
   "ticker": "FNDC",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 1504,
+  "totalRows": 1506,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "CAIRN HOMES PLC",
+      "Ticker": "-",
+      "Identifier": "BBG009BSWF89",
+      "Weight": "0.05117",
+      "Market Value": "1516717.95",
+      "Shares Held": "523670",
+      "Asset Category": "Consumer Discretionary"
+    },
     {
       "Name": "NOK GROUP",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "1101381.1",
       "Shares Held": "65104",
       "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "NETLINK NBN TRUST UNITS",
-      "Ticker": "-",
-      "Identifier": "BBG00H1NYR49",
-      "Weight": "0.037036",
-      "Market Value": "1097765.23",
-      "Shares Held": "1547088",
-      "Asset Category": "Communication Services"
     }
   ]
 }

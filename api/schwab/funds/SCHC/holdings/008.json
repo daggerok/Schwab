@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 8,
   "pageSize": 250,
-  "totalRows": 2278,
+  "totalRows": 2279,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "NORWEGIAN KRONE",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.013818",
+      "Market Value": "749788.83",
+      "Shares Held": "7437001.63",
+      "Asset Category": "-"
+    },
     {
       "Name": "FUTABA INDUSTRIAL LTD",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "531453.98",
       "Shares Held": "140236",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "MANITOU BF SA",
-      "Ticker": "-",
-      "Identifier": "BBG000BC5TF5",
-      "Weight": "0.009762",
-      "Market Value": "529685.53",
-      "Shares Held": "22002",
-      "Asset Category": "Industrials"
     }
   ]
 }

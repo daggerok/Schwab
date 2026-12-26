@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 21,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG01R06ZDY1",
+      "Weight": "0.002843",
+      "Market Value": "315266.85",
+      "Shares Held": "322765.25",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.5",
+      "Maturity": "03/20/2055"
+    },
     {
       "Name": "META PLATFORMS INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "5.55",
       "Maturity": "11/20/2030"
-    },
-    {
-      "Name": "ARES CAPITAL CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG0222R0X71",
-      "Weight": "0.002722",
-      "Market Value": "301852.16",
-      "Shares Held": "310000",
-      "Asset Category": "Financials",
-      "Coupon": "5.55",
-      "Maturity": "01/15/2030"
     }
   ]
 }

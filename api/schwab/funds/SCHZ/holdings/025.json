@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 25,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "MARATHON PETROLEUM CORP",
+      "Ticker": "-",
+      "Identifier": "BBG00NZLLJH1",
+      "Weight": "0.002433",
+      "Market Value": "269779",
+      "Shares Held": "275000",
+      "Asset Category": "Energy",
+      "Coupon": "3.8",
+      "Maturity": "04/01/2028"
+    },
     {
       "Name": "ZOETIS INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "7",
       "Maturity": "10/01/2054"
-    },
-    {
-      "Name": "GE HEALTHCARE TECHNOLOGIES INC",
-      "Ticker": "-",
-      "Identifier": "BBG01YV6QBS3",
-      "Weight": "0.002337",
-      "Market Value": "259123.75",
-      "Shares Held": "265000",
-      "Asset Category": "Health Care",
-      "Coupon": "4.15",
-      "Maturity": "12/15/2028"
     }
   ]
 }

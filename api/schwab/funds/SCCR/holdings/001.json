@@ -2,7 +2,7 @@
   "ticker": "SCCR",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 627,
+  "totalRows": 630,
   "headers": [
     "Name",
     "Ticker",
@@ -168,6 +168,17 @@
       "Asset Category": "Financials",
       "Coupon": "5",
       "Maturity": "02/01/2056"
+    },
+    {
+      "Name": "UNIVERSITY OF NORTH CAROLINA-CHAPE",
+      "Ticker": "-",
+      "Identifier": "BBG0077GDSS5",
+      "Weight": "0.675241",
+      "Market Value": "13543137.78",
+      "Shares Held": "14765000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.847",
+      "Maturity": "12/01/2034"
     },
     {
       "Name": "GOLDMAN SACHS GROUP INC/THE",
@@ -2546,6 +2557,17 @@
       "Maturity": "10/01/2035"
     },
     {
+      "Name": "MIAMI-DADE CNTY FLA",
+      "Ticker": "-",
+      "Identifier": "BBG01KDTYPY6",
+      "Weight": "0.11728",
+      "Market Value": "2352253.3",
+      "Shares Held": "2330000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.663",
+      "Maturity": "11/01/2033"
+    },
+    {
       "Name": "FNMA 30YR UMBS SUPER",
       "Ticker": "-",
       "Identifier": "BBG022NQL1B2",
@@ -2742,28 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.444",
       "Maturity": "04/01/2039"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH REVS NON",
-      "Ticker": "-",
-      "Identifier": "BBG01V9YJJ40",
-      "Weight": "0.104019",
-      "Market Value": "2086285.65",
-      "Shares Held": "2120000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.989",
-      "Maturity": "07/01/2045"
-    },
-    {
-      "Name": "FHLMC 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG01X5V3TW0",
-      "Weight": "0.103781",
-      "Market Value": "2081500.77",
-      "Shares Held": "2686153.68",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2",
-      "Maturity": "08/01/2052"
     }
   ]
 }

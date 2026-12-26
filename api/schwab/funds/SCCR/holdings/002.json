@@ -2,7 +2,7 @@
   "ticker": "SCCR",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 627,
+  "totalRows": 630,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,28 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK ST DORM AUTH REVS NON",
+      "Ticker": "-",
+      "Identifier": "BBG01V9YJJ40",
+      "Weight": "0.104019",
+      "Market Value": "2086285.65",
+      "Shares Held": "2120000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.989",
+      "Maturity": "07/01/2045"
+    },
+    {
+      "Name": "FHLMC 30YR UMBS SUPER",
+      "Ticker": "-",
+      "Identifier": "BBG01X5V3TW0",
+      "Weight": "0.103781",
+      "Market Value": "2081500.77",
+      "Shares Held": "2686153.68",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2",
+      "Maturity": "08/01/2052"
+    },
     {
       "Name": "FNMA 30YR UMBS",
       "Ticker": "-",
@@ -102,6 +124,17 @@
       "Asset Category": "Financials",
       "Coupon": "2",
       "Maturity": "03/01/2052"
+    },
+    {
+      "Name": "MIAMI-DADE CNTY FLA",
+      "Ticker": "-",
+      "Identifier": "BBG0125KBWR2",
+      "Weight": "0.099548",
+      "Market Value": "1996617.05",
+      "Shares Held": "2430000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.312",
+      "Maturity": "10/01/2033"
     },
     {
       "Name": "PORT MORROW ORE",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.129",
       "Maturity": "10/01/2033"
-    },
-    {
-      "Name": "RHODE ISLAND HSG & MTG FIN COR",
-      "Ticker": "-",
-      "Identifier": "BBG01SKH1PJ0",
-      "Weight": "0.02445",
-      "Market Value": "490383.21",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.956",
-      "Maturity": "10/01/2033"
-    },
-    {
-      "Name": "FNMA 30YR UMBS SUPER",
-      "Ticker": "-",
-      "Identifier": "BBG01F5WSR18",
-      "Weight": "0.024419",
-      "Market Value": "489772.86",
-      "Shares Held": "580241.94",
-      "Asset Category": "Financials",
-      "Coupon": "3",
-      "Maturity": "02/01/2052"
-    },
-    {
-      "Name": "COLLEGE LAW SAN FRANCISCO REV",
-      "Ticker": "-",
-      "Identifier": "BBG01ZL1P1X9",
-      "Weight": "0.024399",
-      "Market Value": "489368.89",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.542",
-      "Maturity": "08/01/2039"
     }
   ]
 }

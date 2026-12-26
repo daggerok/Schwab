@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 4,
   "pageSize": 250,
-  "totalRows": 2278,
+  "totalRows": 2279,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "ALZCHEM GROUP N AG",
+      "Ticker": "-",
+      "Identifier": "BBG000BVQ2K3",
+      "Weight": "0.043823",
+      "Market Value": "2377839.98",
+      "Shares Held": "14842",
+      "Asset Category": "Materials"
+    },
     {
       "Name": "ACEA",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "1770748.26",
       "Shares Held": "14901",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "IINO KAIUN LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BN7YV0",
-      "Weight": "0.032598",
-      "Market Value": "1768767.59",
-      "Shares Held": "172494",
-      "Asset Category": "Industrials"
     }
   ]
 }

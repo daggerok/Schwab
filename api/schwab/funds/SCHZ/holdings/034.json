@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 34,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GOLUB CAPITAL PRIVATE CREDIT FUND",
+      "Ticker": "-",
+      "Identifier": "BBG01TZ06NY2",
+      "Weight": "0.001764",
+      "Market Value": "195577.09",
+      "Shares Held": "200000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.8",
+      "Maturity": "09/12/2029"
+    },
     {
       "Name": "AUGUSTA SPINCO CORP",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Industrials",
       "Coupon": "5.45",
       "Maturity": "09/15/2033"
-    },
-    {
-      "Name": "HPS CORPORATE LENDING FUND",
-      "Ticker": "-",
-      "Identifier": "BBG01SJXY6L0",
-      "Weight": "0.001715",
-      "Market Value": "190102.63",
-      "Shares Held": "200000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.95",
-      "Maturity": "04/14/2032"
     }
   ]
 }

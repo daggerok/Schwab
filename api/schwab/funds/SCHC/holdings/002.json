@@ -2,7 +2,7 @@
   "ticker": "SCHC",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 2278,
+  "totalRows": 2279,
   "headers": [
     "Name",
     "Ticker",
@@ -13,6 +13,15 @@
     "Asset Category"
   ],
   "rows": [
+    {
+      "Name": "PALADIN ENERGY LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BC8J37",
+      "Weight": "0.094182",
+      "Market Value": "5110345.26",
+      "Shares Held": "1079321",
+      "Asset Category": "Energy"
+    },
     {
       "Name": "BUDIMEX SA",
       "Ticker": "-",
@@ -2253,15 +2262,6 @@
       "Market Value": "3337176.88",
       "Shares Held": "11636",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "SAFESTORE HOLDINGS REIT PLC",
-      "Ticker": "-",
-      "Identifier": "BBG000R0NLV3",
-      "Weight": "0.061449",
-      "Market Value": "3334261.84",
-      "Shares Held": "450803",
-      "Asset Category": "Real Estate"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 29,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CME GROUP INC",
+      "Ticker": "-",
+      "Identifier": "BBG0057JGTR9",
+      "Weight": "0.00211",
+      "Market Value": "233996.8",
+      "Shares Held": "250000",
+      "Asset Category": "Financials",
+      "Coupon": "5.3",
+      "Maturity": "09/15/2043"
+    },
     {
       "Name": "NATIONAL RURAL UTILITIES COOPERATI",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Health Care",
       "Coupon": "2.25",
       "Maturity": "05/15/2050"
-    },
-    {
-      "Name": "VISA INC",
-      "Ticker": "-",
-      "Identifier": "BBG00HMW6JK7",
-      "Weight": "0.002022",
-      "Market Value": "224218.95",
-      "Shares Held": "310000",
-      "Asset Category": "Financials",
-      "Coupon": "3.65",
-      "Maturity": "09/15/2047"
     }
   ]
 }

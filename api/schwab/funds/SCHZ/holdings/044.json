@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 44,
   "pageSize": 250,
-  "totalRows": 12819,
+  "totalRows": 12820,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "PUBLIC SERVICE ELECTRIC AND GAS CO",
+      "Ticker": "-",
+      "Identifier": "BBG00R9ZYXX7",
+      "Weight": "0.001118",
+      "Market Value": "123995.19",
+      "Shares Held": "200000",
+      "Asset Category": "Utilities",
+      "Coupon": "3.15",
+      "Maturity": "01/01/2050"
+    },
     {
       "Name": "WASTE MANAGEMENT INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "2.3",
       "Maturity": "08/15/2060"
-    },
-    {
-      "Name": "GATX CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG00Z3VVDR8",
-      "Weight": "0.001041",
-      "Market Value": "115471.93",
-      "Shares Held": "195000",
-      "Asset Category": "Industrials",
-      "Coupon": "3.1",
-      "Maturity": "06/01/2051"
     }
   ]
 }

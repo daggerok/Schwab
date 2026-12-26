@@ -2,7 +2,7 @@
   "ticker": "SCHA",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 1743,
+  "totalRows": 1744,
   "headers": [
     "Name",
     "Ticker",
@@ -867,6 +867,15 @@
       "Market Value": "21546254.8",
       "Shares Held": "374386",
       "Asset Category": "Energy"
+    },
+    {
+      "Name": "ISHARES CORE S&P SMALL-CAP ETF",
+      "Ticker": "IJR",
+      "Identifier": "-",
+      "Weight": "0.100399",
+      "Market Value": "21504886.52",
+      "Shares Held": "160000",
+      "Asset Category": "-"
     },
     {
       "Name": "STONEX GROUP INC",
@@ -2253,15 +2262,6 @@
       "Market Value": "16100428.64",
       "Shares Held": "303394",
       "Asset Category": "Materials"
-    },
-    {
-      "Name": "DOLBY LABORATORIES CLASS A",
-      "Ticker": "DLB",
-      "Identifier": "BBG000DGLWP8",
-      "Weight": "0.075122",
-      "Market Value": "16090869.08",
-      "Shares Held": "317086",
-      "Asset Category": "Information Technology"
     }
   ]
 }

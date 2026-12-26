@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 8564,
+  "totalRows": 8643,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "COOK CNTY ILL",
+      "Ticker": "-",
+      "Identifier": "BBG0249ZV819",
+      "Weight": "0.024107",
+      "Market Value": "1051315.39",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/15/2029"
+    },
+    {
+      "Name": "SPRINGFIELD ILL ELEC REV",
+      "Ticker": "-",
+      "Identifier": "BBG01QGNRVD1",
+      "Weight": "0.024086",
+      "Market Value": "1050382.76",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/01/2040"
+    },
+    {
+      "Name": "SALT RIV PROJ AGRIC IMPT & PWR",
+      "Ticker": "-",
+      "Identifier": "BBG01Q0S75L7",
+      "Weight": "0.024076",
+      "Market Value": "1049929.61",
+      "Shares Held": "1040000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.25",
+      "Maturity": "01/01/2054"
+    },
     {
       "Name": "NEW YORK ST DORM AUTH ST PERS",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "3",
       "Maturity": "09/01/2046"
-    },
-    {
-      "Name": "FOLSOM CORDOVA CALIF UNI SCH D",
-      "Ticker": "-",
-      "Identifier": "BBG024S9KB48",
-      "Weight": "0.022276",
-      "Market Value": "971441.65",
-      "Shares Held": "1125000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "10/01/2044"
-    },
-    {
-      "Name": "WASHINGTON D C MET AREA TRAN A",
-      "Ticker": "-",
-      "Identifier": "BBG01HPZ36H1",
-      "Weight": "0.022271",
-      "Market Value": "971237.87",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/15/2048"
-    },
-    {
-      "Name": "PFLUGERVILLE TEX",
-      "Ticker": "-",
-      "Identifier": "BBG01GSGC0H5",
-      "Weight": "0.02227",
-      "Market Value": "971193.28",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/01/2053"
     }
   ]
 }
