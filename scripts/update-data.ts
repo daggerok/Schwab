@@ -4,7 +4,7 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -283,7 +283,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -343,7 +343,7 @@ const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 export const FETCH_TIMEOUT_MS = 45_000; // covers headers and body
 const PROXY_SLEEP_SECONDS = 3.2; // r.jina.ai anonymous tier is ~20 requests per minute
 
-let API_ROOT = new URL('../api/schwab/', import.meta.url);
+let API_ROOT = new URL('../api/schwab/', pathToFileURL(__filename).href);
 let INDEX_FILE = new URL('index.json', API_ROOT);
 let STATE_FILE = new URL('update-state.json', API_ROOT);
 
@@ -881,12 +881,12 @@ function labelText(found: { value: string; labelText: string } | null): string {
 
 function linkUrls(source: string, pattern: RegExp): string[] {
   const urls = new Set<string>();
-  for (const match of String(source ?? '').matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)) if (pattern.test(match[1])) urls.add(decodeEntities(match[1]));
-  for (const match of String(source ?? '').matchAll(/href\s*=\s*"([^"]+)"/gi)) {
+  for (const match of Array.from(String(source ?? '').matchAll(/\]\((https?:\/\/[^)\s]+)\)/g))) if (pattern.test(match[1])) urls.add(decodeEntities(match[1]));
+  for (const match of Array.from(String(source ?? '').matchAll(/href\s*=\s*"([^"]+)"/gi))) {
     const url = absoluteUrl(match[1]);
     if (url && pattern.test(url)) urls.add(url);
   }
-  return [...urls];
+  return Array.from(urls);
 }
 
 // ---------------------------------------------------------------------------
@@ -926,7 +926,7 @@ export function parseCatalogText(text: string): CatalogFund[] {
   const linkPattern = /\[([A-Z][A-Z0-9.]{1,5})\s+([^\]]+?)\]\((https?:\/\/[^)\s]*\/products\/([a-z0-9.-]+))\)/g;
   for (let index = 0; index < lines.length; index += 1) {
     const line = lines[index];
-    for (const match of line.matchAll(linkPattern)) {
+    for (const match of Array.from(line.matchAll(linkPattern))) {
       const ticker = sanitizeTicker(match[1]);
       if (!ticker || ticker.toLowerCase() !== match[4].toLowerCase()) continue;
       const name = cleanText(match[2].replace(/\*\*/g, ''));
@@ -988,7 +988,7 @@ export function parseCatalogText(text: string): CatalogFund[] {
     }
   }
   if (!funds.size) throw new Error('Schwab product finder: no ETF rows found');
-  return [...funds.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 // ---------------------------------------------------------------------------
@@ -1988,7 +1988,7 @@ async function writePages(fundDir: URL, ticker: string, kind: 'holdings' | 'hist
     kept.add(name);
     await writeIfChanged(new URL(name, dir), { ticker, page: page + 1, pageSize, totalRows: rows.length, headers, rows: rows.slice(page * pageSize, (page + 1) * pageSize) });
   }
-  return { pages: [...kept].sort().map((name) => `${kind}/${name}`), pageSize, totalRows: rows.length, ...(kind === 'holdings' ? { asOfDate, asOf: asOfDate ? formatDate(asOfDate) : '—', source } : { asOf: asOfDate ? formatDate(asOfDate) : '—', source }) };
+  return { pages: Array.from(kept).sort().map((name) => `${kind}/${name}`), pageSize, totalRows: rows.length, ...(kind === 'holdings' ? { asOfDate, asOf: asOfDate ? formatDate(asOfDate) : '—', source } : { asOf: asOfDate ? formatDate(asOfDate) : '—', source }) };
 }
 
 /** Stale pages go only after the new meta.json is written, so a crash never leaves a manifest pointing at removed pages. */
@@ -2509,7 +2509,7 @@ function configLines(config: UpdaterConfig): string[] {
     `CONCURRENCY=${config.concurrency}`,
     `AUM=${config.aum ? JSON.stringify(config.aum) : '—'}`,
     `TER=${config.ter ? JSON.stringify(config.ter) : '—'}`,
-    `TICKERS=${config.tickers ? [...config.tickers].join(',') : 'all'}`,
+    `TICKERS=${config.tickers ? Array.from(config.tickers).join(',') : 'all'}`,
     `EDGAR_FALLBACK=${config.edgarFallback}`,
     `HISTORY_RANGE=${config.historyRange}`,
   ];
@@ -2603,7 +2603,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => ['YTD', '1Y', '3Y', '5Y', '10Y'].map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 export function resolveControls(
   file: unknown = {},
@@ -2690,7 +2690,7 @@ export async function main(): Promise<void> {
 
   const previous = await readPreviousIndex();
   // The index must list every fund that has a meta.json, even when an earlier run shrank it.
-  for (const [ticker, row] of await readMissingRows(new Set(previous.keys()))) previous.set(ticker, row);
+  for (const [ticker, row] of Array.from(await readMissingRows(new Set(previous.keys())))) previous.set(ticker, row);
   const catalog = new Map<string, CatalogFund>();
   let catalogSource = 'previous api/schwab/index.json';
   if (!config.skipSchwab) {
@@ -2710,10 +2710,10 @@ export async function main(): Promise<void> {
   }
   // The live catalog (null when only the published feed is known): a catalog-only row it no longer lists is dropped, never retried.
   const live = catalog.size ? Array.from(catalog.keys()) : null;
-  if (!catalog.size) for (const [ticker, row] of previous) catalog.set(ticker, parsePreviousFund(ticker, row));
-  if (live) for (const [ticker, row] of previous) if (!catalog.has(ticker) && row.dataFile) catalog.set(ticker, parsePreviousFund(ticker, row));
+  if (!catalog.size) for (const [ticker, row] of Array.from(previous)) catalog.set(ticker, parsePreviousFund(ticker, row));
+  if (live) for (const [ticker, row] of Array.from(previous)) if (!catalog.has(ticker) && row.dataFile) catalog.set(ticker, parsePreviousFund(ticker, row));
 
-  const universe = [...catalog.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  const universe = Array.from(catalog.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
   if (!universe.length) throw new Error('No catalog rows available. Run this where www.schwabassetmanagement.com is reachable or seed api/schwab/index.json first.');
   console.log(`[ ${'catalog'.padEnd(9)} ] ${universe.length} Schwab ETFs (${catalogSource})`);
 
@@ -2781,7 +2781,7 @@ export async function main(): Promise<void> {
   const candleRows = candlesTap(chartFetch);
   const rangeRows = priceRangesTap(candleRows.fetchChart);
   const benchRows = benchmarkTap(rangeRows.fetchChart, benchmarks);
-  const funds = await withBenchmark(API_ROOT, await withDividends(API_ROOT, await withSwing(API_ROOT, await withRange52w(API_ROOT, markClosedFunds([...byTicker.values()].sort((a, b) => String(a.ticker).localeCompare(String(b.ticker))), CLOSED_FUNDS))), {
+  const funds = await withBenchmark(API_ROOT, await withDividends(API_ROOT, await withSwing(API_ROOT, await withRange52w(API_ROOT, markClosedFunds(Array.from(byTicker.values()).sort((a, b) => String(a.ticker).localeCompare(String(b.ticker))), CLOSED_FUNDS))), {
     fetchChart: benchRows.fetchChart,
     tickers: config.skipYahoo ? [] : results.map((row) => String(row.ticker)),
     previous: Array.from(previous.values()), concurrency: config.concurrency,
@@ -2806,9 +2806,9 @@ export async function main(): Promise<void> {
   if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `### Schwab data update\n\n- updated: ${results.length}\n- failed: ${failures}\n- counts: ${counts.funds} funds / ${counts.holdings.toLocaleString('en-US')} holdings rows / ${counts.history.toLocaleString('en-US')} history rows\n`, 'utf8');
 }
 
-if ((import.meta as { main?: boolean }).main) {
+if (require.main === module) {
   if (process.argv.some((arg) => ['-h', '--help', 'help'].includes(arg))) console.log(USAGE.trim());
-  else await main().catch((error) => { console.error(error instanceof Error ? error.stack : String(error)); process.exitCode = 1; });
+  else main().catch((error) => { console.error(error instanceof Error ? error.stack : String(error)); process.exitCode = 1; });
 }
 
 // <holdings-guard> shared block of .claude/tools/etfs/etf-std/holdings-guard.block.ts, applied by apply-holdings-guard.ts: never edit it in one repo
