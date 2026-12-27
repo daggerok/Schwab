@@ -876,7 +876,7 @@ const FILTER_DEBOUNCE_MS = 250;
 const columnFilterState: { filters: Record<string, Record<string, string>>; typeOverrides: Record<string, Record<string, ColType>>; show: boolean; sticky: boolean } = { filters: {}, typeOverrides: {}, show: true, sticky: false }; // sticky: # = rank before the column filters
 
 /** What the last render of a scope computed: the columns, the types in use and the detected types (header badges read it). */
-const filterInfo: Record<string, { columns: FilterColumn[]; types: ColType[]; detected: ColType[] }> = {};
+const filterInfo: Record<string, { columns: FilterColumn[]; types: ColType[]; detected: ColType[]; lists: Array<ChoiceList | null> }> = {};
 
 const filterTimers: Map<string, any> = new Map();
 let suppressTableAnimation = false;
@@ -930,8 +930,8 @@ function applyColumnFilters(scope: string, rows: any[], columns: FilterColumn[],
     }
     return detectColType(texts);
   });
-  const types = columns.map((col, i) => typeOverrideFor(scope, col.key) || detected[i]);
-  filterInfo[scope] = { columns, types, detected };
+  const { types, lists } = columnTypesAndLists(scope, columns, sample, detected);
+  filterInfo[scope] = { columns, types, detected, lists };
   const active: Array<{ col: FilterColumn; type: ColType; test: (num: number, text: string) => boolean }> = [];
   columns.forEach((col, i) => {
     const expression = filterExpressionFor(scope, col.key);
@@ -1182,13 +1182,458 @@ function bindClearFilters(): void {
 }
 // ---- ui-std clear-filters: end ----
 
+// ---- ui-std choice-filter: start (ui-std choice-filter.tsx, ported by choice.ts) ----
+// 3d. Pick lists of the column heads: rules (pure, no DOM)
+// The functions of accounts src/shared/choice-filter.ts and named-ranges.ts under the same names; isEmptyCell and ColType come from
+// block 3b (filter-engine.tsx). Never edit it in one repo
+
+// A column's filter picked from a list (owner 2026-11-28: a filter icon by the Account and Type headers, "we can still
+// do complex filters by typing"). The picks live IN the filter text, as parts the filter engine already understands:
+// ="value" is an exact match and a comma is OR, so `="Stocks …1234", ="ETFs …5678"` shows those two accounts.
+// Whatever else was typed stays where it is, and the text can be edited by hand afterwards
+
+/**
+ * How a pick matches a cell: `exact` (="value", the whole cell) or `contains` (the bare value, a cell holding it among
+ * others: the Sweep chips "PWH PWL", owner 2026-12-07; no chip is a piece of another, so a bare chip finds only itself)
+ */
+type ChoiceMatch = 'exact' | 'contains';
+/**
+ * The list's entry for the cells that hold nothing (owner 2026-12-11: ETFs and funds have no Sector, "--"): last in a
+ * list, it picks the engine's own empty filter `?`, which a comma combines with the other picks (OR). The sentinel is
+ * never a cell text; ui/ChoiceFilter draws it as the cell shows an empty one
+ */
+const EMPTY_CHOICE = '\u0000empty';
+/** the part of a filter text that picks this value */
+const choicePart = (value: string, match: ChoiceMatch = 'exact'): string => (value === EMPTY_CHOICE ? '?' : match === 'contains' ? value.replace(/[",]/g, '') : `="${value.replace(/"/g, '')}"`);
+
+/** a filter text cut at its commas (those outside quotes), trimmed, empty parts dropped */
+function filterParts(text: string): string[] {
+  const out: string[] = [];
+  let cur = '';
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text.charAt(i);
+    if (ch === '"') quoted = !quoted;
+    if (ch === ',' && !quoted) { out.push(cur.trim()); cur = ''; } else cur += ch;
+  }
+  out.push(cur.trim());
+  return out.filter(Boolean);
+}
+
+const same = (a: string, b: string): boolean => a.toLowerCase() === b.toLowerCase();
+
+/** the values of `choices` the filter text picks */
+function pickedChoices(text: string, choices: readonly string[], match: ChoiceMatch = 'exact'): string[] {
+  const parts = filterParts(text);
+  return choices.filter((c) => parts.some((p) => same(p, choicePart(c, match))));
+}
+
+/** the filter text with this value picked or, when it was, not picked any more; other parts keep their place */
+function toggleChoice(text: string, value: string, match: ChoiceMatch = 'exact'): string {
+  const parts = filterParts(text);
+  const part = choicePart(value, match);
+  return (parts.some((p) => same(p, part)) ? parts.filter((p) => !same(p, part)) : parts.concat(part)).join(', ');
+}
+
+/** the filter text with every value picked (the list's All, owner 2026-12-06: "either all to select all or none to
+ * unselect all"): what was typed by hand stays */
+function pickAll(text: string, choices: readonly string[], match: ChoiceMatch = 'exact'): string {
+  return clearChoices(text, choices, match).split(', ').filter(Boolean).concat(choices.map((c) => choicePart(c, match))).join(', ');
+}
+/** what the two buttons under a list can do: All while a value is not picked yet, None while one is picked */
+function listButtons(text: string, choices: readonly string[], match: ChoiceMatch = 'exact'): { all: boolean; none: boolean } {
+  const n = pickedChoices(text, choices, match).length;
+  return { all: n < choices.length, none: n > 0 };
+}
+/** the filter text with no pick left (the list's None): what was typed by hand stays */
+function clearChoices(text: string, choices: readonly string[], match: ChoiceMatch = 'exact'): string {
+  const picks = choices.map((c) => choicePart(c, match));
+  return filterParts(text).filter((p) => !picks.some((c) => same(c, p))).join(', ');
+}
+
+/** what a list does with the filter text: which choices it ticks and what each click writes (ChoiceFilter draws it) */
+interface ListRules { picked: (text: string) => string[]; toggle: (text: string, choice: string) => string; all: (text: string) => string; none: (text: string) => string }
+const choiceRules = (choices: readonly string[], match: ChoiceMatch = 'exact'): ListRules => ({ picked: (t) => pickedChoices(t, choices, match), toggle: (t, c) => toggleChoice(t, c, match), all: (t) => pickAll(t, choices, match), none: (t) => clearChoices(t, choices, match) });
+
+/** the values a column offers: every text it shows, once each, in order */
+function choicesOf<T>(rows: readonly T[], text: (row: T) => string): string[] {
+  const seen = new Set<string>();
+  rows.forEach((r) => { const v = text(r).trim(); if (v) seen.add(v); });
+  return Array.from(seen).sort((a, b) => a.localeCompare(b));
+}
+
+/** the most values a column may hold to be picked from a list without asking (more is typed into the filter) */
+const ENUM_MAX = 24;
+/**
+ * The values of a column that reads like an enum (owner 2026-12-06: "for stuff which like enums we want to have quick
+ * filters for selection not typing ... for repeatable words ... like Freq, Qualified, Sector, Type"): its texts repeat
+ * (fewer different values than filled cells), 2 to ENUM_MAX of them; else none. Only text columns ask it (ui/TypedHead)
+ */
+function enumChoices(texts: readonly string[], max = ENUM_MAX): string[] {
+  const trimmed = texts.map((x) => x.trim());
+  const filled = trimmed.filter((x) => !isEmptyCell(x));
+  const gaps = trimmed.length > filled.length;
+  const seen = new Set(filled);
+  // an empty cell is a value of its own, last: one word and some empty cells (a flag) is a list of two
+  if (seen.size < (gaps ? 1 : 2) || seen.size > max || seen.size >= filled.length) return [];
+  const values = Array.from(seen).sort((a, b) => a.localeCompare(b));
+  return gaps ? values.concat(EMPTY_CHOICE) : values;
+}
+/** the list of every enum-like column of a table, by its key, from all its rows (before the filters, so a pick stays) */
+function enumColumns<T>(cols: ReadonlyArray<{ key: string; text: (row: T) => string }>, rows: readonly T[], max = ENUM_MAX): Record<string, string[]> {
+  const out: Record<string, string[]> = {};
+  cols.forEach((c) => { const values = enumChoices(rows.map((r) => c.text(r)), max); if (values.length) out[c.key] = values; });
+  return out;
+}
+
+// The named classes of a numeric column (owner 2026-12-11: Market cap offers Mega to Micro in its list, before the column's
+// name): a pick writes the range into the column's filter text, `10B..<200B`, neighbours join into one range, classes
+// that are not neighbours are joined by a comma (OR). The text stays editable by hand; a text the list did not write
+// shows no ticks
+
+/** one named class of a numeric column: min <= value < max; a missing end is open. Declared largest first, neighbours share an end */
+interface NamedRange { name: string; min?: number; max?: number }
+interface RangeList { ranges: readonly NamedRange[]; choices: readonly string[] }
+const MARKET_CAP_RANGES: readonly NamedRange[] = [
+  { name: 'Mega', min: 200e9 }, { name: 'Large', min: 10e9, max: 200e9 }, { name: 'Mid', min: 2e9, max: 10e9 },
+  { name: 'Small', min: 300e6, max: 2e9 }, { name: 'Micro', max: 300e6 },
+];
+
+const UNITS: ReadonlyArray<[number, string]> = [[1e12, 'T'], [1e9, 'B'], [1e6, 'M'], [1e3, 'K']];
+
+/** a bound as the filter engine reads it: 200e9 is `200B`, 1.5e9 is `1.5B`, 2500 is `2.5K` */
+function rangeNumber(n: number): string {
+  for (const [unit, letter] of UNITS) {
+    if (Math.abs(n) >= unit && Number((n / unit).toFixed(3)) * unit === n) return `${Number((n / unit).toFixed(3))}${letter}`;
+  }
+  return String(n);
+}
+
+/** the filter part of the neighbouring classes `from` to `to` (positions in the declared order, from <= to) */
+function runText(ranges: readonly NamedRange[], from: number, to: number): string {
+  const min = ranges[to].min;
+  const max = ranges[from].max;
+  if (max === undefined) return min === undefined ? '!?' : `${rangeNumber(min)}+`;
+  if (min === undefined) return `..<${rangeNumber(max)}`;
+  return `${rangeNumber(min)}..<${rangeNumber(max)}`;
+}
+
+/** the filter text of the picked classes: each longest row of neighbours is one range, joined by commas, `?` last */
+function rangeText(ranges: readonly NamedRange[], picked: readonly string[]): string {
+  const on = ranges.map((r) => picked.indexOf(r.name) >= 0);
+  const parts: string[] = [];
+  for (let i = 0; i < ranges.length; i++) {
+    if (!on[i]) continue;
+    let j = i;
+    while (j + 1 < ranges.length && on[j + 1]) j++;
+    parts.push(runText(ranges, i, j));
+    i = j;
+  }
+  if (picked.indexOf(EMPTY_CHOICE) >= 0) parts.push('?');
+  return parts.join(', ');
+}
+
+const norm = (s: string): string => filterParts(s).map((p) => p.toLowerCase().replace(/\s+/g, '')).join(',');
+
+/** the classes a filter text picks: only a text the list itself writes counts, anything else is no ticks */
+function rangePicks(text: string, ranges: readonly NamedRange[]): string[] {
+  const known = new Map<string, string[]>();
+  for (let i = 0; i < ranges.length; i++) {
+    for (let j = i; j < ranges.length; j++) known.set(norm(runText(ranges, i, j)), ranges.slice(i, j + 1).map((r) => r.name));
+  }
+  const picks = new Set<string>();
+  for (const part of filterParts(text)) {
+    const key = norm(part);
+    if (key === '?') { picks.add(EMPTY_CHOICE); continue; }
+    const names = known.get(key);
+    if (!names) return [];
+    names.forEach((n) => picks.add(n));
+  }
+  const out = ranges.map((r) => r.name).filter((n) => picks.has(n));
+  if (picks.has(EMPTY_CHOICE)) out.push(EMPTY_CHOICE);
+  return norm(rangeText(ranges, out)) === norm(text) ? out : [];
+}
+
+/** the filter text with this class picked or, when it was, not picked any more; a text typed by hand is replaced by the one pick */
+function toggleRange(text: string, ranges: readonly NamedRange[], name: string): string {
+  const picks = rangePicks(text, ranges);
+  return rangeText(ranges, picks.indexOf(name) >= 0 ? picks.filter((p) => p !== name) : picks.concat(name));
+}
+
+/** the range a class stands for, shown as its tooltip; none for the empty cells */
+function rangeHint(ranges: readonly NamedRange[], name: string): string | undefined {
+  const i = ranges.findIndex((r) => r.name === name);
+  return i < 0 ? undefined : runText(ranges, i, i);
+}
+
+/** the list of every column that has named ranges, by its key; `?` is offered when some row has no number */
+function rangeColumns<T>(cols: ReadonlyArray<{ key: string; value?: (row: T) => number | null | undefined; namedRanges?: readonly NamedRange[] }>, rows: readonly T[]): Record<string, RangeList> {
+  const out: Record<string, RangeList> = {};
+  cols.forEach((c) => {
+    if (!c.namedRanges) return;
+    const gap = rows.some((r) => { const v = c.value?.(r); return typeof v !== 'number' || !Number.isFinite(v); });
+    out[c.key] = { ranges: c.namedRanges, choices: c.namedRanges.map((r) => r.name).concat(gap ? [EMPTY_CHOICE] : []) };
+  });
+  return out;
+}
+
+const rangeRules = (list: RangeList): ListRules => ({
+  picked: (t) => rangePicks(t, list.ranges),
+  toggle: (t, c) => toggleRange(t, list.ranges, c),
+  all: () => rangeText(list.ranges, list.choices),
+  none: () => '',
+});
+
+// ---- a table that declares no columns: which types a column may have, where its list stands ----
+
+/** a text column whose words repeat is a column of words: it keeps the text type, so its list never disappears; null = any type */
+function allowedColTypes(detected: ColType, hasList: boolean): ColType[] | null {
+  return detected === 'string' && hasList ? ['string'] : null;
+}
+
+/** the type in use: the one set with the badge (or saved earlier) when the column may have it, else the detected one */
+function effectiveColType(detected: ColType, override: ColType | undefined, allowed: ColType[] | null): ColType {
+  return override && (!allowed || allowed.includes(override)) ? override : detected;
+}
+
+/** what a click on the type badge sets: the next allowed type, round and round; reset (Shift+click) returns to the detected one */
+function nextColType(current: ColType, detected: ColType, reset: boolean, allowed: ColType[] | null): ColType {
+  if (reset) return detected;
+  const cycle = allowed || ALL_COL_TYPES;
+  return cycle[(cycle.indexOf(current) + 1) % cycle.length];
+}
+
+const CHOICE_EDGE = 8; // px kept free at the window edges
+const CHOICE_GAP = 4; // px between the button and its list
+const CHOICE_MIN_ROOM = 120;
+const CHOICE_MAX_ROOM = 288;
+
+/** where a list opens: under its button, above it when there is no room below, always inside the window; a longer list scrolls inside */
+function choiceSpot(anchor: { left: number; top: number; bottom: number }, size: { width: number; height: number }, view: { width: number; height: number }): { left: number; top: number; maxHeight: number } {
+  const below = view.height - anchor.bottom - CHOICE_GAP - CHOICE_EDGE;
+  const above = anchor.top - CHOICE_GAP - CHOICE_EDGE;
+  const wanted = Math.min(CHOICE_MAX_ROOM, size.height);
+  const up = below < Math.min(wanted, CHOICE_MIN_ROOM) && above > below;
+  const maxHeight = Math.floor(Math.min(CHOICE_MAX_ROOM, up ? above : below));
+  const left = Math.max(CHOICE_EDGE, Math.min(anchor.left, view.width - size.width - CHOICE_EDGE));
+  return { left: Math.round(left), top: Math.round(up ? anchor.top - CHOICE_GAP - Math.min(wanted, maxHeight) : anchor.bottom + CHOICE_GAP), maxHeight };
+}
+// ---- ui-std choice-filter: end ----
+
+// ---- ui-std choice-ui: start (ui-std choice-ui.tsx, ported by choice.ts) ----
+// Pick lists of the column heads: the sliders icon before a column's name and its list (after accounts ui/ChoiceFilter.tsx; pattern
+// ui-filter-engine "Picking values from a list"). A pick is written into the column's own filter text, nothing else is stored.
+// One list for the page, drawn over it at the icon. The head is written anew on every render, so the icon is always looked up by its
+// column, never kept. CSS: choice.css. Never edit it in one repo
+
+type ChoiceList = { choices: string[]; rules: ListRules; empty: string };
+
+/** Columns whose words the toolbar already offers in a dropdown (no second list), and the columns one searches, never picks. */
+const CHOICE_TOOLBAR_KEYS = ['brand', 'category'];
+const CHOICE_SEARCH_LABELS = ['ticker', 'symbol', 'name', 'fund name'];
+const CHOICE_ICON = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>';
+const CHOICE_RENDER_SCROLL_MS = 300; // a render puts the table back where it was: its own scrolls do not close the list
+
+/** The lists of a table's text columns, from all its rows before the search and the filters; kept while the rows are the same array. */
+const choiceListCache: WeakMap<any[], { sig: string; lists: Array<ChoiceList | null> }> = new WeakMap();
+let choiceOpen: { scope: string; key: string; byKeyboard: boolean } | null = null;
+let choiceRenderedAt = 0;
+
+/** `texts`: is the column read as text, by detection or by its badge; a number or a date has no list of words. */
+function choiceListsFor(scope: string, columns: FilterColumn[], sample: any[], texts: boolean[]): Array<ChoiceList | null> {
+  const sig = JSON.stringify([scope, sample.length, columns.map((col, i) => [col.key, texts[i]])]);
+  const cached = choiceListCache.get(sample);
+  if (cached && cached.sig === sig) return cached.lists;
+  const lists = columns.map((col, i): ChoiceList | null => {
+    if (!texts[i] || (scope === 'catalog' && CHOICE_TOOLBAR_KEYS.includes(col.key)) || CHOICE_SEARCH_LABELS.includes(col.label.toLowerCase())) return null;
+    const cells = sample.map(row => col.text(row));
+    const choices = enumChoices(cells);
+    if (!choices.length) return null;
+    // the empty cells are drawn as the table draws them: their own mark, a dash where the cell text is blank
+    return { choices, rules: choiceRules(choices), empty: cells.find(text => text.trim() !== '' && isEmptyCell(text)) || '—' };
+  });
+  choiceListCache.set(sample, { sig, lists });
+  return lists;
+}
+
+/** The types in use and the lists of the columns of a table (applyColumnFilters records them for the head). */
+function columnTypesAndLists(scope: string, columns: FilterColumn[], sample: any[], detected: ColType[]): { types: ColType[]; lists: Array<ChoiceList | null> } {
+  const found = choiceListsFor(scope, columns, sample, columns.map((col, i) => detected[i] === 'string' || typeOverrideFor(scope, col.key) === 'string'));
+  const types = columns.map((col, i) => effectiveColType(detected[i], typeOverrideFor(scope, col.key), allowedColTypes(detected[i], found[i] !== null)));
+  return { types, lists: found.map((list, i) => (types[i] === 'string' ? list : null)) };
+}
+
+function choiceListOf(scope: string, key: string): { label: string; list: ChoiceList } | null {
+  const info = filterInfo[scope];
+  const index = info ? info.columns.findIndex(col => col.key === key) : -1;
+  const list = index < 0 ? null : info.lists[index];
+  return list ? { label: info.columns[index].label, list } : null;
+}
+
+/** The icon before a column's name; empty for a column without a list. */
+function choiceButtonFor(key: string): string {
+  const scope = currentFilterScope();
+  const found = choiceListOf(scope, key);
+  if (!found) return '';
+  const picked = found.list.rules.picked(filterExpressionFor(scope, key)).length;
+  const title = picked ? `${found.label}: ${picked} chosen. Click to choose` : `${found.label}: choose from a list`;
+  const open = choiceOpen !== null && choiceOpen.scope === scope && choiceOpen.key === key;
+  return `<button type="button" class="choice-btn${picked ? ' is-picked' : ''}" data-choice-col="${escapeHtml(key)}" data-filter-scope="${escapeHtml(scope)}" aria-haspopup="listbox" aria-expanded="${open}" title="${escapeHtml(title)}" aria-label="${escapeHtml(title)}">${CHOICE_ICON}</button>`;
+}
+
+function choiceButton(scope: string, key: string): any {
+  return Array.from(el.tableHead.querySelectorAll('button[data-choice-col]')).find((node: any) => node.dataset.choiceCol === key && node.dataset.filterScope === scope) || null;
+}
+
+function choiceListBox(): any {
+  return document.getElementById('choice-list');
+}
+
+function closeChoiceList(backToButton = false): void {
+  if (!choiceOpen) return;
+  const { scope, key, byKeyboard } = choiceOpen;
+  choiceOpen = null;
+  const box = choiceListBox();
+  if (box) box.hidden = true;
+  const button = choiceButton(scope, key);
+  if (!button) return;
+  button.setAttribute('aria-expanded', 'false');
+  if (!backToButton) return;
+  if (!byKeyboard) { // opened with the mouse: the focus goes back without a ring
+    button.setAttribute('data-quiet', '');
+    button.addEventListener('blur', () => button.removeAttribute('data-quiet'), { once: true });
+  }
+  button.focus({ preventScroll: true });
+}
+
+/** Ticks and the two buttons as the filter text says; the rows are written anew only when the values themselves changed. */
+function paintChoiceList(): void {
+  const box = choiceListBox();
+  const found = choiceOpen ? choiceListOf(choiceOpen.scope, choiceOpen.key) : null;
+  if (!choiceOpen || !box || !found) return;
+  const { choices, rules, empty } = found.list;
+  let rows: any[] = Array.from(box.querySelectorAll('.choice-opt'));
+  if (rows.length !== choices.length || rows.some((row, i) => row.dataset.choice !== choices[i])) {
+    rows.forEach(row => row.remove());
+    rows = choices.map(choice => {
+      const row: any = document.createElement('label');
+      row.className = 'choice-opt dd-opt';
+      row.setAttribute('role', 'option');
+      row.dataset.choice = choice; // set here, not in HTML: the parser would change the sentinel of the empty cells
+      row.innerHTML = `<input type="checkbox" class="ui-check" /><span>${escapeHtml(choice === EMPTY_CHOICE ? empty : choice)}</span>`;
+      box.insertBefore(row, box.lastElementChild);
+      return row;
+    });
+  }
+  box.setAttribute('aria-label', found.label);
+  const picked = rules.picked(filterExpressionFor(choiceOpen.scope, choiceOpen.key));
+  rows.forEach(row => {
+    const on = picked.includes(row.dataset.choice);
+    row.setAttribute('aria-selected', String(on));
+    row.querySelector('input').checked = on;
+  });
+  const all = box.querySelector('[data-choice-all]');
+  const none = box.querySelector('[data-choice-none]');
+  const active = document.activeElement;
+  all.disabled = picked.length === choices.length;
+  none.disabled = picked.length === 0;
+  if (active === all && all.disabled) none.focus();
+  else if (active === none && none.disabled) all.focus();
+}
+
+function openChoiceList(scope: string, key: string, byKeyboard: boolean): void {
+  const box = choiceListBox();
+  const button = choiceButton(scope, key);
+  if (!box || !button || !choiceListOf(scope, key)) return;
+  choiceOpen = { scope, key, byKeyboard };
+  button.setAttribute('aria-expanded', 'true');
+  box.style.maxHeight = '';
+  box.hidden = false;
+  paintChoiceList();
+  box.scrollTop = 0;
+  const spot = choiceSpot(button.getBoundingClientRect(), { width: box.offsetWidth, height: box.offsetHeight }, { width: window.innerWidth, height: window.innerHeight });
+  box.style.left = `${spot.left}px`;
+  box.style.top = `${spot.top}px`;
+  box.style.maxHeight = `${spot.maxHeight}px`;
+  if (byKeyboard) box.querySelector('input').focus({ preventScroll: true });
+}
+
+/** After every render: the open list shows the filter as it is now, or closes when its column is gone. */
+function syncChoiceList(): void {
+  if (!choiceOpen) return;
+  choiceRenderedAt = performance.now();
+  const button = choiceButton(choiceOpen.scope, choiceOpen.key);
+  if (button && button.offsetParent !== null) paintChoiceList();
+  else closeChoiceList();
+}
+
+/** The new filter text applies at once and the list stays open. */
+function applyChoice(next: (rules: ListRules, text: string) => string): void {
+  const found = choiceOpen ? choiceListOf(choiceOpen.scope, choiceOpen.key) : null;
+  if (!choiceOpen || !found) return;
+  const { scope, key } = choiceOpen;
+  choiceRenderedAt = performance.now();
+  flushFilter(scope, key, next(found.list.rules, filterExpressionFor(scope, key)));
+  paintChoiceList();
+}
+
+function bindChoiceLists(): void {
+  const box: any = document.createElement('div');
+  box.id = 'choice-list';
+  box.className = 'choice-list ui-pop themed-scroll';
+  box.hidden = true;
+  box.setAttribute('role', 'listbox');
+  box.setAttribute('aria-multiselectable', 'true');
+  box.innerHTML = '<div class="choice-acts"><button type="button" class="dd-act" data-choice-all>All</button><button type="button" class="dd-act" data-choice-none>None</button></div>';
+  document.body.appendChild(box);
+  const ownButton = (target: any): any => (target instanceof Element ? target.closest('button[data-choice-col]') : null);
+
+  el.tableHead.addEventListener('click', (event: any) => {
+    const button = ownButton(event.target);
+    if (!button) return;
+    event.stopPropagation();
+    const { choiceCol, filterScope } = button.dataset;
+    const again = choiceOpen !== null && choiceOpen.key === choiceCol && choiceOpen.scope === filterScope;
+    closeChoiceList();
+    if (!again) openChoiceList(filterScope, choiceCol, event.detail === 0); // Enter and Space click with a detail of 0
+  });
+  box.addEventListener('change', (event: any) => {
+    const row = event.target.closest('.choice-opt');
+    if (row) applyChoice((rules, text) => rules.toggle(text, row.dataset.choice));
+  });
+  box.addEventListener('click', (event: any) => {
+    if (event.target.closest('[data-choice-all]')) applyChoice((rules, text) => rules.all(text));
+    else if (event.target.closest('[data-choice-none]')) applyChoice((rules, text) => rules.none(text));
+  });
+  document.addEventListener('pointerdown', (event: any) => {
+    if (!choiceOpen || box.contains(event.target)) return;
+    const button = ownButton(event.target);
+    if (!button || button.dataset.choiceCol !== choiceOpen.key) closeChoiceList();
+  }, true);
+  document.addEventListener('keydown', (event: any) => {
+    if (!choiceOpen) return;
+    if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); closeChoiceList(true); return; }
+    if (event.key !== 'Tab' || !box.contains(event.target)) return;
+    // the list stands at the end of the page: Tab past its first or last control goes back to the icon
+    const controls: any[] = Array.from(box.querySelectorAll('input, button:not(:disabled)'));
+    if (event.target !== (event.shiftKey ? controls[0] : controls[controls.length - 1])) return;
+    event.preventDefault();
+    closeChoiceList(true);
+  }, true);
+  document.addEventListener('scroll', (event: any) => {
+    if (choiceOpen && !box.contains(event.target) && performance.now() - choiceRenderedAt > CHOICE_RENDER_SCROLL_MS) closeChoiceList();
+  }, { capture: true, passive: true });
+  window.addEventListener('resize', () => closeChoiceList());
+}
+// ---- ui-std choice-ui: end ----
+
 /** Header badge click: next type in the cycle; Shift+click returns to auto-detection. */
 function cycleColumnType(scope: string, key: string, reset: boolean): void {
   const info = filterInfo[scope];
   const index = info ? info.columns.findIndex(col => col.key === key) : -1;
   const detected: ColType = info && index >= 0 ? info.detected[index] : 'string';
-  const current = typeOverrideFor(scope, key) || detected;
-  const next = reset ? detected : ALL_COL_TYPES[(ALL_COL_TYPES.indexOf(current) + 1) % ALL_COL_TYPES.length];
+  const current = info && index >= 0 ? info.types[index] : typeOverrideFor(scope, key) || detected;
+  const next = nextColType(current, detected, reset, allowedColTypes(detected, choiceListOf(scope, key) !== null));
   const map = { ...(columnFilterState.typeOverrides[scope] || {}) };
   if (next === detected) delete map[key];
   else map[key] = next;
@@ -1216,6 +1661,7 @@ function bindColumnFilterEvents(): void {
     });
   }
   bindClearFilters();
+  bindChoiceLists();
   el.tableHead.addEventListener('input', (event: any) => {
     const target = event.target;
     if (target && target.dataset && target.dataset.filterCol !== undefined) scheduleFilter(target.dataset.filterScope, target.dataset.filterCol, target.value);
@@ -2855,6 +3301,7 @@ function render(keepRows = true): void {
   renderStaticLoadSentinel();
   renderFilterControls();
   syncHeadHeight();
+  syncChoiceList();
   restoreViewAnchor(anchor, keepRows);
   applySavedView();
   renderTableActions();
@@ -3076,7 +3523,7 @@ function sortHeader(label: string, key: string, numeric = false, extraClass = ''
   const arrow = active ? (state.sortDir === 'asc' ? ' ↑' : ' ↓') : '';
   const align = numeric ? ' text-right' : '';
   const tooltip = getHeaderTooltip(label);
-  return `<th class="py-3.5 px-4${align}${extraClass ? ' ' + extraClass : ''}" title="${escapeHtml(tooltip)}"><div class="flex items-center gap-1.5${numeric ? ' justify-end' : ''}"><button data-sort="${escapeHtml(key)}" title="${escapeHtml(tooltip)}" class="uppercase tracking-wider hover:text-blue-600 dark:hover:text-blue-400 focus:outline-hidden focus:text-blue-600 dark:focus:text-blue-400">${escapeHtml(label)}${arrow}</button>${filterBadgeFor(key)}</div></th>`;
+  return `<th class="py-3.5 px-4${align}${extraClass ? ' ' + extraClass : ''}" title="${escapeHtml(tooltip)}"><div class="flex items-center gap-1.5${numeric ? ' justify-end' : ''}">${choiceButtonFor(key)}<button data-sort="${escapeHtml(key)}" title="${escapeHtml(tooltip)}" class="uppercase tracking-wider hover:text-blue-600 dark:hover:text-blue-400 focus:outline-hidden focus:text-blue-600 dark:focus:text-blue-400">${escapeHtml(label)}${arrow}</button>${filterBadgeFor(key)}</div></th>`;
 }
 
 const STICKY_RANK_TIP = 'Sticky rank: the position of the row in the table sorted by the current column, before the column filters. Column filters only hide rows, so the numbers keep gaps (1, 4, 7...); the sort, the search and the top panel (categories, blacklist) rank again. Sticky # off: 1..N of the shown rows.';
