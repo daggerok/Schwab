@@ -7,13 +7,13 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/fndx",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/fndx",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 24 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDX/FNDX_FundHoldings_2026-12-24.CSV",
+    "productPageAsOf": "Dec 28 2026",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDX/FNDX_FundHoldings_2026-12-28.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDX/FNDX_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDX/FNDX_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FNDX",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (FNDX_FundHoldings_2026-12-24.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (FNDX_FundHoldings_2026-12-28.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
@@ -35,19 +35,19 @@
   "nav": {
     "display": "$32.01",
     "value": 32.01,
-    "asOfDate": "Dec 24 2026"
+    "asOfDate": "Dec 28 2026"
   },
   "marketPrice": {
-    "display": "$32.01",
-    "value": 32.01,
-    "asOfDate": "Dec 28 2026",
+    "display": "$32.02",
+    "value": 32.015,
+    "asOfDate": "Dec 29 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
-  "closePriceAsOfDate": "Dec 28 2026",
+  "closePriceAsOfDate": "Dec 29 2026",
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Dec 24 2026",
+    "display": "-0.01%",
+    "value": -0.01,
+    "asOfDate": "Dec 28 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
@@ -60,7 +60,7 @@
     "sharesOutstanding": 882700000,
     "portfolioTurnover": 12.39,
     "publishedTotalHoldings": 725,
-    "bidAskMidpoint": 32.02
+    "bidAskMidpoint": 32.01
   },
   "yields": {
     "dividendYield": 1.47,
@@ -81,8 +81,8 @@
       "mo1Text": "-1.65%",
       "mo3": -0.31,
       "mo3Text": "-0.31%",
-      "qtd": 2.18,
-      "qtdText": "2.18%",
+      "qtd": 2.19,
+      "qtdText": "2.19%",
       "ytd": 19.6,
       "ytdText": "19.60%",
       "yr1": 19.96,
@@ -334,9 +334,9 @@
     ],
     "pageSize": 250,
     "totalRows": 725,
-    "asOfDate": "2026-12-24",
-    "asOf": "Dec 24 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (FNDX_FundHoldings_2026-12-24.CSV, via read-only rendering proxy)",
+    "asOfDate": "2026-12-28",
+    "asOf": "Dec 28 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (FNDX_FundHoldings_2026-12-28.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
     "publishedTotalHoldings": 725
   },
@@ -348,8 +348,8 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3362,
-    "asOf": "Dec 28 2026",
+    "totalRows": 3363,
+    "asOf": "Dec 29 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
