@@ -7,13 +7,13 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/fndb",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/fndb",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 28 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDB/FNDB_FundHoldings_2026-12-28.CSV",
+    "productPageAsOf": "Dec 29 2026",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDB/FNDB_FundHoldings_2026-12-29.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDB/FNDB_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/FNDB/FNDB_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FNDB",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (FNDB_FundHoldings_2026-12-28.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (FNDB_FundHoldings_2026-12-29.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$31.07",
-    "value": 31.07,
-    "asOfDate": "Dec 28 2026"
+    "display": "$31.05",
+    "value": 31.05,
+    "asOfDate": "Dec 29 2026"
   },
   "marketPrice": {
     "display": "$31.07",
@@ -47,19 +47,19 @@
   "premiumDiscount": {
     "display": "-0.03%",
     "value": -0.03,
-    "asOfDate": "Dec 28 2026",
+    "asOfDate": "Dec 29 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
     "display": "$1.53 B",
-    "value": 1528619956.65,
-    "asOfDate": "Dec 28 2026",
+    "value": 1527756357.17,
+    "asOfDate": "Dec 29 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 49200000,
     "portfolioTurnover": 12.93,
-    "publishedTotalHoldings": 1589,
+    "publishedTotalHoldings": 1588,
     "bidAskMidpoint": 31.07
   },
   "yields": {
@@ -70,7 +70,7 @@
     "distributionRate": 1.44,
     "secYield": 1.55,
     "secYieldText": "1.55%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 24 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 28 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -81,8 +81,8 @@
       "mo1Text": "-1.61%",
       "mo3": -0.55,
       "mo3Text": "-0.55%",
-      "qtd": 1.95,
-      "qtdText": "1.95%",
+      "qtd": 1.96,
+      "qtdText": "1.96%",
       "ytd": 19.07,
       "ytdText": "19.07%",
       "yr1": 19.42,
@@ -337,12 +337,12 @@
       "holdings/007.json"
     ],
     "pageSize": 250,
-    "totalRows": 1589,
-    "asOfDate": "2026-12-28",
-    "asOf": "Dec 28 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (FNDB_FundHoldings_2026-12-28.CSV, via read-only rendering proxy)",
+    "totalRows": 1588,
+    "asOfDate": "2026-12-29",
+    "asOf": "Dec 29 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (FNDB_FundHoldings_2026-12-29.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 1589
+    "publishedTotalHoldings": 1588
   },
   "history": {
     "pages": [
