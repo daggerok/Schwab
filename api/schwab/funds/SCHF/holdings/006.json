@@ -2,7 +2,7 @@
   "ticker": "SCHF",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 1440,
+  "totalRows": 1438,
   "headers": [
     "Name",
     "Ticker",
@@ -14,74 +14,47 @@
   ],
   "rows": [
     {
-      "Name": "HOUSE FOODS GROUP",
+      "Name": "ULVAC",
       "Ticker": "-",
-      "Identifier": "BBG000BJ61P9",
-      "Weight": "0.006799",
-      "Market Value": "4559129.7",
-      "Shares Held": "155737",
-      "Asset Category": "Consumer Staples"
+      "Identifier": "BBG000CK1X52",
+      "Weight": "0.006778",
+      "Market Value": "4538473.41",
+      "Shares Held": "105608",
+      "Asset Category": "Information Technology"
     },
     {
-      "Name": "NC",
+      "Name": "SUNTEC REIT UNITS TRUST",
       "Ticker": "-",
-      "Identifier": "BBG000BZZ9X5",
-      "Weight": "0.006787",
-      "Market Value": "4551258.73",
-      "Shares Held": "32335",
-      "Asset Category": "Communication Services"
+      "Identifier": "BBG000QM4HF4",
+      "Weight": "0.00676",
+      "Market Value": "4525917.79",
+      "Shares Held": "4627789",
+      "Asset Category": "Real Estate"
+    },
+    {
+      "Name": "KOREAN WON",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.006612",
+      "Market Value": "4426760.92",
+      "Shares Held": "5887869197",
+      "Asset Category": "-"
     },
     {
       "Name": "NEW HOPE CORPORATION LTD",
       "Ticker": "-",
       "Identifier": "BBG000PY2Z25",
-      "Weight": "0.006604",
-      "Market Value": "4428293.9",
+      "Weight": "0.00659",
+      "Market Value": "4412250.43",
       "Shares Held": "1178113",
       "Asset Category": "Energy"
-    },
-    {
-      "Name": "MAPLETREE PAN ASIA COMMERCIAL TRUS",
-      "Ticker": "-",
-      "Identifier": "BBG001M61LT0",
-      "Weight": "0.006512",
-      "Market Value": "4367044.81",
-      "Shares Held": "4969894",
-      "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "REGION GROUP STAPLED UNITS LTD",
-      "Ticker": "-",
-      "Identifier": "BBG003GQCDF0",
-      "Weight": "0.006497",
-      "Market Value": "4356650.96",
-      "Shares Held": "2670458",
-      "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "TEIJIN",
-      "Ticker": "-",
-      "Identifier": "BBG000BFXXH6",
-      "Weight": "0.00648",
-      "Market Value": "4345234.23",
-      "Shares Held": "403544",
-      "Asset Category": "Materials"
-    },
-    {
-      "Name": "CENERGY HOLDINGS",
-      "Ticker": "-",
-      "Identifier": "BBG00FGXJJQ6",
-      "Weight": "0.006479",
-      "Market Value": "4344901.9",
-      "Shares Held": "183836",
-      "Asset Category": "Industrials"
     },
     {
       "Name": "ABC MART INC",
       "Ticker": "-",
       "Identifier": "BBG000C4J0X0",
-      "Weight": "0.006478",
-      "Market Value": "4344195.59",
+      "Weight": "0.006543",
+      "Market Value": "4380527.77",
       "Shares Held": "222265",
       "Asset Category": "Consumer Discretionary"
     },
@@ -89,62 +62,98 @@
       "Name": "KEIHAN HOLDINGS LTD",
       "Ticker": "-",
       "Identifier": "BBG000BH0KV0",
-      "Weight": "0.006433",
-      "Market Value": "4313520.85",
+      "Weight": "0.006493",
+      "Market Value": "4347607.76",
       "Shares Held": "215068",
       "Asset Category": "Industrials"
     },
     {
-      "Name": "SHIKUN AND BINUI",
+      "Name": "TEIJIN",
       "Ticker": "-",
-      "Identifier": "BBG000C35FH2",
-      "Weight": "0.00641",
-      "Market Value": "4298580.76",
-      "Shares Held": "801371",
+      "Identifier": "BBG000BFXXH6",
+      "Weight": "0.006466",
+      "Market Value": "4329315.81",
+      "Shares Held": "403544",
+      "Asset Category": "Materials"
+    },
+    {
+      "Name": "MAPLETREE PAN ASIA COMMERCIAL TRUS",
+      "Ticker": "-",
+      "Identifier": "BBG001M61LT0",
+      "Weight": "0.006459",
+      "Market Value": "4324689.8",
+      "Shares Held": "4969894",
+      "Asset Category": "Real Estate"
+    },
+    {
+      "Name": "CENERGY HOLDINGS",
+      "Ticker": "-",
+      "Identifier": "BBG00FGXJJQ6",
+      "Weight": "0.006365",
+      "Market Value": "4261663.07",
+      "Shares Held": "183836",
       "Asset Category": "Industrials"
     },
     {
       "Name": "JAPAN PRIME REALTY INVESTMENT REIT",
       "Ticker": "-",
       "Identifier": "BBG000BNBHN1",
-      "Weight": "0.006314",
-      "Market Value": "4233812.67",
+      "Weight": "0.006325",
+      "Market Value": "4234848.43",
       "Shares Held": "7248",
       "Asset Category": "Real Estate"
+    },
+    {
+      "Name": "REGION GROUP STAPLED UNITS LTD",
+      "Ticker": "-",
+      "Identifier": "BBG003GQCDF0",
+      "Weight": "0.006276",
+      "Market Value": "4201959.29",
+      "Shares Held": "2670458",
+      "Asset Category": "Real Estate"
+    },
+    {
+      "Name": "SHIKUN AND BINUI",
+      "Ticker": "-",
+      "Identifier": "BBG000C35FH2",
+      "Weight": "0.006269",
+      "Market Value": "4197361.66",
+      "Shares Held": "801371",
+      "Asset Category": "Industrials"
     },
     {
       "Name": "INDUSTRIAL & INFRASTRUCTURE FUND I",
       "Ticker": "-",
       "Identifier": "BBG000TDBCV6",
-      "Weight": "0.006258",
-      "Market Value": "4196328.13",
+      "Weight": "0.006255",
+      "Market Value": "4187807.27",
       "Shares Held": "4971",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "ALLWYN AG",
-      "Ticker": "-",
-      "Identifier": "BBG000BCCML5",
-      "Weight": "0.00622",
-      "Market Value": "4170973.34",
-      "Shares Held": "442593",
-      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "RESORT TRUST",
       "Ticker": "-",
       "Identifier": "BBG000BYMXS5",
-      "Weight": "0.006203",
-      "Market Value": "4159765.42",
+      "Weight": "0.006241",
+      "Market Value": "4178881.58",
       "Shares Held": "376516",
+      "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "ALLWYN AG",
+      "Ticker": "-",
+      "Identifier": "BBG000BCCML5",
+      "Weight": "0.00618",
+      "Market Value": "4137971.9",
+      "Shares Held": "442593",
       "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "YANCOAL AUSTRALIA LTD",
       "Ticker": "-",
       "Identifier": "BBG0033B9HT7",
-      "Weight": "0.006145",
-      "Market Value": "4120612.97",
+      "Weight": "0.00618",
+      "Market Value": "4137709.9",
       "Shares Held": "985092",
       "Asset Category": "Energy"
     },
@@ -152,89 +161,53 @@
       "Name": "IM FINANCIAL GROUP LTD",
       "Ticker": "-",
       "Identifier": "BBG001P38LX2",
-      "Weight": "0.00614",
-      "Market Value": "4117006.27",
+      "Weight": "0.006158",
+      "Market Value": "4122937.35",
       "Shares Held": "339552",
-      "Asset Category": "Financials"
-    },
-    {
-      "Name": "KCC",
-      "Ticker": "-",
-      "Identifier": "BBG000BCJPT3",
-      "Weight": "0.006139",
-      "Market Value": "4116440.51",
-      "Shares Held": "12093",
-      "Asset Category": "Materials"
-    },
-    {
-      "Name": "AOZORA BANK",
-      "Ticker": "-",
-      "Identifier": "BBG000BK1439",
-      "Weight": "0.006076",
-      "Market Value": "4074309.07",
-      "Shares Held": "235102",
       "Asset Category": "Financials"
     },
     {
       "Name": "MARUICHI STEEL TUBE LTD",
       "Ticker": "-",
       "Identifier": "BBG000BL7315",
-      "Weight": "0.00606",
-      "Market Value": "4063913.95",
+      "Weight": "0.006123",
+      "Market Value": "4099440.04",
       "Shares Held": "399962",
       "Asset Category": "Materials"
     },
     {
-      "Name": "RORZE",
+      "Name": "AOZORA BANK",
       "Ticker": "-",
-      "Identifier": "BBG000BW2P26",
-      "Weight": "0.006058",
-      "Market Value": "4062322.63",
-      "Shares Held": "224016",
-      "Asset Category": "Information Technology"
+      "Identifier": "BBG000BK1439",
+      "Weight": "0.006089",
+      "Market Value": "4076661.41",
+      "Shares Held": "235102",
+      "Asset Category": "Financials"
     },
     {
-      "Name": "SHAPIR ENGINEERING AND INDUSTRY LT",
+      "Name": "KCC",
       "Ticker": "-",
-      "Identifier": "BBG007PB6MQ9",
-      "Weight": "0.006026",
-      "Market Value": "4040531.02",
-      "Shares Held": "336601",
-      "Asset Category": "Industrials"
-    },
-    {
-      "Name": "ORION CORP",
-      "Ticker": "-",
-      "Identifier": "BBG00G3MXTZ4",
-      "Weight": "0.006",
-      "Market Value": "4023728.57",
-      "Shares Held": "45088",
-      "Asset Category": "Consumer Staples"
+      "Identifier": "BBG000BCJPT3",
+      "Weight": "0.006077",
+      "Market Value": "4068693.77",
+      "Shares Held": "12093",
+      "Asset Category": "Materials"
     },
     {
       "Name": "SKY PERFECT JSAT",
       "Ticker": "-",
       "Identifier": "BBG000HQJM77",
-      "Weight": "0.005993",
-      "Market Value": "4018623.94",
+      "Weight": "0.006071",
+      "Market Value": "4064671.89",
       "Shares Held": "311604",
-      "Asset Category": "Communication Services"
-    },
-    {
-      "Name": "TOEI ANIMATION LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000DJ8YW5",
-      "Weight": "0.005979",
-      "Market Value": "4009002.39",
-      "Shares Held": "193064",
       "Asset Category": "Communication Services"
     },
     {
       "Name": "HAKUHODO DY HOLDINGS INC",
       "Ticker": "-",
       "Identifier": "BBG000D27VL1",
-      "Weight": "0.005966",
-      "Market Value": "4000336.92",
+      "Weight": "0.006065",
+      "Market Value": "4060713.01",
       "Shares Held": "515458",
       "Asset Category": "Communication Services"
     },
@@ -242,53 +215,98 @@
       "Name": "OBIC BUSINESS CONSULTANTS LTD",
       "Ticker": "-",
       "Identifier": "BBG000D3JVH1",
-      "Weight": "0.005958",
-      "Market Value": "3994928.06",
+      "Weight": "0.006064",
+      "Market Value": "4060072.65",
       "Shares Held": "60143",
       "Asset Category": "Information Technology"
     },
     {
-      "Name": "NOK GROUP",
+      "Name": "RORZE",
       "Ticker": "-",
-      "Identifier": "BBG01YGKG1D8",
-      "Weight": "0.005956",
-      "Market Value": "3993935.36",
-      "Shares Held": "230096",
-      "Asset Category": "Consumer Discretionary"
+      "Identifier": "BBG000BW2P26",
+      "Weight": "0.006038",
+      "Market Value": "4042851.64",
+      "Shares Held": "224016",
+      "Asset Category": "Information Technology"
+    },
+    {
+      "Name": "TOEI ANIMATION LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000DJ8YW5",
+      "Weight": "0.006029",
+      "Market Value": "4036347.29",
+      "Shares Held": "193064",
+      "Asset Category": "Communication Services"
+    },
+    {
+      "Name": "ORION CORP",
+      "Ticker": "-",
+      "Identifier": "BBG00G3MXTZ4",
+      "Weight": "0.00602",
+      "Market Value": "4030609.63",
+      "Shares Held": "45088",
+      "Asset Category": "Consumer Staples"
+    },
+    {
+      "Name": "NS SOLUTIONS CORP",
+      "Ticker": "-",
+      "Identifier": "BBG000P4R4B3",
+      "Weight": "0.006006",
+      "Market Value": "4021167.19",
+      "Shares Held": "146636",
+      "Asset Category": "Information Technology"
     },
     {
       "Name": "STANLEY ELECTRIC",
       "Ticker": "-",
       "Identifier": "BBG000BGNL36",
-      "Weight": "0.005953",
-      "Market Value": "3991898.24",
+      "Weight": "0.005962",
+      "Market Value": "3991500.29",
       "Shares Held": "198666",
+      "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "NOK GROUP",
+      "Ticker": "-",
+      "Identifier": "BBG01YGKG1D8",
+      "Weight": "0.005946",
+      "Market Value": "3981330.65",
+      "Shares Held": "230096",
       "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "FRASERS LOGISTICS & COMMERCIAL TRU",
       "Ticker": "-",
       "Identifier": "BBG00D1NQB51",
-      "Weight": "0.005948",
-      "Market Value": "3988227.9",
+      "Weight": "0.005914",
+      "Market Value": "3959438.97",
       "Shares Held": "6508444",
       "Asset Category": "Real Estate"
     },
     {
-      "Name": "NS SOLUTIONS CORP",
+      "Name": "SHAPIR ENGINEERING AND INDUSTRY LT",
       "Ticker": "-",
-      "Identifier": "BBG000P4R4B3",
-      "Weight": "0.005903",
-      "Market Value": "3958393.58",
-      "Shares Held": "146636",
-      "Asset Category": "Information Technology"
+      "Identifier": "BBG007PB6MQ9",
+      "Weight": "0.005905",
+      "Market Value": "3953877.4",
+      "Shares Held": "336601",
+      "Asset Category": "Industrials"
+    },
+    {
+      "Name": "L&F LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000DQQFL2",
+      "Weight": "0.005888",
+      "Market Value": "3942329.91",
+      "Shares Held": "69728",
+      "Asset Category": "Industrials"
     },
     {
       "Name": "LG DISPLAY LTD",
       "Ticker": "-",
       "Identifier": "BBG000F5DGP4",
-      "Weight": "0.005882",
-      "Market Value": "3944092.41",
+      "Weight": "0.005873",
+      "Market Value": "3931952.92",
       "Shares Held": "743918",
       "Asset Category": "Information Technology"
     },
@@ -296,17 +314,26 @@
       "Name": "MIURA",
       "Ticker": "-",
       "Identifier": "BBG000BLFTN5",
-      "Weight": "0.005833",
-      "Market Value": "3911661.99",
+      "Weight": "0.005856",
+      "Market Value": "3920890.91",
       "Shares Held": "215196",
       "Asset Category": "Industrials"
+    },
+    {
+      "Name": "GRIFOLS PRF CLASS B",
+      "Ticker": "-",
+      "Identifier": "BBG001QMC5X9",
+      "Weight": "0.005825",
+      "Market Value": "3900149.51",
+      "Shares Held": "551022",
+      "Asset Category": "Health Care"
     },
     {
       "Name": "LG H & H LTD",
       "Ticker": "-",
       "Identifier": "BBG000BB2438",
-      "Weight": "0.005822",
-      "Market Value": "3904067.89",
+      "Weight": "0.005821",
+      "Market Value": "3897587.96",
       "Shares Held": "21736",
       "Asset Category": "Consumer Staples"
     },
@@ -314,26 +341,26 @@
       "Name": "MATRIX IT",
       "Ticker": "-",
       "Identifier": "BBG000PB0382",
-      "Weight": "0.005789",
-      "Market Value": "3881577.89",
+      "Weight": "0.005776",
+      "Market Value": "3867411.54",
       "Shares Held": "107003",
       "Asset Category": "Information Technology"
     },
     {
-      "Name": "L&F LTD",
+      "Name": "ABL BIO INC",
       "Ticker": "-",
-      "Identifier": "BBG000DQQFL2",
-      "Weight": "0.005779",
-      "Market Value": "3875367.77",
-      "Shares Held": "69728",
-      "Asset Category": "Industrials"
+      "Identifier": "BBG00MRY7S53",
+      "Weight": "0.005766",
+      "Market Value": "3860524.41",
+      "Shares Held": "94912",
+      "Asset Category": "Health Care"
     },
     {
       "Name": "DOOSAN BOBCAT INC",
       "Ticker": "-",
       "Identifier": "BBG00D8Z79Z0",
-      "Weight": "0.00576",
-      "Market Value": "3862343.49",
+      "Weight": "0.005765",
+      "Market Value": "3859875.42",
       "Shares Held": "104880",
       "Asset Category": "Industrials"
     },
@@ -341,89 +368,62 @@
       "Name": "CTF SERVICES LTD",
       "Ticker": "-",
       "Identifier": "BBG000BJJDP9",
-      "Weight": "0.005753",
-      "Market Value": "3858009.01",
+      "Weight": "0.00576",
+      "Market Value": "3856558.9",
       "Shares Held": "3998677",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "GRIFOLS PRF CLASS B",
-      "Ticker": "-",
-      "Identifier": "BBG001QMC5X9",
-      "Weight": "0.005751",
-      "Market Value": "3856333",
-      "Shares Held": "551022",
-      "Asset Category": "Health Care"
     },
     {
       "Name": "POSCO DX COMPANY LTD",
       "Ticker": "-",
       "Identifier": "BBG000FH5V56",
-      "Weight": "0.005688",
-      "Market Value": "3813934.28",
+      "Weight": "0.005746",
+      "Market Value": "3847020.11",
       "Shares Held": "209704",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "ABL BIO INC",
-      "Ticker": "-",
-      "Identifier": "BBG00MRY7S53",
-      "Weight": "0.005649",
-      "Market Value": "3788317.36",
-      "Shares Held": "94912",
-      "Asset Category": "Health Care"
     },
     {
       "Name": "MITSUI FUDOSAN LOGISTICS PARK REIT",
       "Ticker": "-",
       "Identifier": "BBG00D89T6Y1",
-      "Weight": "0.005578",
-      "Market Value": "3740559.67",
+      "Weight": "0.005627",
+      "Market Value": "3767462.94",
       "Shares Held": "5854",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "CANADIAN DOLLAR",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "0.00557",
-      "Market Value": "3735233.42",
-      "Shares Held": "5365730.28",
-      "Asset Category": "-"
     },
     {
       "Name": "SEINO HOLDINGS LTD",
       "Ticker": "-",
       "Identifier": "BBG000BN6KM1",
-      "Weight": "0.005566",
-      "Market Value": "3732254.77",
+      "Weight": "0.005608",
+      "Market Value": "3754913.48",
       "Shares Held": "236099",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "TPG TELECOM",
-      "Ticker": "-",
-      "Identifier": "BBG00VSFHY77",
-      "Weight": "0.005544",
-      "Market Value": "3717547.7",
-      "Shares Held": "1300635",
-      "Asset Category": "Communication Services"
     },
     {
       "Name": "IIDA GROUP HOLDINGS",
       "Ticker": "-",
       "Identifier": "BBG005CJZ9G8",
-      "Weight": "0.005523",
-      "Market Value": "3703224.06",
+      "Weight": "0.005543",
+      "Market Value": "3711012.34",
       "Shares Held": "307260",
       "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "TPG TELECOM",
+      "Ticker": "-",
+      "Identifier": "BBG00VSFHY77",
+      "Weight": "0.00552",
+      "Market Value": "3695622.47",
+      "Shares Held": "1300635",
+      "Asset Category": "Communication Services"
     },
     {
       "Name": "SUNDRUG LTD",
       "Ticker": "-",
       "Identifier": "BBG000DDGHH3",
-      "Weight": "0.005411",
-      "Market Value": "3628282",
+      "Weight": "0.005445",
+      "Market Value": "3645786.83",
       "Shares Held": "144820",
       "Asset Category": "Consumer Staples"
     },
@@ -431,206 +431,206 @@
       "Name": "SWIRE PACIFIC LTD B",
       "Ticker": "-",
       "Identifier": "BBG000BF03H8",
-      "Weight": "0.0054",
-      "Market Value": "3621083.67",
+      "Weight": "0.00541",
+      "Market Value": "3622059.46",
       "Shares Held": "1828098",
-      "Asset Category": "Industrials"
-    },
-    {
-      "Name": "HANWHA",
-      "Ticker": "-",
-      "Identifier": "BBG000BCX8L3",
-      "Weight": "0.00536",
-      "Market Value": "3594110.32",
-      "Shares Held": "48061",
       "Asset Category": "Industrials"
     },
     {
       "Name": "YUE YUEN INDUSTRIAL (HOLDINGS)",
       "Ticker": "-",
       "Identifier": "BBG000BG82F2",
-      "Weight": "0.005324",
-      "Market Value": "3569955.84",
+      "Weight": "0.005367",
+      "Market Value": "3593549.94",
       "Shares Held": "2167501",
       "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "HANWHA",
+      "Ticker": "-",
+      "Identifier": "BBG000BCX8L3",
+      "Weight": "0.005294",
+      "Market Value": "3544783.56",
+      "Shares Held": "48061",
+      "Asset Category": "Industrials"
     },
     {
       "Name": "KENON HOLDINGS LTD",
       "Ticker": "-",
       "Identifier": "BBG007LYGD28",
-      "Weight": "0.005314",
-      "Market Value": "3563588.61",
+      "Weight": "0.005272",
+      "Market Value": "3529791.47",
       "Shares Held": "49449",
       "Asset Category": "Utilities"
-    },
-    {
-      "Name": "EZAKI GLICO",
-      "Ticker": "-",
-      "Identifier": "BBG000BHJJW2",
-      "Weight": "0.005214",
-      "Market Value": "3496215.64",
-      "Shares Held": "109432",
-      "Asset Category": "Consumer Staples"
     },
     {
       "Name": "XINYI GLASS HOLDINGS",
       "Ticker": "-",
       "Identifier": "BBG000LG6G08",
-      "Weight": "0.0052",
-      "Market Value": "3487185.05",
+      "Weight": "0.005241",
+      "Market Value": "3508929.01",
       "Shares Held": "3607161",
       "Asset Category": "Industrials"
+    },
+    {
+      "Name": "EZAKI GLICO",
+      "Ticker": "-",
+      "Identifier": "BBG000BHJJW2",
+      "Weight": "0.005227",
+      "Market Value": "3499733.15",
+      "Shares Held": "109432",
+      "Asset Category": "Consumer Staples"
     },
     {
       "Name": "ACTIVIA PROPERTIES REIT",
       "Ticker": "-",
       "Identifier": "BBG002Z554S1",
-      "Weight": "0.005162",
-      "Market Value": "3461772.45",
+      "Weight": "0.005175",
+      "Market Value": "3464725.91",
       "Shares Held": "4221",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "HARVEY NORMAN HOLDINGS LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BKF0V1",
-      "Weight": "0.005063",
-      "Market Value": "3394807.92",
-      "Shares Held": "1303813",
-      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "KUSURI NO AOKI HOLDINGS LTD",
       "Ticker": "-",
       "Identifier": "BBG00F15K5N4",
-      "Weight": "0.00505",
-      "Market Value": "3386535.68",
+      "Weight": "0.005155",
+      "Market Value": "3451776.46",
       "Shares Held": "104151",
       "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "ORGANO CORP",
-      "Ticker": "-",
-      "Identifier": "BBG000BLP4K2",
-      "Weight": "0.005035",
-      "Market Value": "3376304.58",
-      "Shares Held": "286432",
-      "Asset Category": "Industrials"
     },
     {
       "Name": "CALBEE",
       "Ticker": "-",
       "Identifier": "BBG001HVNS94",
-      "Weight": "0.004983",
-      "Market Value": "3341138.25",
+      "Weight": "0.005044",
+      "Market Value": "3377196.81",
       "Shares Held": "157307",
+      "Asset Category": "Consumer Staples"
+    },
+    {
+      "Name": "HARVEY NORMAN HOLDINGS LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BKF0V1",
+      "Weight": "0.005039",
+      "Market Value": "3374031.27",
+      "Shares Held": "1303813",
+      "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "ORGANO CORP",
+      "Ticker": "-",
+      "Identifier": "BBG000BLP4K2",
+      "Weight": "0.005033",
+      "Market Value": "3370117.72",
+      "Shares Held": "286432",
+      "Asset Category": "Industrials"
+    },
+    {
+      "Name": "COSMOS PHARMACEUTICAL CORP",
+      "Ticker": "-",
+      "Identifier": "BBG000Q2PVC7",
+      "Weight": "0.004934",
+      "Market Value": "3303692.25",
+      "Shares Held": "93530",
       "Asset Category": "Consumer Staples"
     },
     {
       "Name": "CSG CLASS A NV",
       "Ticker": "-",
       "Identifier": "BBG01ZQPYK69",
-      "Weight": "0.004935",
-      "Market Value": "3309208.15",
+      "Weight": "0.004857",
+      "Market Value": "3252099.46",
       "Shares Held": "350394",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "ISROTEL",
-      "Ticker": "-",
-      "Identifier": "BBG000JKVJ62",
-      "Weight": "0.004905",
-      "Market Value": "3289008.47",
-      "Shares Held": "78873",
-      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "SEKISUI HOUSE REIT",
       "Ticker": "-",
       "Identifier": "BBG007G5JZ61",
-      "Weight": "0.004892",
-      "Market Value": "3280330.06",
+      "Weight": "0.004842",
+      "Market Value": "3242260.45",
       "Shares Held": "8241",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "COSMOS PHARMACEUTICAL CORP",
-      "Ticker": "-",
-      "Identifier": "BBG000Q2PVC7",
-      "Weight": "0.004888",
-      "Market Value": "3278050.47",
-      "Shares Held": "93530",
-      "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "FLIGHT CENTRE TRAVEL GROUP LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BCSMQ3",
-      "Weight": "0.004838",
-      "Market Value": "3244277.58",
-      "Shares Held": "454437",
-      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "PARK24",
       "Ticker": "-",
       "Identifier": "BBG000BQD5H5",
-      "Weight": "0.004783",
-      "Market Value": "3207329.69",
+      "Weight": "0.00482",
+      "Market Value": "3227127.41",
       "Shares Held": "282892",
+      "Asset Category": "Industrials"
+    },
+    {
+      "Name": "SKC",
+      "Ticker": "-",
+      "Identifier": "BBG000BJQ685",
+      "Weight": "0.00482",
+      "Market Value": "3226989.62",
+      "Shares Held": "61141",
+      "Asset Category": "Materials"
+    },
+    {
+      "Name": "HANG LUNG PROPERTIES LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BDTCX4",
+      "Weight": "0.004805",
+      "Market Value": "3217070.59",
+      "Shares Held": "4082283",
+      "Asset Category": "Real Estate"
+    },
+    {
+      "Name": "ISROTEL",
+      "Ticker": "-",
+      "Identifier": "BBG000JKVJ62",
+      "Weight": "0.004804",
+      "Market Value": "3216549.28",
+      "Shares Held": "78873",
+      "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "FUYO GENERAL LEASE",
+      "Ticker": "-",
+      "Identifier": "BBG000BQ5487",
+      "Weight": "0.004796",
+      "Market Value": "3211043.49",
+      "Shares Held": "122013",
+      "Asset Category": "Financials"
+    },
+    {
+      "Name": "FLIGHT CENTRE TRAVEL GROUP LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BCSMQ3",
+      "Weight": "0.004793",
+      "Market Value": "3208885.62",
+      "Shares Held": "454437",
+      "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "ATLAS ARTERIA STAPLED UNITS",
+      "Ticker": "-",
+      "Identifier": "BBG000BCT516",
+      "Weight": "0.004786",
+      "Market Value": "3204599.13",
+      "Shares Held": "1184758",
       "Asset Category": "Industrials"
     },
     {
       "Name": "SEVEN BANK LTD",
       "Ticker": "-",
       "Identifier": "BBG000BFHV33",
-      "Weight": "0.004782",
-      "Market Value": "3206761.86",
+      "Weight": "0.004781",
+      "Market Value": "3201396.5",
       "Shares Held": "1495486",
       "Asset Category": "Financials"
-    },
-    {
-      "Name": "ATLAS ARTERIA STAPLED UNITS",
-      "Ticker": "-",
-      "Identifier": "BBG000BCT516",
-      "Weight": "0.004762",
-      "Market Value": "3193057.22",
-      "Shares Held": "1184758",
-      "Asset Category": "Industrials"
-    },
-    {
-      "Name": "FUYO GENERAL LEASE",
-      "Ticker": "-",
-      "Identifier": "BBG000BQ5487",
-      "Weight": "0.004753",
-      "Market Value": "3186945.47",
-      "Shares Held": "122013",
-      "Asset Category": "Financials"
-    },
-    {
-      "Name": "HANG LUNG PROPERTIES LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BDTCX4",
-      "Weight": "0.004749",
-      "Market Value": "3184348.7",
-      "Shares Held": "4082283",
-      "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "SKC",
-      "Ticker": "-",
-      "Identifier": "BBG000BJQ685",
-      "Weight": "0.004731",
-      "Market Value": "3172496.24",
-      "Shares Held": "61141",
-      "Asset Category": "Materials"
     },
     {
       "Name": "CAPITALAND ASCOTT STAPLED UNIT TRU",
       "Ticker": "-",
       "Identifier": "BBG000BDW8C2",
-      "Weight": "0.00463",
-      "Market Value": "3104462.22",
+      "Weight": "0.004632",
+      "Market Value": "3101559.37",
       "Shares Held": "4852579",
       "Asset Category": "Real Estate"
     },
@@ -638,8 +638,8 @@
       "Name": "FIRST PACIFIC",
       "Ticker": "-",
       "Identifier": "BBG000BDW3Q8",
-      "Weight": "0.004592",
-      "Market Value": "3079356.4",
+      "Weight": "0.004607",
+      "Market Value": "3084455.4",
       "Shares Held": "4894487",
       "Asset Category": "Consumer Staples"
     },
@@ -647,8 +647,8 @@
       "Name": "HUTCHMED (CHINA) LTD",
       "Ticker": "-",
       "Identifier": "BBG011J3CPR1",
-      "Weight": "0.004571",
-      "Market Value": "3065298.31",
+      "Weight": "0.004597",
+      "Market Value": "3078150.44",
       "Shares Held": "1095564",
       "Asset Category": "Health Care"
     },
@@ -656,53 +656,98 @@
       "Name": "S-1 CORP",
       "Ticker": "-",
       "Identifier": "BBG000FPGPW9",
-      "Weight": "0.004534",
-      "Market Value": "3040157.02",
+      "Weight": "0.004579",
+      "Market Value": "3065583.97",
       "Shares Held": "40531",
       "Asset Category": "Industrials"
-    },
-    {
-      "Name": "TBS HOLDINGS INC",
-      "Ticker": "-",
-      "Identifier": "BBG000BN9WD2",
-      "Weight": "0.004512",
-      "Market Value": "3025585.74",
-      "Shares Held": "73595",
-      "Asset Category": "Communication Services"
-    },
-    {
-      "Name": "MESHEK ENERGY RENEWABLE ENERGIES L",
-      "Ticker": "-",
-      "Identifier": "BBG00VL8M7W5",
-      "Weight": "0.004484",
-      "Market Value": "3006710.57",
-      "Shares Held": "842225",
-      "Asset Category": "Utilities"
     },
     {
       "Name": "KERRY PROPERTIES LTD",
       "Ticker": "-",
       "Identifier": "BBG000H62G63",
-      "Weight": "0.004473",
-      "Market Value": "2999643.46",
+      "Weight": "0.004552",
+      "Market Value": "3047755.48",
       "Shares Held": "1328285",
       "Asset Category": "Real Estate"
+    },
+    {
+      "Name": "TBS HOLDINGS INC",
+      "Ticker": "-",
+      "Identifier": "BBG000BN9WD2",
+      "Weight": "0.00453",
+      "Market Value": "3032724.08",
+      "Shares Held": "73595",
+      "Asset Category": "Communication Services"
+    },
+    {
+      "Name": "TORIDOLL HOLDINGS",
+      "Ticker": "-",
+      "Identifier": "BBG000LYF2J0",
+      "Weight": "0.004493",
+      "Market Value": "3008192.39",
+      "Shares Held": "93038",
+      "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "BLUE ZONES HOLDINGS LTD",
+      "Ticker": "-",
+      "Identifier": "BBG01RR67Y68",
+      "Weight": "0.004489",
+      "Market Value": "3005553.38",
+      "Shares Held": "240666",
+      "Asset Category": "Consumer Staples"
     },
     {
       "Name": "TOYOTA BOSHOKU CORP",
       "Ticker": "-",
       "Identifier": "BBG000BBRSR2",
-      "Weight": "0.004469",
-      "Market Value": "2996924.79",
+      "Weight": "0.004484",
+      "Market Value": "3001951.57",
       "Shares Held": "220628",
       "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "MEITAV INVESTMENTS HOUSE LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BPQMC1",
+      "Weight": "0.004454",
+      "Market Value": "2982227.07",
+      "Shares Held": "92364",
+      "Asset Category": "Financials"
+    },
+    {
+      "Name": "BUDWEISER BREWING COMPANY APAC LTD",
+      "Ticker": "-",
+      "Identifier": "BBG00P4RBR99",
+      "Weight": "0.004453",
+      "Market Value": "2981319.9",
+      "Shares Held": "3731678",
+      "Asset Category": "Consumer Staples"
+    },
+    {
+      "Name": "KUMHO PETRO CHEMICAL",
+      "Ticker": "-",
+      "Identifier": "BBG000BG6193",
+      "Weight": "0.004445",
+      "Market Value": "2976297.25",
+      "Shares Held": "34097",
+      "Asset Category": "Materials"
+    },
+    {
+      "Name": "MESHEK ENERGY RENEWABLE ENERGIES L",
+      "Ticker": "-",
+      "Identifier": "BBG00VL8M7W5",
+      "Weight": "0.004444",
+      "Market Value": "2975564.23",
+      "Shares Held": "842225",
+      "Asset Category": "Utilities"
     },
     {
       "Name": "NETWEALTH GROUP LTD",
       "Ticker": "-",
       "Identifier": "BBG00J25WMD6",
-      "Weight": "0.004456",
-      "Market Value": "2987740.24",
+      "Weight": "0.004418",
+      "Market Value": "2958042",
       "Shares Held": "263886",
       "Asset Category": "Financials"
     },
@@ -710,152 +755,89 @@
       "Name": "AIRPORT CITY LTD",
       "Ticker": "-",
       "Identifier": "BBG000PX04R1",
-      "Weight": "0.004436",
-      "Market Value": "2974877.29",
+      "Weight": "0.004337",
+      "Market Value": "2903761.92",
       "Shares Held": "159512",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "MEITAV INVESTMENTS HOUSE LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BPQMC1",
-      "Weight": "0.004425",
-      "Market Value": "2967063.25",
-      "Shares Held": "92364",
-      "Asset Category": "Financials"
-    },
-    {
-      "Name": "BLUE ZONES HOLDINGS LTD",
-      "Ticker": "-",
-      "Identifier": "BBG01RR67Y68",
-      "Weight": "0.004423",
-      "Market Value": "2965854.55",
-      "Shares Held": "240666",
-      "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "TORIDOLL HOLDINGS",
-      "Ticker": "-",
-      "Identifier": "BBG000LYF2J0",
-      "Weight": "0.004419",
-      "Market Value": "2963275.35",
-      "Shares Held": "93038",
-      "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "KUMHO PETRO CHEMICAL",
-      "Ticker": "-",
-      "Identifier": "BBG000BG6193",
-      "Weight": "0.004408",
-      "Market Value": "2955567.25",
-      "Shares Held": "34097",
-      "Asset Category": "Materials"
     },
     {
       "Name": "YH DIMRI CONSTRUCTION AND DEVELOPM",
       "Ticker": "-",
       "Identifier": "BBG000Q63WZ5",
-      "Weight": "0.004392",
-      "Market Value": "2945259.17",
+      "Weight": "0.004317",
+      "Market Value": "2890143.26",
       "Shares Held": "29273",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "BUDWEISER BREWING COMPANY APAC LTD",
-      "Ticker": "-",
-      "Identifier": "BBG00P4RBR99",
-      "Weight": "0.004387",
-      "Market Value": "2941879.71",
-      "Shares Held": "3731678",
-      "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "FATTAL HOLDINGS LTD",
-      "Ticker": "-",
-      "Identifier": "BBG00JVVZC91",
-      "Weight": "0.004367",
-      "Market Value": "2928553.74",
-      "Shares Held": "14421",
-      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "CHAMPION REAL ESTATE INVESTMENT TR",
       "Ticker": "-",
       "Identifier": "BBG000BJ6WL5",
-      "Weight": "0.004269",
-      "Market Value": "2862499.78",
+      "Weight": "0.004303",
+      "Market Value": "2881112.52",
       "Shares Held": "10268365",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "HANON SYSTEMS",
-      "Ticker": "-",
-      "Identifier": "BBG000H5XQP8",
-      "Weight": "0.004262",
-      "Market Value": "2858051.71",
-      "Shares Held": "961997",
-      "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "VISIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG00ZNN5YV2",
-      "Weight": "0.004253",
-      "Market Value": "2852020.23",
-      "Shares Held": "47900",
-      "Asset Category": "Industrials"
     },
     {
       "Name": "HANG LUNG GROUP LTD",
       "Ticker": "-",
       "Identifier": "BBG000BDWB08",
-      "Weight": "0.004226",
-      "Market Value": "2833814.41",
+      "Weight": "0.004302",
+      "Market Value": "2880127.96",
       "Shares Held": "1950767",
       "Asset Category": "Real Estate"
+    },
+    {
+      "Name": "VISIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG00ZNN5YV2",
+      "Weight": "0.004296",
+      "Market Value": "2876499.83",
+      "Shares Held": "47900",
+      "Asset Category": "Industrials"
+    },
+    {
+      "Name": "FATTAL HOLDINGS LTD",
+      "Ticker": "-",
+      "Identifier": "BBG00JVVZC91",
+      "Weight": "0.004289",
+      "Market Value": "2871913.86",
+      "Shares Held": "14421",
+      "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "HANON SYSTEMS",
+      "Ticker": "-",
+      "Identifier": "BBG000H5XQP8",
+      "Weight": "0.004213",
+      "Market Value": "2820760.69",
+      "Shares Held": "961997",
+      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "RTL GROUP SA",
       "Ticker": "-",
       "Identifier": "BBG00YJ85CT4",
-      "Weight": "0.004194",
-      "Market Value": "2812224.24",
+      "Weight": "0.004177",
+      "Market Value": "2796867.4",
       "Shares Held": "85316",
       "Asset Category": "Communication Services"
-    },
-    {
-      "Name": "MGM CHINA HOLDINGS LTD",
-      "Ticker": "-",
-      "Identifier": "BBG001J119M9",
-      "Weight": "0.004075",
-      "Market Value": "2732860.73",
-      "Shares Held": "2195300",
-      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "DEUTSCHE WOHNEN",
       "Ticker": "-",
       "Identifier": "BBG000GM6Y84",
-      "Weight": "0.004074",
-      "Market Value": "2732014.14",
+      "Weight": "0.004055",
+      "Market Value": "2715184.43",
       "Shares Held": "148486",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "FIBI BANK HOLDING LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BK0GY9",
-      "Weight": "0.004069",
-      "Market Value": "2728365.52",
-      "Shares Held": "33160",
-      "Asset Category": "Financials"
     },
     {
       "Name": "AMOT INVESTMENTS LTD",
       "Ticker": "-",
       "Identifier": "BBG000PRSVW8",
-      "Weight": "0.004056",
-      "Market Value": "2719727.35",
+      "Weight": "0.004048",
+      "Market Value": "2710273.53",
       "Shares Held": "481203",
       "Asset Category": "Real Estate"
     },
@@ -863,143 +845,170 @@
       "Name": "FUJI OIL LTD",
       "Ticker": "-",
       "Identifier": "BBG000BHQCZ6",
-      "Weight": "0.00403",
-      "Market Value": "2702190.42",
+      "Weight": "0.004043",
+      "Market Value": "2706698.23",
       "Shares Held": "100791",
       "Asset Category": "Energy"
+    },
+    {
+      "Name": "FIBI BANK HOLDING LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BK0GY9",
+      "Weight": "0.004025",
+      "Market Value": "2694633.18",
+      "Shares Held": "33160",
+      "Asset Category": "Financials"
     },
     {
       "Name": "GMO INTERNET GROUP",
       "Ticker": "-",
       "Identifier": "BBG000BPHCP9",
-      "Weight": "0.003953",
-      "Market Value": "2650733.95",
+      "Weight": "0.004006",
+      "Market Value": "2681904.28",
       "Shares Held": "122248",
       "Asset Category": "Information Technology"
     },
     {
-      "Name": "HYSAN DEVELOPMENT",
+      "Name": "MGM CHINA HOLDINGS LTD",
       "Ticker": "-",
-      "Identifier": "BBG000BDX476",
-      "Weight": "0.003907",
-      "Market Value": "2619778.05",
-      "Shares Held": "1369447",
-      "Asset Category": "Real Estate"
+      "Identifier": "BBG001J119M9",
+      "Weight": "0.003992",
+      "Market Value": "2672903.39",
+      "Shares Held": "2195300",
+      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "SCHAEFFLER N AG",
       "Ticker": "-",
       "Identifier": "BBG01Q3L6M79",
-      "Weight": "0.003899",
-      "Market Value": "2614748.53",
+      "Weight": "0.003973",
+      "Market Value": "2660307.8",
       "Shares Held": "435441",
       "Asset Category": "Consumer Discretionary"
     },
     {
-      "Name": "FUCHS N",
+      "Name": "HYSAN DEVELOPMENT",
       "Ticker": "-",
-      "Identifier": "BBG000BC01V3",
-      "Weight": "0.003894",
-      "Market Value": "2611047.27",
-      "Shares Held": "64393",
-      "Asset Category": "Materials"
+      "Identifier": "BBG000BDX476",
+      "Weight": "0.003948",
+      "Market Value": "2643300.71",
+      "Shares Held": "1369447",
+      "Asset Category": "Real Estate"
     },
     {
       "Name": "JARDINE MATHESON SOUTHEAST ASIA",
       "Ticker": "-",
       "Identifier": "BBG000BDGG14",
-      "Weight": "0.003883",
-      "Market Value": "2603629.46",
+      "Weight": "0.003903",
+      "Market Value": "2613117.93",
       "Shares Held": "129025",
       "Asset Category": "Industrials"
+    },
+    {
+      "Name": "FUCHS N",
+      "Ticker": "-",
+      "Identifier": "BBG000BC01V3",
+      "Weight": "0.003895",
+      "Market Value": "2607858.32",
+      "Shares Held": "64393",
+      "Asset Category": "Materials"
     },
     {
       "Name": "FUJI MEDIA HOLDINGS INC",
       "Ticker": "-",
       "Identifier": "BBG000BXKVS3",
-      "Weight": "0.003821",
-      "Market Value": "2562115.42",
+      "Weight": "0.003853",
+      "Market Value": "2579659.47",
       "Shares Held": "103435",
       "Asset Category": "Communication Services"
     },
     {
-      "Name": "TIDHAR GROUP LTD",
+      "Name": "KAKAOPAY CORP",
       "Ticker": "-",
-      "Identifier": "BBG022QMR4C5",
-      "Weight": "0.003792",
-      "Market Value": "2542670.26",
-      "Shares Held": "48667",
-      "Asset Category": "Real Estate"
+      "Identifier": "BBG011PD04X5",
+      "Weight": "0.003839",
+      "Market Value": "2570607.44",
+      "Shares Held": "101758",
+      "Asset Category": "Financials"
+    },
+    {
+      "Name": "MITSUBISHI MOTORS",
+      "Ticker": "-",
+      "Identifier": "BBG000BKHVW0",
+      "Weight": "0.003801",
+      "Market Value": "2545191.21",
+      "Shares Held": "1326327",
+      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "CJ",
       "Ticker": "-",
       "Identifier": "BBG000BCRJR0",
       "Weight": "0.003788",
-      "Market Value": "2540433.65",
+      "Market Value": "2536217.11",
       "Shares Held": "27095",
       "Asset Category": "Industrials"
     },
     {
-      "Name": "MITSUBISHI MOTORS",
+      "Name": "TIDHAR GROUP LTD",
       "Ticker": "-",
-      "Identifier": "BBG000BKHVW0",
-      "Weight": "0.003772",
-      "Market Value": "2529393.38",
-      "Shares Held": "1326327",
-      "Asset Category": "Consumer Discretionary"
+      "Identifier": "BBG022QMR4C5",
+      "Weight": "0.003755",
+      "Market Value": "2513864.65",
+      "Shares Held": "48667",
+      "Asset Category": "Real Estate"
     },
     {
       "Name": "HANWHA VISION",
       "Ticker": "-",
       "Identifier": "BBG01M9R0DJ2",
-      "Weight": "0.003744",
-      "Market Value": "2510401.12",
+      "Weight": "0.003747",
+      "Market Value": "2509044",
       "Shares Held": "74741",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "KAKAOPAY CORP",
-      "Ticker": "-",
-      "Identifier": "BBG011PD04X5",
-      "Weight": "0.003726",
-      "Market Value": "2498247.84",
-      "Shares Held": "101758",
-      "Asset Category": "Financials"
     },
     {
       "Name": "HL MANDO CORP",
       "Ticker": "-",
       "Identifier": "BBG0074CMWZ0",
-      "Weight": "0.003692",
-      "Market Value": "2475849.57",
+      "Weight": "0.003688",
+      "Market Value": "2469132.88",
       "Shares Held": "69358",
       "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "DFI RETAIL GROUP HOLDINGS",
-      "Ticker": "-",
-      "Identifier": "BBG000BRMBY1",
-      "Weight": "0.003676",
-      "Market Value": "2465126.87",
-      "Shares Held": "696817",
-      "Asset Category": "Consumer Staples"
     },
     {
       "Name": "VTECH HOLDINGS LTD",
       "Ticker": "-",
       "Identifier": "BBG000BRWW29",
-      "Weight": "0.003672",
-      "Market Value": "2462359.18",
+      "Weight": "0.003683",
+      "Market Value": "2466095.42",
       "Shares Held": "364695",
       "Asset Category": "Information Technology"
+    },
+    {
+      "Name": "DFI RETAIL GROUP HOLDINGS",
+      "Ticker": "-",
+      "Identifier": "BBG000BRMBY1",
+      "Weight": "0.003651",
+      "Market Value": "2444520.7",
+      "Shares Held": "696817",
+      "Asset Category": "Consumer Staples"
+    },
+    {
+      "Name": "E-MART",
+      "Ticker": "-",
+      "Identifier": "BBG001J399P4",
+      "Weight": "0.003573",
+      "Market Value": "2392158.67",
+      "Shares Held": "41214",
+      "Asset Category": "Consumer Staples"
     },
     {
       "Name": "DETERRA ROYALTIES",
       "Ticker": "-",
       "Identifier": "BBG00XP6BMN0",
-      "Weight": "0.003573",
-      "Market Value": "2395839.7",
+      "Weight": "0.003556",
+      "Market Value": "2380861.12",
       "Shares Held": "968705",
       "Asset Category": "Materials"
     },
@@ -1007,62 +1016,98 @@
       "Name": "ACOM LTD",
       "Ticker": "-",
       "Identifier": "BBG000BKH708",
-      "Weight": "0.003547",
-      "Market Value": "2378169.33",
+      "Weight": "0.003546",
+      "Market Value": "2374219.65",
       "Shares Held": "859973",
       "Asset Category": "Financials"
     },
     {
-      "Name": "ISRAEL CORPORATION LTD",
+      "Name": "KANGWON LAND INC",
       "Ticker": "-",
-      "Identifier": "BBG000BV48T5",
-      "Weight": "0.003502",
-      "Market Value": "2348619.34",
-      "Shares Held": "95430",
-      "Asset Category": "Materials"
+      "Identifier": "BBG000H44R35",
+      "Weight": "0.003511",
+      "Market Value": "2351059.85",
+      "Shares Held": "227092",
+      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "HUTCHISON PORT HOLDINGS UNITS TRUS",
       "Ticker": "-",
       "Identifier": "BBG001DKP224",
-      "Weight": "0.003499",
-      "Market Value": "2346031.55",
+      "Weight": "0.003504",
+      "Market Value": "2346361.66",
       "Shares Held": "11419160",
       "Asset Category": "Industrials"
     },
     {
-      "Name": "HANWHA LIFE INSURANCE LTD",
+      "Name": "CJ CHEILJEDANG CORP",
       "Ticker": "-",
-      "Identifier": "BBG000D0FFP7",
-      "Weight": "0.003483",
-      "Market Value": "2335750.22",
-      "Shares Held": "743774",
-      "Asset Category": "Financials"
+      "Identifier": "BBG000RSMF00",
+      "Weight": "0.003502",
+      "Market Value": "2345015.14",
+      "Shares Held": "16390",
+      "Asset Category": "Consumer Staples"
     },
     {
       "Name": "RAKUS",
       "Ticker": "-",
       "Identifier": "BBG00BCKHYH6",
-      "Weight": "0.003482",
-      "Market Value": "2335033.05",
+      "Weight": "0.003497",
+      "Market Value": "2341311.96",
       "Shares Held": "415430",
       "Asset Category": "Information Technology"
+    },
+    {
+      "Name": "YANGZIJIANG MARITIME DEVELOPMENT L",
+      "Ticker": "-",
+      "Identifier": "BBG01VWFHLK4",
+      "Weight": "0.003496",
+      "Market Value": "2340435.32",
+      "Shares Held": "5195309",
+      "Asset Category": "Industrials"
     },
     {
       "Name": "NIPPON TELEVISION HOLDINGS INC",
       "Ticker": "-",
       "Identifier": "BBG000BNB272",
-      "Weight": "0.003476",
-      "Market Value": "2330721.11",
+      "Weight": "0.00349",
+      "Market Value": "2336613.97",
       "Shares Held": "127552",
       "Asset Category": "Communication Services"
+    },
+    {
+      "Name": "PAN OCEAN LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000SJTYK9",
+      "Weight": "0.003476",
+      "Market Value": "2327438.13",
+      "Shares Held": "527366",
+      "Asset Category": "Industrials"
+    },
+    {
+      "Name": "ISRAEL CORPORATION LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BV48T5",
+      "Weight": "0.003473",
+      "Market Value": "2325287.36",
+      "Shares Held": "95430",
+      "Asset Category": "Materials"
+    },
+    {
+      "Name": "HANWHA LIFE INSURANCE LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000D0FFP7",
+      "Weight": "0.003449",
+      "Market Value": "2309505.26",
+      "Shares Held": "743774",
+      "Asset Category": "Financials"
     },
     {
       "Name": "F&F LTD",
       "Ticker": "-",
       "Identifier": "BBG00Y94S6N8",
-      "Weight": "0.003455",
-      "Market Value": "2316748.58",
+      "Weight": "0.003431",
+      "Market Value": "2297301.82",
       "Shares Held": "51877",
       "Asset Category": "Consumer Discretionary"
     },
@@ -1070,152 +1115,116 @@
       "Name": "SAMSUNG CARD LTD",
       "Ticker": "-",
       "Identifier": "BBG000CY7FG3",
-      "Weight": "0.003447",
-      "Market Value": "2311264.48",
+      "Weight": "0.003415",
+      "Market Value": "2286826.2",
       "Shares Held": "68505",
       "Asset Category": "Financials"
-    },
-    {
-      "Name": "CJ CHEILJEDANG CORP",
-      "Ticker": "-",
-      "Identifier": "BBG000RSMF00",
-      "Weight": "0.003444",
-      "Market Value": "2309415.6",
-      "Shares Held": "16390",
-      "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "E-MART",
-      "Ticker": "-",
-      "Identifier": "BBG001J399P4",
-      "Weight": "0.00343",
-      "Market Value": "2299917.89",
-      "Shares Held": "41214",
-      "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "KANGWON LAND INC",
-      "Ticker": "-",
-      "Identifier": "BBG000H44R35",
-      "Weight": "0.003415",
-      "Market Value": "2289980.43",
-      "Shares Held": "227092",
-      "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "YANGZIJIANG MARITIME DEVELOPMENT L",
-      "Ticker": "-",
-      "Identifier": "BBG01VWFHLK4",
-      "Weight": "0.003404",
-      "Market Value": "2282558.46",
-      "Shares Held": "5195309",
-      "Asset Category": "Industrials"
     },
     {
       "Name": "TELEKOM AUSTRIA AG",
       "Ticker": "-",
       "Identifier": "BBG000FDL9D7",
-      "Weight": "0.003347",
-      "Market Value": "2244057.68",
+      "Weight": "0.003346",
+      "Market Value": "2240383.07",
       "Shares Held": "232843",
       "Asset Category": "Communication Services"
-    },
-    {
-      "Name": "MIRAE ASSET SECURITIES PREF LTD",
-      "Ticker": "-",
-      "Identifier": "BBG00JKLKBN7",
-      "Weight": "0.003322",
-      "Market Value": "2227416.22",
-      "Shares Held": "328267",
-      "Asset Category": "Financials"
     },
     {
       "Name": "AEON FINANCIAL SERVICES LTD",
       "Ticker": "-",
       "Identifier": "BBG000DR42S6",
-      "Weight": "0.003318",
-      "Market Value": "2224659.32",
+      "Weight": "0.003335",
+      "Market Value": "2233005.1",
       "Shares Held": "250724",
       "Asset Category": "Financials"
     },
     {
-      "Name": "LG ELECTRONICS PREF INC",
+      "Name": "MIRAE ASSET SECURITIES PREF LTD",
       "Ticker": "-",
-      "Identifier": "BBG000L7T053",
-      "Weight": "0.003169",
-      "Market Value": "2125205.44",
-      "Shares Held": "46186",
-      "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "PAN OCEAN LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000SJTYK9",
-      "Weight": "0.003157",
-      "Market Value": "2116843.2",
-      "Shares Held": "527366",
-      "Asset Category": "Industrials"
-    },
-    {
-      "Name": "NORWEGIAN KRONE",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "0.003057",
-      "Market Value": "2049929.03",
-      "Shares Held": "20421353.28",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "SHARP CORP",
-      "Ticker": "-",
-      "Identifier": "BBG000BGL5C3",
-      "Weight": "0.003019",
-      "Market Value": "2024629.83",
-      "Shares Held": "688846",
-      "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "SAMSUNG ELECTRO-MECHANICS PREFERRE",
-      "Ticker": "-",
-      "Identifier": "BBG000BHFCJ6",
-      "Weight": "0.002992",
-      "Market Value": "2006219.08",
-      "Shares Held": "8024",
-      "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "SVENSKA HANDELSBANKEN CLASS B",
-      "Ticker": "-",
-      "Identifier": "BBG000BF3WD5",
-      "Weight": "0.002989",
-      "Market Value": "2004211.54",
-      "Shares Held": "84519",
+      "Identifier": "BBG00JKLKBN7",
+      "Weight": "0.003329",
+      "Market Value": "2228655.27",
+      "Shares Held": "328267",
       "Asset Category": "Financials"
-    },
-    {
-      "Name": "POLISH ZLOTY",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "0.00292",
-      "Market Value": "1958213.22",
-      "Shares Held": "8125807.35",
-      "Asset Category": "-"
     },
     {
       "Name": "ECOPRO MATERIALS LTD",
       "Ticker": "-",
       "Identifier": "BBG01JJ2XB01",
-      "Weight": "0.002723",
-      "Market Value": "1825990.62",
+      "Weight": "0.003224",
+      "Market Value": "2158839.57",
       "Shares Held": "72055",
       "Asset Category": "Industrials"
+    },
+    {
+      "Name": "LG ELECTRONICS PREF INC",
+      "Ticker": "-",
+      "Identifier": "BBG000L7T053",
+      "Weight": "0.003122",
+      "Market Value": "2090425.82",
+      "Shares Held": "46186",
+      "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "NORWEGIAN KRONE",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.00306",
+      "Market Value": "2048791.23",
+      "Shares Held": "20421353.28",
+      "Asset Category": "-"
+    },
+    {
+      "Name": "SVENSKA HANDELSBANKEN CLASS B",
+      "Ticker": "-",
+      "Identifier": "BBG000BF3WD5",
+      "Weight": "0.002994",
+      "Market Value": "2004447.46",
+      "Shares Held": "84519",
+      "Asset Category": "Financials"
+    },
+    {
+      "Name": "SHARP CORP",
+      "Ticker": "-",
+      "Identifier": "BBG000BGL5C3",
+      "Weight": "0.002955",
+      "Market Value": "1978352.38",
+      "Shares Held": "688846",
+      "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "POLISH ZLOTY",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.002909",
+      "Market Value": "1947716.65",
+      "Shares Held": "8125807.35",
+      "Asset Category": "-"
+    },
+    {
+      "Name": "SAMSUNG ELECTRO-MECHANICS PREFERRE",
+      "Ticker": "-",
+      "Identifier": "BBG000BHFCJ6",
+      "Weight": "0.00287",
+      "Market Value": "1921446.42",
+      "Shares Held": "8024",
+      "Asset Category": "Information Technology"
+    },
+    {
+      "Name": "LOTTE CHEMICAL",
+      "Ticker": "-",
+      "Identifier": "BBG000BHNWH5",
+      "Weight": "0.002726",
+      "Market Value": "1825231.4",
+      "Shares Held": "39156",
+      "Asset Category": "Materials"
     },
     {
       "Name": "JAPANESE YEN",
       "Ticker": "-",
       "Identifier": "-",
-      "Weight": "0.002706",
-      "Market Value": "1814339.65",
+      "Weight": "0.002716",
+      "Market Value": "1818620.32",
       "Shares Held": "294451306",
       "Asset Category": "-"
     },
@@ -1223,44 +1232,26 @@
       "Name": "LENDLEASE GROUP STAPLED UNITS",
       "Ticker": "-",
       "Identifier": "BBG000BDD780",
-      "Weight": "0.002674",
-      "Market Value": "1793299.89",
+      "Weight": "0.002632",
+      "Market Value": "1761986.2",
       "Shares Held": "1526699",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "LOTTE CHEMICAL",
-      "Ticker": "-",
-      "Identifier": "BBG000BHNWH5",
-      "Weight": "0.002656",
-      "Market Value": "1781084.85",
-      "Shares Held": "39156",
-      "Asset Category": "Materials"
     },
     {
       "Name": "VIOHALCO SA",
       "Ticker": "-",
       "Identifier": "BBG00607BPF6",
-      "Weight": "0.00264",
-      "Market Value": "1770460.66",
+      "Weight": "0.002615",
+      "Market Value": "1751053.54",
       "Shares Held": "118357",
       "Asset Category": "Materials"
-    },
-    {
-      "Name": "JOHNSON ELECTRIC HOLDINGS LTD",
-      "Ticker": "-",
-      "Identifier": "BBG000BDXKS7",
-      "Weight": "0.002625",
-      "Market Value": "1760571.34",
-      "Shares Held": "993351",
-      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "SAMSUNG FIRE INS PREFERRED STOCK L",
       "Ticker": "-",
       "Identifier": "BBG000BGW826",
-      "Weight": "0.002625",
-      "Market Value": "1760144.06",
+      "Weight": "0.002611",
+      "Market Value": "1748176.38",
       "Shares Held": "6016",
       "Asset Category": "Financials"
     },
@@ -1268,17 +1259,26 @@
       "Name": "PEARLABYSS",
       "Ticker": "-",
       "Identifier": "BBG00H5D9CT1",
-      "Weight": "0.002575",
-      "Market Value": "1726969.11",
+      "Weight": "0.002601",
+      "Market Value": "1741755.59",
       "Shares Held": "78265",
       "Asset Category": "Communication Services"
+    },
+    {
+      "Name": "JOHNSON ELECTRIC HOLDINGS LTD",
+      "Ticker": "-",
+      "Identifier": "BBG000BDXKS7",
+      "Weight": "0.002592",
+      "Market Value": "1735783.86",
+      "Shares Held": "993351",
+      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "LG CHEM PREFERRED STOCK LTD",
       "Ticker": "-",
       "Identifier": "BBG000HPD3Y7",
-      "Weight": "0.002412",
-      "Market Value": "1617368.21",
+      "Weight": "0.002451",
+      "Market Value": "1641067.4",
       "Shares Held": "17546",
       "Asset Category": "Materials"
     },
@@ -1287,7 +1287,7 @@
       "Ticker": "-",
       "Identifier": "BBG000BYXP64",
       "Weight": "0.002381",
-      "Market Value": "1596392.42",
+      "Market Value": "1593920.39",
       "Shares Held": "50503",
       "Asset Category": "Consumer Discretionary"
     },
@@ -1295,17 +1295,26 @@
       "Name": "OLAM GROUP",
       "Ticker": "-",
       "Identifier": "BBG015VYC7D5",
-      "Weight": "0.002369",
-      "Market Value": "1588868.86",
+      "Weight": "0.002371",
+      "Market Value": "1587383.16",
       "Shares Held": "2560687",
       "Asset Category": "Consumer Staples"
+    },
+    {
+      "Name": "HONG KONG DOLLAR",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.002292",
+      "Market Value": "1534659.51",
+      "Shares Held": "12005704.07",
+      "Asset Category": "-"
     },
     {
       "Name": "KOREA INVESTMENT HOLDINGS S1 PRF L",
       "Ticker": "-",
       "Identifier": "BBG000J8DRC4",
-      "Weight": "0.002305",
-      "Market Value": "1545651.31",
+      "Weight": "0.002263",
+      "Market Value": "1515076.01",
       "Shares Held": "16934",
       "Asset Category": "Financials"
     },
@@ -1313,44 +1322,44 @@
       "Name": "CORPORACION ACCIONA ENERGIAS RENOV",
       "Ticker": "-",
       "Identifier": "BBG011BZLC88",
-      "Weight": "0.002268",
-      "Market Value": "1521157.59",
+      "Weight": "0.002259",
+      "Market Value": "1512268.62",
       "Shares Held": "71362",
       "Asset Category": "Utilities"
     },
     {
-      "Name": "KOREA GAS",
+      "Name": "SK BIOSCIENCE",
       "Ticker": "-",
-      "Identifier": "BBG000C4WJW5",
-      "Weight": "0.002237",
-      "Market Value": "1500027.63",
-      "Shares Held": "54273",
-      "Asset Category": "Utilities"
-    },
-    {
-      "Name": "HONG KONG DOLLAR",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "0.00223",
-      "Market Value": "1495217.99",
-      "Shares Held": "11692754.72",
-      "Asset Category": "-"
+      "Identifier": "BBG00Z5YRKV4",
+      "Weight": "0.002238",
+      "Market Value": "1498387.49",
+      "Shares Held": "50327",
+      "Asset Category": "Health Care"
     },
     {
       "Name": "DAH SING BANKING LTD",
       "Ticker": "-",
       "Identifier": "BBG000C840L0",
-      "Weight": "0.002203",
-      "Market Value": "1476937.4",
+      "Weight": "0.002221",
+      "Market Value": "1487158.77",
       "Shares Held": "843051",
       "Asset Category": "Financials"
+    },
+    {
+      "Name": "KOREA GAS",
+      "Ticker": "-",
+      "Identifier": "BBG000C4WJW5",
+      "Weight": "0.002194",
+      "Market Value": "1468974.49",
+      "Shares Held": "54273",
+      "Asset Category": "Utilities"
     },
     {
       "Name": "NEW ZEALAND DOLLAR",
       "Ticker": "-",
       "Identifier": "-",
-      "Weight": "0.00219",
-      "Market Value": "1468857.01",
+      "Weight": "0.002191",
+      "Market Value": "1467286.03",
       "Shares Held": "2728081.21",
       "Asset Category": "-"
     },
@@ -1358,8 +1367,8 @@
       "Name": "WYNN MACAU",
       "Ticker": "-",
       "Identifier": "BBG000PF3781",
-      "Weight": "0.002162",
-      "Market Value": "1449609.47",
+      "Weight": "0.002186",
+      "Market Value": "1463722.72",
       "Shares Held": "3276327",
       "Asset Category": "Consumer Discretionary"
     },
@@ -1367,26 +1376,17 @@
       "Name": "NEW ISRAELI SHEQEL",
       "Ticker": "-",
       "Identifier": "-",
-      "Weight": "0.002152",
-      "Market Value": "1443059.04",
+      "Weight": "0.002142",
+      "Market Value": "1434197.9",
       "Shares Held": "4761742.35",
       "Asset Category": "-"
-    },
-    {
-      "Name": "SK BIOSCIENCE",
-      "Ticker": "-",
-      "Identifier": "BBG00Z5YRKV4",
-      "Weight": "0.002122",
-      "Market Value": "1423181.63",
-      "Shares Held": "50327",
-      "Asset Category": "Health Care"
     },
     {
       "Name": "SINGAPORE DOLLAR",
       "Ticker": "-",
       "Identifier": "-",
-      "Weight": "0.002062",
-      "Market Value": "1382600.08",
+      "Weight": "0.002063",
+      "Market Value": "1381307.27",
       "Shares Held": "1793745.87",
       "Asset Category": "-"
     },
@@ -1394,71 +1394,62 @@
       "Name": "SKANDINAVISKA ENSKILDA BANKEN CLAS",
       "Ticker": "-",
       "Identifier": "BBG000BDD1J1",
-      "Weight": "0.002002",
-      "Market Value": "1342397.86",
+      "Weight": "0.002005",
+      "Market Value": "1342431.46",
       "Shares Held": "65311",
       "Asset Category": "Financials"
-    },
-    {
-      "Name": "DANISH KRONE",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "0.001951",
-      "Market Value": "1308217.34",
-      "Shares Held": "9153198.43",
-      "Asset Category": "-"
     },
     {
       "Name": "LOTTE SHOPPING LTD",
       "Ticker": "-",
       "Identifier": "BBG000BXDWG2",
-      "Weight": "0.00194",
-      "Market Value": "1300654.69",
+      "Weight": "0.001955",
+      "Market Value": "1308842.44",
       "Shares Held": "22936",
+      "Asset Category": "Consumer Discretionary"
+    },
+    {
+      "Name": "DANISH KRONE",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.001949",
+      "Market Value": "1305129.42",
+      "Shares Held": "9166702.46",
+      "Asset Category": "-"
+    },
+    {
+      "Name": "VOLVO CAR CLASS B",
+      "Ticker": "-",
+      "Identifier": "BBG012TCC1K8",
+      "Weight": "0.001901",
+      "Market Value": "1272501.73",
+      "Shares Held": "1448688",
       "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "FIT HON TENG LTD",
       "Ticker": "-",
       "Identifier": "BBG00GZQKW96",
-      "Weight": "0.001912",
-      "Market Value": "1282388.45",
+      "Weight": "0.001868",
+      "Market Value": "1250709.61",
       "Shares Held": "4437348",
       "Asset Category": "Information Technology"
-    },
-    {
-      "Name": "VOLVO CAR CLASS B",
-      "Ticker": "-",
-      "Identifier": "BBG012TCC1K8",
-      "Weight": "0.001898",
-      "Market Value": "1272934",
-      "Shares Held": "1448688",
-      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "DONG SUH INC",
       "Ticker": "-",
       "Identifier": "BBG000DBN567",
-      "Weight": "0.001856",
-      "Market Value": "1244732.91",
+      "Weight": "0.001833",
+      "Market Value": "1227512.46",
       "Shares Held": "67188",
       "Asset Category": "Consumer Staples"
-    },
-    {
-      "Name": "NEW WORLD DEVELOPMENT COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG000BDYD39",
-      "Weight": "0.001825",
-      "Market Value": "1224095.02",
-      "Shares Held": "3128283",
-      "Asset Category": "Real Estate"
     },
     {
       "Name": "SHANGRI LA ASIA",
       "Ticker": "-",
       "Identifier": "BBG000BHMT01",
       "Weight": "0.001762",
-      "Market Value": "1181793.19",
+      "Market Value": "1179778.05",
       "Shares Held": "2457910",
       "Asset Category": "Consumer Discretionary"
     },
@@ -1466,35 +1457,44 @@
       "Name": "SAGAX CLASS D",
       "Ticker": "-",
       "Identifier": "BBG00F6NXGJ7",
-      "Weight": "0.001754",
-      "Market Value": "1175951.01",
+      "Weight": "0.001739",
+      "Market Value": "1164547.86",
       "Shares Held": "367251",
       "Asset Category": "Real Estate"
     },
     {
-      "Name": "SKF VERTEVO CLASS B",
+      "Name": "NEW WORLD DEVELOPMENT COMPANY",
       "Ticker": "-",
-      "Identifier": "BBG024XN5H36",
-      "Weight": "0.001694",
-      "Market Value": "1136137.73",
-      "Shares Held": "157307",
-      "Asset Category": "Consumer Discretionary"
+      "Identifier": "BBG000BDYD39",
+      "Weight": "0.001711",
+      "Market Value": "1145658.21",
+      "Shares Held": "3128283",
+      "Asset Category": "Real Estate"
     },
     {
       "Name": "NETMARBLE",
       "Ticker": "-",
       "Identifier": "BBG00G8Z8250",
-      "Weight": "0.001629",
-      "Market Value": "1092033.89",
+      "Weight": "0.001659",
+      "Market Value": "1110536.01",
       "Shares Held": "45033",
       "Asset Category": "Communication Services"
+    },
+    {
+      "Name": "SKF VERTEVO CLASS B",
+      "Ticker": "-",
+      "Identifier": "BBG024XN5H36",
+      "Weight": "0.001653",
+      "Market Value": "1106659.88",
+      "Shares Held": "157307",
+      "Asset Category": "Consumer Discretionary"
     },
     {
       "Name": "SIA ENGINEERING LTD",
       "Ticker": "-",
       "Identifier": "BBG000C7K5H8",
-      "Weight": "0.001592",
-      "Market Value": "1067587.31",
+      "Weight": "0.001599",
+      "Market Value": "1070331.43",
       "Shares Held": "485985",
       "Asset Category": "Industrials"
     },
@@ -1502,35 +1502,35 @@
       "Name": "GAV-YAM LAND CORP LTD",
       "Ticker": "-",
       "Identifier": "BBG000FLRFD9",
-      "Weight": "0.001534",
-      "Market Value": "1028742.46",
+      "Weight": "0.001505",
+      "Market Value": "1007595.55",
       "Shares Held": "92900.9",
       "Asset Category": "Real Estate"
-    },
-    {
-      "Name": "BRITISH POUND STERLING",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "0.001329",
-      "Market Value": "891362.46",
-      "Shares Held": "696194.29",
-      "Asset Category": "-"
     },
     {
       "Name": "AMOREPACIFIC PREF",
       "Ticker": "-",
       "Identifier": "BBG000PQKZC1",
-      "Weight": "0.001318",
-      "Market Value": "883690.24",
+      "Weight": "0.001342",
+      "Market Value": "898604.28",
       "Shares Held": "31125",
       "Asset Category": "Consumer Staples"
+    },
+    {
+      "Name": "BRITISH POUND STERLING",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.001327",
+      "Market Value": "888486.67",
+      "Shares Held": "696194.29",
+      "Asset Category": "-"
     },
     {
       "Name": "AUSTRALIAN DOLLAR",
       "Ticker": "-",
       "Identifier": "-",
-      "Weight": "0.001296",
-      "Market Value": "869379.88",
+      "Weight": "0.001294",
+      "Market Value": "866230.22",
       "Shares Held": "1332240.38",
       "Asset Category": "-"
     },
@@ -1538,8 +1538,8 @@
       "Name": "MAN WAH HOLDINGS LTD",
       "Ticker": "-",
       "Identifier": "BBG000W9DT33",
-      "Weight": "0.001224",
-      "Market Value": "820877.86",
+      "Weight": "0.001226",
+      "Market Value": "820569.26",
       "Shares Held": "3369736",
       "Asset Category": "Consumer Discretionary"
     },
@@ -1547,26 +1547,17 @@
       "Name": "NAGACORP LTD",
       "Ticker": "-",
       "Identifier": "BBG000R3Q8P0",
-      "Weight": "0.001063",
-      "Market Value": "712970.41",
+      "Weight": "0.001097",
+      "Market Value": "734786.2",
       "Shares Held": "3141127",
       "Asset Category": "Consumer Discretionary"
-    },
-    {
-      "Name": "WISA GROUP",
-      "Ticker": "-",
-      "Identifier": "BBG023TC9MY8",
-      "Weight": "0.001055",
-      "Market Value": "707339.05",
-      "Shares Held": "1213803",
-      "Asset Category": "Materials"
     },
     {
       "Name": "SWISS FRANC",
       "Ticker": "-",
       "Identifier": "-",
-      "Weight": "0.00105",
-      "Market Value": "703773.72",
+      "Weight": "0.001051",
+      "Market Value": "703629.03",
       "Shares Held": "608247.48",
       "Asset Category": "-"
     },
@@ -1574,17 +1565,26 @@
       "Name": "HANWHA P PREF",
       "Ticker": "-",
       "Identifier": "BBG00DK5PCR4",
-      "Weight": "0.001049",
-      "Market Value": "703383.72",
+      "Weight": "0.001026",
+      "Market Value": "686899.47",
       "Shares Held": "31342",
       "Asset Category": "Industrials"
+    },
+    {
+      "Name": "WISA GROUP",
+      "Ticker": "-",
+      "Identifier": "BBG023TC9MY8",
+      "Weight": "0.001023",
+      "Market Value": "684981.09",
+      "Shares Held": "1213803",
+      "Asset Category": "Materials"
     },
     {
       "Name": "GQG PARTNERS INC. CDI INC",
       "Ticker": "GQG",
       "Identifier": "BBG0131F7BX9",
-      "Weight": "0.001",
-      "Market Value": "670491.21",
+      "Weight": "0.000977",
+      "Market Value": "653847.96",
       "Shares Held": "2186091",
       "Asset Category": "Financials"
     },
@@ -1592,8 +1592,8 @@
       "Name": "DOOSAN PREF CORP",
       "Ticker": "-",
       "Identifier": "BBG000BHCJG7",
-      "Weight": "0.000861",
-      "Market Value": "577394.77",
+      "Weight": "0.000838",
+      "Market Value": "561174.35",
       "Shares Held": "3123",
       "Asset Category": "Industrials"
     },
@@ -1601,8 +1601,8 @@
       "Name": "CRASUS CHEMICAL",
       "Ticker": "-",
       "Identifier": "BBG023HSKDV6",
-      "Weight": "0.000834",
-      "Market Value": "559186.2",
+      "Weight": "0.000836",
+      "Market Value": "559678.79",
       "Shares Held": "446170",
       "Asset Category": "Materials"
     },
@@ -1610,8 +1610,8 @@
       "Name": "SAMSUNG SDI PREF LTD",
       "Ticker": "-",
       "Identifier": "BBG000BHFF09",
-      "Weight": "0.000641",
-      "Market Value": "429669.81",
+      "Weight": "0.000647",
+      "Market Value": "433388.05",
       "Shares Held": "2947",
       "Asset Category": "Information Technology"
     },
@@ -1620,7 +1620,7 @@
       "Ticker": "-",
       "Identifier": "-",
       "Weight": "0.000627",
-      "Market Value": "420699.91",
+      "Market Value": "419738.86",
       "Shares Held": "4421109.58",
       "Asset Category": "-"
     },
@@ -1629,7 +1629,7 @@
       "Ticker": "-",
       "Identifier": "BBG01ZKVQKQ9",
       "Weight": "0.000584",
-      "Market Value": "391811.16",
+      "Market Value": "391160.84",
       "Shares Held": "77652",
       "Asset Category": "Industrials"
     },
@@ -1637,8 +1637,8 @@
       "Name": "LG H & H(1P) PREF LTD",
       "Ticker": "-",
       "Identifier": "BBG000HPCZQ6",
-      "Weight": "0.000351",
-      "Market Value": "235131.85",
+      "Weight": "0.000353",
+      "Market Value": "236473.06",
       "Shares Held": "3290",
       "Asset Category": "Consumer Staples"
     },
@@ -1646,8 +1646,8 @@
       "Name": "H. LUNDBECK CLASS A",
       "Ticker": "-",
       "Identifier": "BBG017ZL93Y5",
-      "Weight": "0.000254",
-      "Market Value": "170558.36",
+      "Weight": "0.000249",
+      "Market Value": "166835.86",
       "Shares Held": "15398",
       "Asset Category": "Health Care"
     },
@@ -1655,8 +1655,8 @@
       "Name": "HANWHA MACHINERY AND SERVICE HOLDI",
       "Ticker": "-",
       "Identifier": "BBG01ZKVQK25",
-      "Weight": "0.000143",
-      "Market Value": "95590.35",
+      "Weight": "0.000142",
+      "Market Value": "95054.5",
       "Shares Held": "50170",
       "Asset Category": "Industrials"
     },
@@ -1665,7 +1665,7 @@
       "Ticker": "-",
       "Identifier": "-",
       "Weight": "0.000012",
-      "Market Value": "8096.29",
+      "Market Value": "8046.58",
       "Shares Held": "1631",
       "Asset Category": "-"
     },
@@ -1702,25 +1702,7 @@
       "Identifier": "BBG01GHLTV53",
       "Weight": "0",
       "Market Value": "0",
-      "Shares Held": "86850",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "EUR999999",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "-0.000444",
-      "Market Value": "-297399.26",
-      "Shares Held": "278340",
-      "Asset Category": "-"
-    },
-    {
-      "Name": "HKD999999",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "-0.003334",
-      "Market Value": "-2235629.26",
-      "Shares Held": "17482845",
+      "Shares Held": "94250",
       "Asset Category": "-"
     }
   ]

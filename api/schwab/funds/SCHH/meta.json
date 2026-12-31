@@ -7,13 +7,13 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schh",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schh",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 29 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHH/SCHH_FundHoldings_2026-12-29.CSV",
+    "productPageAsOf": "Dec 30 2026",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHH/SCHH_FundHoldings_2026-12-30.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHH/SCHH_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHH/SCHH_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCHH",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHH_FundHoldings_2026-12-29.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHH_FundHoldings_2026-12-30.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$23.87",
-    "value": 23.87,
-    "asOfDate": "Dec 29 2026"
+    "display": "$23.55",
+    "value": 23.55,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
     "display": "$23.57",
@@ -47,17 +47,17 @@
   "premiumDiscount": {
     "display": "0.06%",
     "value": 0.06,
-    "asOfDate": "Dec 29 2026",
+    "asOfDate": "Dec 30 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$12.86 B",
-    "value": 12857636815.94,
-    "asOfDate": "Dec 29 2026",
+    "display": "$12.71 B",
+    "value": 12708307328.58,
+    "asOfDate": "Dec 30 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
-    "sharesOutstanding": 538750000,
+    "sharesOutstanding": 539650000,
     "portfolioTurnover": 7.09,
     "publishedTotalHoldings": 119,
     "bidAskMidpoint": 23.87
@@ -68,9 +68,9 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "Distribution Yield (TTM) published on the official product page as of Nov 30 2026",
     "distributionRate": 2.91,
-    "secYield": 3.32,
-    "secYieldText": "3.32%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 28 2026"
+    "secYield": 3.34,
+    "secYieldText": "3.34%",
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 29 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -332,9 +332,9 @@
     ],
     "pageSize": 250,
     "totalRows": 119,
-    "asOfDate": "2026-12-29",
-    "asOf": "Dec 29 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (SCHH_FundHoldings_2026-12-29.CSV, via read-only rendering proxy)",
+    "asOfDate": "2026-12-30",
+    "asOf": "Dec 30 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (SCHH_FundHoldings_2026-12-30.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
     "publishedTotalHoldings": 119
   },

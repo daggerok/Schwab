@@ -7,13 +7,13 @@
     "fundPage": "https://www.schwabassetmanagement.com/products/schc",
     "officialProductPage": "https://www.schwabassetmanagement.com/products/schc",
     "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official product page",
-    "productPageAsOf": "Dec 29 2026",
-    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_FundHoldings_2026-12-29.CSV",
+    "productPageAsOf": "Dec 30 2026",
+    "holdingsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_FundHoldings_2026-12-30.CSV",
     "distributionsDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_Fund_Distributions.CSV",
     "navHistoryDownload": "https://www.schwabassetmanagement.com/sites/g/files/eyrktu361/files/product_files/SCHC/SCHC_NAV_History.CSV",
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SCHC",
-    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHC_FundHoldings_2026-12-29.CSV, via read-only rendering proxy)",
+    "holdingsSource": "schwabassetmanagement.com full holdings CSV export (SCHC_FundHoldings_2026-12-30.CSV, via read-only rendering proxy)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "schwabassetmanagement.com distribution history CSV export (Total Distribution per share, via read-only rendering proxy)",
     "provider": "Schwab Asset Management product finder + official product page + per-fund holdings/distribution CSV exports + SEC EDGAR Form N-PORT-P fallback + Yahoo Finance public chart API"
@@ -33,9 +33,9 @@
     "kind": "Total Expense Ratio published on the official product page (net expense ratio in the product finder)"
   },
   "nav": {
-    "display": "$46.26",
-    "value": 46.26,
-    "asOfDate": "Dec 29 2026"
+    "display": "$46.04",
+    "value": 46.04,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
     "display": "$45.83",
@@ -47,19 +47,19 @@
   "premiumDiscount": {
     "display": "0.00%",
     "value": 0,
-    "asOfDate": "Dec 29 2026",
+    "asOfDate": "Dec 30 2026",
     "source": "official product page Quote Details"
   },
   "aum": {
-    "display": "$5.46 B",
-    "value": 5463074941.24,
-    "asOfDate": "Dec 29 2026",
+    "display": "$5.44 B",
+    "value": 5437105630.36,
+    "asOfDate": "Dec 30 2026",
     "source": "official product page Total Net Assets"
   },
   "fundFacts": {
     "sharesOutstanding": 118100000,
     "portfolioTurnover": 23.72,
-    "publishedTotalHoldings": 2277,
+    "publishedTotalHoldings": 2287,
     "bidAskMidpoint": 46.24
   },
   "yields": {
@@ -68,9 +68,9 @@
     "dividendYieldBasis": "official-trailing-12m",
     "dividendYieldKind": "Distribution Yield (TTM) published on the official product page as of Nov 30 2026",
     "distributionRate": 3.63,
-    "secYield": 2.56,
-    "secYieldText": "2.56%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 28 2026"
+    "secYield": 2.54,
+    "secYieldText": "2.54%",
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 29 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -240,12 +240,12 @@
       "holdings/010.json"
     ],
     "pageSize": 250,
-    "totalRows": 2277,
-    "asOfDate": "2026-12-29",
-    "asOf": "Dec 29 2026",
-    "source": "schwabassetmanagement.com full holdings CSV export (SCHC_FundHoldings_2026-12-29.CSV, via read-only rendering proxy)",
+    "totalRows": 2287,
+    "asOfDate": "2026-12-30",
+    "asOf": "Dec 30 2026",
+    "source": "schwabassetmanagement.com full holdings CSV export (SCHC_FundHoldings_2026-12-30.CSV, via read-only rendering proxy)",
     "marketValueBasis": "derived: Percent of Assets x Total Net Assets (the issuer CSV publishes weights, not values)",
-    "publishedTotalHoldings": 2277
+    "publishedTotalHoldings": 2287
   },
   "history": {
     "pages": [
