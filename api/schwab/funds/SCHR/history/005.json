@@ -2,7 +2,7 @@
   "ticker": "SCHR",
   "page": 5,
   "pageSize": 1000,
-  "totalRows": 4126,
+  "totalRows": 4127,
   "headers": [
     "Date",
     "Close",
@@ -765,6 +765,12 @@
       "Close": "23.899999618530273",
       "Adj Close": "23.9",
       "Volume": "3915200"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "23.739999771118164",
+      "Adj Close": "23.74",
+      "Volume": "5879400"
     }
   ]
 }
