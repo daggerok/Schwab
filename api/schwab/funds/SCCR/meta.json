@@ -38,8 +38,8 @@
     "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$24.23",
-    "value": 24.225,
+    "display": "$24.21",
+    "value": 24.21,
     "asOfDate": "Dec 31 2026",
     "source": "Yahoo Finance last regular-session price (the anonymous product page publishes no closing price)"
   },
@@ -70,7 +70,7 @@
     "distributionRate": 4.63,
     "secYield": 5.17,
     "secYieldText": "5.17%",
-    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 29 2026"
+    "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 30 2026"
   },
   "returns": {
     "derivedFrom": "official Schwab product-page NAV total returns (month-end) where published; Yahoo adjusted market-price closes for missing values",
@@ -81,8 +81,8 @@
       "mo1Text": "0.05%",
       "mo3": -0.38,
       "mo3Text": "-0.38%",
-      "qtd": 1.24,
-      "qtdText": "1.24%",
+      "qtd": 2.05,
+      "qtdText": "2.05%",
       "ytd": -0.5,
       "ytdText": "-0.50%",
       "yr1": -0.7,
@@ -265,8 +265,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 479,
-    "asOf": "Dec 31 2026",
+    "totalRows": 478,
+    "asOf": "Dec 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
