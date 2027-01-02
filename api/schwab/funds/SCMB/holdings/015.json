@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 15,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,61 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW JERSEY ST TPK AUTH TPK REV",
+      "Ticker": "-",
+      "Identifier": "BBG00GBV7R24",
+      "Weight": "0.009258",
+      "Market Value": "420071.19",
+      "Shares Held": "415000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/01/2027"
+    },
+    {
+      "Name": "WISCONSIN ST HEALTH & EDL FACS",
+      "Ticker": "-",
+      "Identifier": "BBG014R00SV4",
+      "Weight": "0.009254",
+      "Market Value": "419925.7",
+      "Shares Held": "550000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "12/01/2051"
+    },
+    {
+      "Name": "PENNSYLVANIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG01KCFCW94",
+      "Weight": "0.009251",
+      "Market Value": "419758.96",
+      "Shares Held": "395000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "09/01/2029"
+    },
+    {
+      "Name": "UNIVERSITY OF CONNECTICUT",
+      "Ticker": "-",
+      "Identifier": "BBG020WK1ZK6",
+      "Weight": "0.009246",
+      "Market Value": "419542.72",
+      "Shares Held": "375000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/15/2035"
+    },
+    {
+      "Name": "NEW YORK ST URBAN DEV CORP REV",
+      "Ticker": "-",
+      "Identifier": "BBG01KHH4GB6",
+      "Weight": "0.009243",
+      "Market Value": "419402.45",
+      "Shares Held": "435000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/15/2063"
+    },
     {
       "Name": "HOUSTON TEX UTIL SYS REV",
       "Ticker": "-",
@@ -2709,61 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "09/15/2029"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG00H2V86Y2",
-      "Weight": "0.008568",
-      "Market Value": "388776.35",
-      "Shares Held": "400000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "07/15/2036"
-    },
-    {
-      "Name": "CALIFORNIA (STATE OF)",
-      "Ticker": "-",
-      "Identifier": "BBG01T3VWRZ0",
-      "Weight": "0.008567",
-      "Market Value": "388724.27",
-      "Shares Held": "380000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2046"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH SALES TA",
-      "Ticker": "-",
-      "Identifier": "BBG024PWPK18",
-      "Weight": "0.008552",
-      "Market Value": "388065.25",
-      "Shares Held": "400000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2060"
-    },
-    {
-      "Name": "POWAY CALIF UNI SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG001Y347T2",
-      "Weight": "0.008551",
-      "Market Value": "387989.19",
-      "Shares Held": "485000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0",
-      "Maturity": "08/01/2033"
-    },
-    {
-      "Name": "GILBERT ARIZ WTR RES MUN PPTY",
-      "Ticker": "-",
-      "Identifier": "BBG0179CMDZ6",
-      "Weight": "0.008548",
-      "Market Value": "387852.45",
-      "Shares Held": "430000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "07/15/2041"
     }
   ]
 }

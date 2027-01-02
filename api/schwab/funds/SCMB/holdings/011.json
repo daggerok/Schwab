@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 11,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,50 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG01NQ9C8F3",
+      "Weight": "0.012359",
+      "Market Value": "560807.63",
+      "Shares Held": "535000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/01/2028"
+    },
+    {
+      "Name": "CALIFORNIA INFRASTRUCTURE AND ECON",
+      "Ticker": "-",
+      "Identifier": "BBG0238QFFF9",
+      "Weight": "0.012358",
+      "Market Value": "560750.84",
+      "Shares Held": "545000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.5",
+      "Maturity": "07/01/2056"
+    },
+    {
+      "Name": "CONNECTICUT (STATE OF)",
+      "Ticker": "-",
+      "Identifier": "BBG022VFNHV8",
+      "Weight": "0.012357",
+      "Market Value": "560727.68",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2035"
+    },
+    {
+      "Name": "SAN DIEGO CALIF UNI SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG01JG6HYP6",
+      "Weight": "0.012347",
+      "Market Value": "560269.01",
+      "Shares Held": "550000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2048"
+    },
     {
       "Name": "SAN DIEGO CALIF UNI SCH DIST",
       "Ticker": "-",
@@ -982,6 +1026,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "0",
       "Maturity": "06/15/2051"
+    },
+    {
+      "Name": "NEW YORK CITY MUNICIPAL WATER FINA",
+      "Ticker": "-",
+      "Identifier": "BBG0211B9M83",
+      "Weight": "0.012052",
+      "Market Value": "546865.11",
+      "Shares Held": "485000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2036"
     },
     {
       "Name": "MIAMI-DADE CNTY FLA",
@@ -2709,61 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5.5",
       "Maturity": "07/01/2048"
-    },
-    {
-      "Name": "ILLINOIS MUN ELEC AGY PWR SUPP",
-      "Ticker": "-",
-      "Identifier": "BBG01WK091Y6",
-      "Weight": "0.011594",
-      "Market Value": "526098.44",
-      "Shares Held": "490000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "02/01/2031"
-    },
-    {
-      "Name": "DALLAS TEX INDPT SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG01S4G3628",
-      "Weight": "0.011591",
-      "Market Value": "525959.2",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "02/15/2029"
-    },
-    {
-      "Name": "DISTRICT OF COLUMBIA (WASHINGTON D",
-      "Ticker": "-",
-      "Identifier": "BBG023WM6FN2",
-      "Weight": "0.011582",
-      "Market Value": "525530.37",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/01/2043"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG0238QX3V8",
-      "Weight": "0.011578",
-      "Market Value": "525368.72",
-      "Shares Held": "480000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2032"
-    },
-    {
-      "Name": "METROPOLITAN WTR DIST SOUTHN C",
-      "Ticker": "-",
-      "Identifier": "BBG00P7MYN28",
-      "Weight": "0.011572",
-      "Market Value": "525109.29",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2031"
     }
   ]
 }

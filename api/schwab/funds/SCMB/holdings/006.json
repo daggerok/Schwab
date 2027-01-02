@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 6,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,28 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "UNIVERSITY CALIF REVS",
+      "Ticker": "-",
+      "Identifier": "BBG00L02QVN6",
+      "Weight": "0.022063",
+      "Market Value": "1001133.1",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/15/2048"
+    },
+    {
+      "Name": "BEXAR CNTY TEX HOSP DIST",
+      "Ticker": "-",
+      "Identifier": "BBG00RD98ZT9",
+      "Weight": "0.022062",
+      "Market Value": "1001058.51",
+      "Shares Held": "1230000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "02/15/2050"
+    },
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
@@ -2742,28 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "3.625",
       "Maturity": "07/15/2039"
-    },
-    {
-      "Name": "PENNSYLVANIA ST TPK COMMN TPK",
-      "Ticker": "-",
-      "Identifier": "BBG00YXTBBP1",
-      "Weight": "0.019302",
-      "Market Value": "875835.46",
-      "Shares Held": "1105000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "12/01/2050"
-    },
-    {
-      "Name": "DALLAS TEX AREA RAPID TRAN SAL",
-      "Ticker": "-",
-      "Identifier": "BBG013G4WXP1",
-      "Weight": "0.019298",
-      "Market Value": "875651.3",
-      "Shares Held": "885000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "12/01/2047"
     }
   ]
 }

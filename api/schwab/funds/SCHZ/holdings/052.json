@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 52,
   "pageSize": 250,
-  "totalRows": 12822,
+  "totalRows": 12823,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "GNMA2 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG004SCH0B3",
+      "Weight": "0.000062",
+      "Market Value": "6790.14",
+      "Shares Held": "7973.93",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.5",
+      "Maturity": "07/20/2043"
+    },
     {
       "Name": "FNMA 15YR",
       "Ticker": "-",

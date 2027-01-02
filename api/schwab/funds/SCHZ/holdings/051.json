@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 51,
   "pageSize": 250,
-  "totalRows": 12822,
+  "totalRows": 12823,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "FNMA 30YR",
+      "Ticker": "-",
+      "Identifier": "BBG0013M89Q9",
+      "Weight": "0.000272",
+      "Market Value": "29831.26",
+      "Shares Held": "29123.97",
+      "Asset Category": "Financials",
+      "Coupon": "6.5",
+      "Maturity": "11/01/2037"
+    },
     {
       "Name": "NEVADA POWER COMPANY",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "5.5",
       "Maturity": "07/01/2029"
-    },
-    {
-      "Name": "GNMA2 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG004SCH0B3",
-      "Weight": "0.000062",
-      "Market Value": "6790.14",
-      "Shares Held": "7973.93",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2.5",
-      "Maturity": "07/20/2043"
     }
   ]
 }

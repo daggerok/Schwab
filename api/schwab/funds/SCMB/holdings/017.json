@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 17,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -16,9 +16,64 @@
   ],
   "rows": [
     {
+      "Name": "WASHINGTON ST",
+      "Ticker": "-",
+      "Identifier": "BBG01L516LK9",
+      "Weight": "0.007749",
+      "Market Value": "351630.86",
+      "Shares Held": "335000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "02/01/2042"
+    },
+    {
+      "Name": "WISCONSIN ST FOR ISSUES DTD PR",
+      "Ticker": "-",
+      "Identifier": "BBG00GXKCKJ5",
+      "Weight": "0.007745",
+      "Market Value": "351423.14",
+      "Shares Held": "345000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/01/2028"
+    },
+    {
+      "Name": "SALT RIV PROJ AGRIC IMPT & PWR",
+      "Ticker": "-",
+      "Identifier": "BBG01Q0S84L9",
+      "Weight": "0.007744",
+      "Market Value": "351401.74",
+      "Shares Held": "325000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "05/01/2039"
+    },
+    {
+      "Name": "BEVERLY HILLS CALIF UNI SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG0011KRZD0",
+      "Weight": "0.007741",
+      "Market Value": "351260.22",
+      "Shares Held": "435000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "0",
+      "Maturity": "08/01/2033"
+    },
+    {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
       "Identifier": "BBG01KD3L456",
+      "Weight": "0.007741",
+      "Market Value": "351245.11",
+      "Shares Held": "330000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/01/2029"
+    },
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG0196TXR94",
       "Weight": "0.007741",
       "Market Value": "351245.11",
       "Shares Held": "330000",
@@ -1688,6 +1743,17 @@
       "Maturity": "10/01/2043"
     },
     {
+      "Name": "NEW JERSEY ST TRANSN TR FD AUTH",
+      "Ticker": "-",
+      "Identifier": "BBG001059S86",
+      "Weight": "0.007357",
+      "Market Value": "333820.76",
+      "Shares Held": "500000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "0",
+      "Maturity": "12/15/2036"
+    },
+    {
       "Name": "IDAHO ST BLDG AUTH SALES TAX R",
       "Ticker": "-",
       "Identifier": "BBG01PR5QRM0",
@@ -1697,6 +1763,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "06/01/2033"
+    },
+    {
+      "Name": "NEW YORK N Y CITY TRANSITIONAL",
+      "Ticker": "-",
+      "Identifier": "BBG00DSLD0M5",
+      "Weight": "0.007343",
+      "Market Value": "333198.1",
+      "Shares Held": "440000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "08/01/2042"
     },
     {
       "Name": "DISTRICT COLUMBIA",
@@ -2064,7 +2141,7 @@
     {
       "Name": "CALIFORNIA ST",
       "Ticker": "-",
-      "Identifier": "BBG00HLD2089",
+      "Identifier": "BBG00QRXP324",
       "Weight": "0.007268",
       "Market Value": "329783.43",
       "Shares Held": "320000",
@@ -2075,7 +2152,7 @@
     {
       "Name": "CALIFORNIA ST",
       "Ticker": "-",
-      "Identifier": "BBG00QRXP324",
+      "Identifier": "BBG00HLD2089",
       "Weight": "0.007268",
       "Market Value": "329783.43",
       "Shares Held": "320000",
@@ -2416,7 +2493,7 @@
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
-      "Identifier": "BBG01KD3L474",
+      "Identifier": "BBG01DR7M484",
       "Weight": "0.007177",
       "Market Value": "325661.51",
       "Shares Held": "300000",
@@ -2427,7 +2504,7 @@
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
-      "Identifier": "BBG01DR7M484",
+      "Identifier": "BBG01KD3L474",
       "Weight": "0.007177",
       "Market Value": "325661.51",
       "Shares Held": "300000",
@@ -2687,83 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "11/01/2045"
-    },
-    {
-      "Name": "NEW YORK N Y",
-      "Ticker": "-",
-      "Identifier": "BBG01P7FLVV6",
-      "Weight": "0.007131",
-      "Market Value": "323593.72",
-      "Shares Held": "310000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "09/01/2041"
-    },
-    {
-      "Name": "NEW YORK N Y",
-      "Ticker": "-",
-      "Identifier": "BBG00RQ6Z7F8",
-      "Weight": "0.007128",
-      "Market Value": "323440.55",
-      "Shares Held": "310000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/01/2036"
-    },
-    {
-      "Name": "TRIBOROUGH BRDG & TUNL AUTH NY",
-      "Ticker": "-",
-      "Identifier": "BBG01HT9CTF7",
-      "Weight": "0.007128",
-      "Market Value": "323424.3",
-      "Shares Held": "325000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/15/2048"
-    },
-    {
-      "Name": "MASSACHUSETTS ST",
-      "Ticker": "-",
-      "Identifier": "BBG00BH8MXC9",
-      "Weight": "0.007128",
-      "Market Value": "323415.41",
-      "Shares Held": "380000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.25",
-      "Maturity": "09/01/2040"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH SALES TA",
-      "Ticker": "-",
-      "Identifier": "BBG02517FLW1",
-      "Weight": "0.007127",
-      "Market Value": "323389.32",
-      "Shares Held": "315000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2037"
-    },
-    {
-      "Name": "GEORGIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG0183JTCQ0",
-      "Weight": "0.007126",
-      "Market Value": "323335.83",
-      "Shares Held": "335000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "07/01/2040"
-    },
-    {
-      "Name": "MINNESOTA ST",
-      "Ticker": "-",
-      "Identifier": "BBG01HMTVQ47",
-      "Weight": "0.007125",
-      "Market Value": "323323.13",
-      "Shares Held": "300000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "08/01/2030"
     }
   ]
 }

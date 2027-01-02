@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 21,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,83 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CALIFORNIA ST",
+      "Ticker": "-",
+      "Identifier": "BBG01BLS8CD0",
+      "Weight": "0.005766",
+      "Market Value": "261645.22",
+      "Shares Held": "270000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3",
+      "Maturity": "10/01/2032"
+    },
+    {
+      "Name": "FORT LAUDERDALE FLA WTR & SWR",
+      "Ticker": "-",
+      "Identifier": "BBG01JLGT2J2",
+      "Weight": "0.005764",
+      "Market Value": "261539.66",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.5",
+      "Maturity": "09/01/2048"
+    },
+    {
+      "Name": "NEW JERSEY ST EDL FACS AUTH RE",
+      "Ticker": "-",
+      "Identifier": "BBG01LMZMSY7",
+      "Weight": "0.005763",
+      "Market Value": "261502.4",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "03/01/2044"
+    },
+    {
+      "Name": "ILLINOIS FIN AUTH REV",
+      "Ticker": "-",
+      "Identifier": "BBG01T60XVX7",
+      "Weight": "0.005761",
+      "Market Value": "261417.01",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2043"
+    },
+    {
+      "Name": "CONNECTICUT ST SPL TAX OBLIG R",
+      "Ticker": "-",
+      "Identifier": "BBG01QXXTNW5",
+      "Weight": "0.00576",
+      "Market Value": "261386.11",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2043"
+    },
+    {
+      "Name": "NEW YORK ST PWR AUTH REV",
+      "Ticker": "-",
+      "Identifier": "BBG01Q0QQYN5",
+      "Weight": "0.00576",
+      "Market Value": "261371.65",
+      "Shares Held": "240000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/15/2030"
+    },
+    {
+      "Name": "COBB-MARIETTA GA COLISEUM & EX",
+      "Ticker": "-",
+      "Identifier": "BBG01W9DYD68",
+      "Weight": "0.005756",
+      "Market Value": "261178.3",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5.5",
+      "Maturity": "10/01/2050"
+    },
     {
       "Name": "TAMPA FLA WTR & WASTEWATER SYS",
       "Ticker": "-",
@@ -216,7 +293,7 @@
     {
       "Name": "CONNECTICUT ST SPL TAX OBLIG R",
       "Ticker": "-",
-      "Identifier": "BBG01JNF4BW4",
+      "Identifier": "BBG01QXXN2R3",
       "Weight": "0.005735",
       "Market Value": "260215.26",
       "Shares Held": "250000",
@@ -227,7 +304,7 @@
     {
       "Name": "CONNECTICUT ST SPL TAX OBLIG R",
       "Ticker": "-",
-      "Identifier": "BBG01QXXN2R3",
+      "Identifier": "BBG01JNF4BW4",
       "Weight": "0.005735",
       "Market Value": "260215.26",
       "Shares Held": "250000",
@@ -2150,6 +2227,17 @@
       "Maturity": "01/01/2032"
     },
     {
+      "Name": "UNIVERSITY VA UNIV REVS",
+      "Ticker": "-",
+      "Identifier": "BBG00FYJ70Q1",
+      "Weight": "0.005582",
+      "Market Value": "253284",
+      "Shares Held": "250000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "04/01/2046"
+    },
+    {
       "Name": "COOK CNTY ILL SALES TAX REV",
       "Ticker": "-",
       "Identifier": "BBG024143B65",
@@ -2676,94 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "12/01/2056"
-    },
-    {
-      "Name": "CALIFORNIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG01MBDM816",
-      "Weight": "0.005536",
-      "Market Value": "251197.57",
-      "Shares Held": "240000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "09/01/2044"
-    },
-    {
-      "Name": "LOWER COLO RIV AUTH TEX TRANSM",
-      "Ticker": "-",
-      "Identifier": "BBG012TVQ620",
-      "Weight": "0.005534",
-      "Market Value": "251117.68",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/15/2046"
-    },
-    {
-      "Name": "TRIBOROUGH BRDG & TUNL AUTH N",
-      "Ticker": "-",
-      "Identifier": "BBG01RVC8FB4",
-      "Weight": "0.005533",
-      "Market Value": "251052.36",
-      "Shares Held": "290000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4.5",
-      "Maturity": "12/01/2056"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG01MRXCZF1",
-      "Weight": "0.00553",
-      "Market Value": "250938.92",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/01/2046"
-    },
-    {
-      "Name": "SAN JACINTO TEX CMNTY COLLEGE",
-      "Ticker": "-",
-      "Identifier": "BBG00CGSZSX8",
-      "Weight": "0.00553",
-      "Market Value": "250927.29",
-      "Shares Held": "275000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/15/2041"
-    },
-    {
-      "Name": "NEW JERSEY ST TPK AUTH TPK REV",
-      "Ticker": "-",
-      "Identifier": "BBG00JHP5C57",
-      "Weight": "0.00553",
-      "Market Value": "250924.5",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "01/01/2035"
-    },
-    {
-      "Name": "NEW YORK ST TWY AUTH ST PERS I",
-      "Ticker": "-",
-      "Identifier": "BBG01W3GNN85",
-      "Weight": "0.00553",
-      "Market Value": "250922.37",
-      "Shares Held": "250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2048"
-    },
-    {
-      "Name": "OAKLAND CALIF UNI SCH DIST ALA",
-      "Ticker": "-",
-      "Identifier": "BBG0133TDVY5",
-      "Weight": "0.005528",
-      "Market Value": "250831.57",
-      "Shares Held": "295000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "08/01/2046"
     }
   ]
 }

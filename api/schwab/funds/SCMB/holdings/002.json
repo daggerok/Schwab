@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "NEW YORK N Y CITY MUN WTR FIN",
+      "Ticker": "-",
+      "Identifier": "BBG01SKGF958",
+      "Weight": "0.045534",
+      "Market Value": "2066148.92",
+      "Shares Held": "2050000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/15/2048"
+    },
     {
       "Name": "NEW JERSEY TRANSPORTATION TRUST FU",
       "Ticker": "-",
@@ -1268,6 +1279,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "03/15/2043"
+    },
+    {
+      "Name": "DORMITORY AUTHORITY OF STATE OF NE",
+      "Ticker": "-",
+      "Identifier": "BBG02291Y6W5",
+      "Weight": "0.038314",
+      "Market Value": "1738514.36",
+      "Shares Held": "1570000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2033"
     },
     {
       "Name": "METROPOLITAN PIER & EXPOSITION",
@@ -2742,28 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "3.25",
       "Maturity": "08/01/2029"
-    },
-    {
-      "Name": "TEXAS TRANSN FIN CORP SH 288 S",
-      "Ticker": "-",
-      "Identifier": "BBG01XS8NW66",
-      "Weight": "0.033077",
-      "Market Value": "1500884.67",
-      "Shares Held": "1450000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.5",
-      "Maturity": "10/01/2055"
-    },
-    {
-      "Name": "NEW YORK ST DORM AUTH ST PERS",
-      "Ticker": "-",
-      "Identifier": "BBG01SVG1ZY1",
-      "Weight": "0.033001",
-      "Market Value": "1497435.58",
-      "Shares Held": "1500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2049"
     }
   ]
 }

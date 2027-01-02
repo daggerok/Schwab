@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 5,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,28 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "MIAMI-DADE CNTY FLA TRAN SYS S",
+      "Ticker": "-",
+      "Identifier": "BBG0196FL0Z7",
+      "Weight": "0.023731",
+      "Market Value": "1076821.24",
+      "Shares Held": "1075000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2046"
+    },
+    {
+      "Name": "WASHINGTON ST",
+      "Ticker": "-",
+      "Identifier": "BBG01M2V80Y3",
+      "Weight": "0.023689",
+      "Market Value": "1074922.2",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "08/01/2030"
+    },
     {
       "Name": "NEW YORK N Y CITY TRANSITIONAL",
       "Ticker": "-",
@@ -2742,28 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "12/01/2049"
-    },
-    {
-      "Name": "UNIVERSITY CALIF REVS",
-      "Ticker": "-",
-      "Identifier": "BBG00L02QVN6",
-      "Weight": "0.022063",
-      "Market Value": "1001133.1",
-      "Shares Held": "1000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "05/15/2048"
-    },
-    {
-      "Name": "BEXAR CNTY TEX HOSP DIST",
-      "Ticker": "-",
-      "Identifier": "BBG00RD98ZT9",
-      "Weight": "0.022062",
-      "Market Value": "1001058.51",
-      "Shares Held": "1230000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "02/15/2050"
     }
   ]
 }

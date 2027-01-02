@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 14,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,61 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ALAMEDA CORRIDOR TRANSN AUTH C",
+      "Ticker": "-",
+      "Identifier": "BBG025H4T9Z0",
+      "Weight": "0.01025",
+      "Market Value": "465120.74",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "0",
+      "Maturity": "10/01/2041"
+    },
+    {
+      "Name": "UNIVERSITY OREGON GEN REV",
+      "Ticker": "-",
+      "Identifier": "BBG00S5CSP19",
+      "Weight": "0.010248",
+      "Market Value": "465004.19",
+      "Shares Held": "470000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "04/01/2050"
+    },
+    {
+      "Name": "LEANDER TEX INDPT SCH DIST",
+      "Ticker": "-",
+      "Identifier": "BBG00F0G5PF3",
+      "Weight": "0.010246",
+      "Market Value": "464904.87",
+      "Shares Held": "1020000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "0",
+      "Maturity": "08/16/2042"
+    },
+    {
+      "Name": "NEW YORK N Y CITY MUN WTR FIN",
+      "Ticker": "-",
+      "Identifier": "BBG00BGRTDC5",
+      "Weight": "0.010245",
+      "Market Value": "464864.7",
+      "Shares Held": "550000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "06/15/2046"
+    },
+    {
+      "Name": "MARIN CALIF HEALTHCARE DIST",
+      "Ticker": "-",
+      "Identifier": "BBG00HNHLCL6",
+      "Weight": "0.010244",
+      "Market Value": "464807.18",
+      "Shares Held": "575000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "08/01/2047"
+    },
     {
       "Name": "LOUISIANA PUB FACS AUTH REV",
       "Ticker": "-",
@@ -2709,61 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "11/01/2029"
-    },
-    {
-      "Name": "NEW JERSEY ST TPK AUTH TPK REV",
-      "Ticker": "-",
-      "Identifier": "BBG00GBV7R24",
-      "Weight": "0.009258",
-      "Market Value": "420071.19",
-      "Shares Held": "415000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "01/01/2027"
-    },
-    {
-      "Name": "WISCONSIN ST HEALTH & EDL FACS",
-      "Ticker": "-",
-      "Identifier": "BBG014R00SV4",
-      "Weight": "0.009254",
-      "Market Value": "419925.7",
-      "Shares Held": "550000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "4",
-      "Maturity": "12/01/2051"
-    },
-    {
-      "Name": "PENNSYLVANIA ST",
-      "Ticker": "-",
-      "Identifier": "BBG01KCFCW94",
-      "Weight": "0.009251",
-      "Market Value": "419758.96",
-      "Shares Held": "395000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "09/01/2029"
-    },
-    {
-      "Name": "UNIVERSITY OF CONNECTICUT",
-      "Ticker": "-",
-      "Identifier": "BBG020WK1ZK6",
-      "Weight": "0.009246",
-      "Market Value": "419542.72",
-      "Shares Held": "375000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "02/15/2035"
-    },
-    {
-      "Name": "NEW YORK ST URBAN DEV CORP REV",
-      "Ticker": "-",
-      "Identifier": "BBG01KHH4GB6",
-      "Weight": "0.009243",
-      "Market Value": "419402.45",
-      "Shares Held": "435000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "03/15/2063"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 48,
   "pageSize": 250,
-  "totalRows": 12822,
+  "totalRows": 12823,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "PIEDMONT HEALTHCARE IN",
+      "Ticker": "-",
+      "Identifier": "BBG012G3ZP06",
+      "Weight": "0.000782",
+      "Market Value": "85868.21",
+      "Shares Held": "130000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "2.719",
+      "Maturity": "01/01/2042"
+    },
     {
       "Name": "FHLMC 30YR UMBS MIRROR",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "5",
       "Maturity": "08/01/2037"
-    },
-    {
-      "Name": "COCA-COLA CO",
-      "Ticker": "-",
-      "Identifier": "BBG010JB6R25",
-      "Weight": "0.000644",
-      "Market Value": "70771.18",
-      "Shares Held": "100000",
-      "Asset Category": "Consumer Staples",
-      "Coupon": "2.875",
-      "Maturity": "05/05/2041"
     }
   ]
 }

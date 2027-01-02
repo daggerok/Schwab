@@ -2,7 +2,7 @@
   "ticker": "SCIN",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 542,
+  "totalRows": 553,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,61 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "ONTARIO (PROVINCE OF)",
+      "Ticker": "-",
+      "Identifier": "BBG017TC60K6",
+      "Weight": "0.086714",
+      "Market Value": "21764.67",
+      "Shares Held": "75000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.75",
+      "Maturity": "12/02/2053"
+    },
+    {
+      "Name": "KFW",
+      "Ticker": "-",
+      "Identifier": "BBG00C168MN6",
+      "Weight": "0.086391",
+      "Market Value": "21683.64",
+      "Shares Held": "49000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "1.25",
+      "Maturity": "07/04/2036"
+    },
+    {
+      "Name": "MALAYSIA (GOVERNMENT)",
+      "Ticker": "-",
+      "Identifier": "BBG00T4HHXV9",
+      "Weight": "0.085575",
+      "Market Value": "21478.85",
+      "Shares Held": "175000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.465",
+      "Maturity": "10/15/2030"
+    },
+    {
+      "Name": "CANADA (GOVERNMENT OF)",
+      "Ticker": "-",
+      "Identifier": "BBG023S6LH24",
+      "Weight": "0.084232",
+      "Market Value": "21141.6",
+      "Shares Held": "65000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "3.75",
+      "Maturity": "06/01/2059"
+    },
+    {
+      "Name": "EURO",
+      "Ticker": "-",
+      "Identifier": "-",
+      "Weight": "0.08391",
+      "Market Value": "21060.78",
+      "Shares Held": "38786.99",
+      "Asset Category": "-",
+      "Coupon": "-",
+      "Maturity": "-"
+    },
     {
       "Name": "FRANCE (REPUBLIC OF)",
       "Ticker": "-",
@@ -927,6 +982,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "3.625",
       "Maturity": "06/15/2035"
+    },
+    {
+      "Name": "INDONESIA (REPUBLIC OF)",
+      "Ticker": "-",
+      "Identifier": "BBG00WJSHD73",
+      "Weight": "0.052247",
+      "Market Value": "13113.67",
+      "Shares Held": "500000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "6.5",
+      "Maturity": "02/15/2031"
     },
     {
       "Name": "FRANCE (REPUBLIC OF)",
@@ -2304,6 +2370,17 @@
       "Maturity": "07/06/2051"
     },
     {
+      "Name": "UK CONV GILT",
+      "Ticker": "-",
+      "Identifier": "BBG00KTFMWZ7",
+      "Weight": "0.024161",
+      "Market Value": "6064.37",
+      "Shares Held": "25000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "1.625",
+      "Maturity": "10/22/2071"
+    },
+    {
       "Name": "JAPAN (GOVERNMENT OF) 20YR #196",
       "Ticker": "-",
       "Identifier": "BBG021LZ9317",
@@ -2612,6 +2689,17 @@
       "Maturity": "08/19/2030"
     },
     {
+      "Name": "SWEDEN (KINGDOM OF)",
+      "Ticker": "-",
+      "Identifier": "BBG00L06T0B5",
+      "Weight": "0.018208",
+      "Market Value": "4570.04",
+      "Shares Held": "100000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "0.75",
+      "Maturity": "11/12/2029"
+    },
+    {
       "Name": "NORWAY KINGDOM OF (GOVERNMENT)",
       "Ticker": "-",
       "Identifier": "BBG01566GYC2",
@@ -2676,94 +2764,6 @@
       "Asset Category": "-",
       "Coupon": "-",
       "Maturity": "-"
-    },
-    {
-      "Name": "JAPAN (GOVERNMENT OF) 40YR #15",
-      "Ticker": "-",
-      "Identifier": "BBG017SPDMW9",
-      "Weight": "0.016028",
-      "Market Value": "4022.87",
-      "Shares Held": "3000000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "1",
-      "Maturity": "03/20/2062"
-    },
-    {
-      "Name": "JAPAN (GOVERNMENT OF) 20YR #197",
-      "Ticker": "-",
-      "Identifier": "BBG023NMT327",
-      "Weight": "0.015614",
-      "Market Value": "3919.06",
-      "Shares Held": "1250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.7",
-      "Maturity": "06/20/2046"
-    },
-    {
-      "Name": "JAPAN (GOVERNMENT OF) 40YR #13",
-      "Ticker": "-",
-      "Identifier": "BBG00V2Y0J02",
-      "Weight": "0.015534",
-      "Market Value": "3898.88",
-      "Shares Held": "3500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0.5",
-      "Maturity": "03/20/2060"
-    },
-    {
-      "Name": "UK CONV GILT",
-      "Ticker": "-",
-      "Identifier": "BBG00TSXQSV9",
-      "Weight": "0.015076",
-      "Market Value": "3783.85",
-      "Shares Held": "25000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0.5",
-      "Maturity": "10/22/2061"
-    },
-    {
-      "Name": "JAPAN (GOVERNMENT OF) 30YR #79",
-      "Ticker": "-",
-      "Identifier": "BBG01HBLCW62",
-      "Weight": "0.014961",
-      "Market Value": "3755.18",
-      "Shares Held": "2250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "1.2",
-      "Maturity": "06/20/2053"
-    },
-    {
-      "Name": "AUSTRALIA (COMMONWEALTH OF)",
-      "Ticker": "-",
-      "Identifier": "BBG00DSN4N96",
-      "Weight": "0.014252",
-      "Market Value": "3577.23",
-      "Shares Held": "15000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3",
-      "Maturity": "03/21/2047"
-    },
-    {
-      "Name": "JAPAN (GOVERNMENT OF) 30YR #69",
-      "Ticker": "-",
-      "Identifier": "BBG00YT82JT1",
-      "Weight": "0.013903",
-      "Market Value": "3489.65",
-      "Shares Held": "2250000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0.7",
-      "Maturity": "12/20/2050"
-    },
-    {
-      "Name": "ISRAEL (STATE OF)",
-      "Ticker": "-",
-      "Identifier": "BBG00G3NQZQ6",
-      "Weight": "0.013548",
-      "Market Value": "3400.53",
-      "Shares Held": "25000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "3.75",
-      "Maturity": "03/31/2047"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 43,
   "pageSize": 250,
-  "totalRows": 12822,
+  "totalRows": 12823,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "AMEREN ILLINOIS COMPANY",
+      "Ticker": "-",
+      "Identifier": "BBG01BFQNMM2",
+      "Weight": "0.00119",
+      "Market Value": "130732",
+      "Shares Held": "140000",
+      "Asset Category": "Utilities",
+      "Coupon": "5.9",
+      "Maturity": "12/01/2052"
+    },
     {
       "Name": "AMERICAN HOMES 4 RENT LP",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "3.447",
       "Maturity": "11/01/2049"
-    },
-    {
-      "Name": "CHARTER COMMUNICATIONS OPERATING L",
-      "Ticker": "-",
-      "Identifier": "BBG00F5TT7Q2",
-      "Weight": "0.001112",
-      "Market Value": "122136.1",
-      "Shares Held": "145000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "6.834",
-      "Maturity": "10/23/2055"
     }
   ]
 }

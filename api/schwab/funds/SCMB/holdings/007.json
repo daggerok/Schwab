@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,28 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "PENNSYLVANIA ST TPK COMMN TPK",
+      "Ticker": "-",
+      "Identifier": "BBG00YXTBBP1",
+      "Weight": "0.019302",
+      "Market Value": "875835.46",
+      "Shares Held": "1105000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4",
+      "Maturity": "12/01/2050"
+    },
+    {
+      "Name": "DALLAS TEX AREA RAPID TRAN SAL",
+      "Ticker": "-",
+      "Identifier": "BBG013G4WXP1",
+      "Weight": "0.019298",
+      "Market Value": "875651.3",
+      "Shares Held": "885000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "12/01/2047"
+    },
     {
       "Name": "UNIV PITTSBURGH OF THE COMWLTH",
       "Ticker": "-",
@@ -1820,6 +1842,17 @@
       "Maturity": "01/01/2047"
     },
     {
+      "Name": "NEW YORK N Y",
+      "Ticker": "-",
+      "Identifier": "BBG01LN1LDV8",
+      "Weight": "0.017815",
+      "Market Value": "808388.35",
+      "Shares Held": "1000000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "4.125",
+      "Maturity": "03/01/2054"
+    },
+    {
       "Name": "MINNESOTA ST",
       "Ticker": "-",
       "Identifier": "BBG01XFGB0J1",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "05/15/2044"
-    },
-    {
-      "Name": "JEA FLA WTR & SWR SYS",
-      "Ticker": "-",
-      "Identifier": "BBG023K5J4T7",
-      "Weight": "0.017265",
-      "Market Value": "783405.24",
-      "Shares Held": "725000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "10/01/2031"
-    },
-    {
-      "Name": "NEW JERSEY ST TRANSN TR FD AUTH",
-      "Ticker": "-",
-      "Identifier": "BBG0011R4NJ1",
-      "Weight": "0.017258",
-      "Market Value": "783072.11",
-      "Shares Held": "1300000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "0",
-      "Maturity": "12/15/2038"
-    },
-    {
-      "Name": "DISTRICT COLUMBIA",
-      "Ticker": "-",
-      "Identifier": "BBG01ZRJ9W82",
-      "Weight": "0.017257",
-      "Market Value": "783040.25",
-      "Shares Held": "745000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "06/01/2043"
     }
   ]
 }

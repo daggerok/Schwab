@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 45,
   "pageSize": 250,
-  "totalRows": 12822,
+  "totalRows": 12823,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "MEMORIAL SLOAN-KETTERING CANCER CT",
+      "Ticker": "-",
+      "Identifier": "BBG0029P0NW4",
+      "Weight": "0.001037",
+      "Market Value": "113865.11",
+      "Shares Held": "130000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2042"
+    },
     {
       "Name": "JACKSON FINANCIAL INC",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Utilities",
       "Coupon": "4",
       "Maturity": "06/01/2049"
-    },
-    {
-      "Name": "ATMOS ENERGY CORPORATION",
-      "Ticker": "-",
-      "Identifier": "BBG012NJRX87",
-      "Weight": "0.000944",
-      "Market Value": "103641.05",
-      "Shares Held": "185000",
-      "Asset Category": "Utilities",
-      "Coupon": "2.85",
-      "Maturity": "02/15/2052"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 50,
   "pageSize": 250,
-  "totalRows": 12822,
+  "totalRows": 12823,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "AT&T INC",
+      "Ticker": "-",
+      "Identifier": "BBG00C85TPZ8",
+      "Weight": "0.000449",
+      "Market Value": "49342.32",
+      "Shares Held": "60000",
+      "Asset Category": "Communication Services",
+      "Coupon": "5.15",
+      "Maturity": "03/15/2042"
+    },
     {
       "Name": "GNMA2 30YR",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "2.5",
       "Maturity": "02/20/2031"
-    },
-    {
-      "Name": "FNMA 30YR",
-      "Ticker": "-",
-      "Identifier": "BBG0013M89Q9",
-      "Weight": "0.000272",
-      "Market Value": "29831.26",
-      "Shares Held": "29123.97",
-      "Asset Category": "Financials",
-      "Coupon": "6.5",
-      "Maturity": "11/01/2037"
     }
   ]
 }

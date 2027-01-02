@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 42,
   "pageSize": 250,
-  "totalRows": 12822,
+  "totalRows": 12823,
   "headers": [
     "Name",
     "Ticker",
@@ -509,6 +509,17 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4.65",
       "Maturity": "09/15/2034"
+    },
+    {
+      "Name": "CHICAGO ILL TRAN AUTH SALES TAX RC",
+      "Ticker": "-",
+      "Identifier": "BBG0012B0RQ2",
+      "Weight": "0.001253",
+      "Market Value": "137611.54",
+      "Shares Held": "139540.53",
+      "Asset Category": "Fixed Income",
+      "Coupon": "6.2",
+      "Maturity": "12/01/2040"
     },
     {
       "Name": "CBOE GLOBAL MARKETS INC",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Financials",
       "Coupon": "3.5",
       "Maturity": "06/01/2046"
-    },
-    {
-      "Name": "AMEREN ILLINOIS COMPANY",
-      "Ticker": "-",
-      "Identifier": "BBG01BFQNMM2",
-      "Weight": "0.00119",
-      "Market Value": "130732",
-      "Shares Held": "140000",
-      "Asset Category": "Utilities",
-      "Coupon": "5.9",
-      "Maturity": "12/01/2052"
     }
   ]
 }

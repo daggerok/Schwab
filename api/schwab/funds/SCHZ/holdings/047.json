@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 47,
   "pageSize": 250,
-  "totalRows": 12822,
+  "totalRows": 12823,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "PUBLIC SERVICE ENTERPRISE GROUP IN",
+      "Ticker": "-",
+      "Identifier": "BBG01SQ8VX77",
+      "Weight": "0.000867",
+      "Market Value": "95275.65",
+      "Shares Held": "100000",
+      "Asset Category": "Utilities",
+      "Coupon": "5.4",
+      "Maturity": "03/15/2035"
+    },
     {
       "Name": "CALIFORNIA HEALTH FACS FING AUTH",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Utilities",
       "Coupon": "4.1",
       "Maturity": "06/15/2048"
-    },
-    {
-      "Name": "PIEDMONT HEALTHCARE IN",
-      "Ticker": "-",
-      "Identifier": "BBG012G3ZP06",
-      "Weight": "0.000782",
-      "Market Value": "85868.21",
-      "Shares Held": "130000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "2.719",
-      "Maturity": "01/01/2042"
     }
   ]
 }

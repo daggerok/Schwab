@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 10,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "METROPOLITAN TRANSN AUTH N Y D",
+      "Ticker": "-",
+      "Identifier": "BBG01Q36P0G9",
+      "Weight": "0.013855",
+      "Market Value": "628685.03",
+      "Shares Held": "600000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "11/15/2042"
+    },
+    {
+      "Name": "LOS ANGELES CALIF CMNTY COLLEG",
+      "Ticker": "-",
+      "Identifier": "BBG01KCGDNF4",
+      "Weight": "0.013853",
+      "Market Value": "628597.2",
+      "Shares Held": "600000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "08/01/2028"
+    },
+    {
+      "Name": "NEW JERSEY ST TPK AUTH TPK REV",
+      "Ticker": "-",
+      "Identifier": "BBG01BV1RQ46",
+      "Weight": "0.013853",
+      "Market Value": "628591.68",
+      "Shares Held": "600000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "01/01/2029"
+    },
     {
       "Name": "PENNSYLVANIA ST",
       "Ticker": "-",
@@ -1919,6 +1952,17 @@
       "Maturity": "01/01/2040"
     },
     {
+      "Name": "MASSACHUSETTS ST DEV FIN AGY R",
+      "Ticker": "-",
+      "Identifier": "BBG01SQ83CH3",
+      "Weight": "0.012675",
+      "Market Value": "575149.53",
+      "Shares Held": "510000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "07/01/2035"
+    },
+    {
       "Name": "SOUTH CAROLINA ST PUB SVC AUTH",
       "Ticker": "-",
       "Identifier": "BBG020DMN151",
@@ -2720,50 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "4",
       "Maturity": "12/01/2043"
-    },
-    {
-      "Name": "NEW YORK N Y CITY TRANSITIONAL",
-      "Ticker": "-",
-      "Identifier": "BBG01NQ9C8F3",
-      "Weight": "0.012359",
-      "Market Value": "560807.63",
-      "Shares Held": "535000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "11/01/2028"
-    },
-    {
-      "Name": "CALIFORNIA INFRASTRUCTURE AND ECON",
-      "Ticker": "-",
-      "Identifier": "BBG0238QFFF9",
-      "Weight": "0.012358",
-      "Market Value": "560750.84",
-      "Shares Held": "545000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5.5",
-      "Maturity": "07/01/2056"
-    },
-    {
-      "Name": "CONNECTICUT (STATE OF)",
-      "Ticker": "-",
-      "Identifier": "BBG022VFNHV8",
-      "Weight": "0.012357",
-      "Market Value": "560727.68",
-      "Shares Held": "500000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2035"
-    },
-    {
-      "Name": "SAN DIEGO CALIF UNI SCH DIST",
-      "Ticker": "-",
-      "Identifier": "BBG01JG6HYP6",
-      "Weight": "0.012347",
-      "Market Value": "560269.01",
-      "Shares Held": "550000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2048"
     }
   ]
 }

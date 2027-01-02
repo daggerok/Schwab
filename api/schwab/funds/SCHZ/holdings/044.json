@@ -2,7 +2,7 @@
   "ticker": "SCHZ",
   "page": 44,
   "pageSize": 250,
-  "totalRows": 12822,
+  "totalRows": 12823,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,17 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "CHARTER COMMUNICATIONS OPERATING L",
+      "Ticker": "-",
+      "Identifier": "BBG00F5TT7Q2",
+      "Weight": "0.001112",
+      "Market Value": "122136.1",
+      "Shares Held": "145000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "6.834",
+      "Maturity": "10/23/2055"
+    },
     {
       "Name": "AMERICAN EXPRESS COMPANY",
       "Ticker": "-",
@@ -2753,17 +2764,6 @@
       "Asset Category": "Utilities",
       "Coupon": "2.5",
       "Maturity": "03/15/2031"
-    },
-    {
-      "Name": "MEMORIAL SLOAN-KETTERING CANCER CT",
-      "Ticker": "-",
-      "Identifier": "BBG0029P0NW4",
-      "Weight": "0.001037",
-      "Market Value": "113865.11",
-      "Shares Held": "130000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2042"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "SCMB",
   "page": 8,
   "pageSize": 250,
-  "totalRows": 8796,
+  "totalRows": 8818,
   "headers": [
     "Name",
     "Ticker",
@@ -15,6 +15,39 @@
     "Maturity"
   ],
   "rows": [
+    {
+      "Name": "JEA FLA WTR & SWR SYS",
+      "Ticker": "-",
+      "Identifier": "BBG023K5J4T7",
+      "Weight": "0.017265",
+      "Market Value": "783405.24",
+      "Shares Held": "725000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "10/01/2031"
+    },
+    {
+      "Name": "NEW JERSEY ST TRANSN TR FD AUTH",
+      "Ticker": "-",
+      "Identifier": "BBG0011R4NJ1",
+      "Weight": "0.017258",
+      "Market Value": "783072.11",
+      "Shares Held": "1300000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "0",
+      "Maturity": "12/15/2038"
+    },
+    {
+      "Name": "DISTRICT COLUMBIA",
+      "Ticker": "-",
+      "Identifier": "BBG01ZRJ9W82",
+      "Weight": "0.017257",
+      "Market Value": "783040.25",
+      "Shares Held": "745000",
+      "Asset Category": "Fixed Income",
+      "Coupon": "5",
+      "Maturity": "06/01/2043"
+    },
     {
       "Name": "PASCO CNTY FLA CAP IMPT CIG TA",
       "Ticker": "-",
@@ -2731,39 +2764,6 @@
       "Asset Category": "Fixed Income",
       "Coupon": "5",
       "Maturity": "07/01/2029"
-    },
-    {
-      "Name": "NEW YORK N Y",
-      "Ticker": "-",
-      "Identifier": "BBG00KHVXSB8",
-      "Weight": "0.015467",
-      "Market Value": "701806.42",
-      "Shares Held": "685000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "04/01/2035"
-    },
-    {
-      "Name": "CONNECTICUT ST SPL TAX OBLIG R",
-      "Ticker": "-",
-      "Identifier": "BBG01QXXTND6",
-      "Weight": "0.015464",
-      "Market Value": "701688.93",
-      "Shares Held": "650000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "07/01/2039"
-    },
-    {
-      "Name": "ILLINOIS FIN AUTH REV",
-      "Ticker": "-",
-      "Identifier": "BBG01MS3QKB8",
-      "Weight": "0.015425",
-      "Market Value": "699903.27",
-      "Shares Held": "650000",
-      "Asset Category": "Fixed Income",
-      "Coupon": "5",
-      "Maturity": "04/01/2031"
     }
   ]
 }
